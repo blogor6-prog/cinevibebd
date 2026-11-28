@@ -2699,6 +2699,113 @@
   var origScanIndices = window.runSmartScanOnIndices;
   if (typeof origScanIndices === 'function') {
     window.runSmartScanOnIndices = async function(indices, isManual) {
+
+  function renderTodayMoviesUI() {
+    var box = document.getElementById('topDownloadedBox');
+    if (box) {
+      var cardHead = box.previousElementSibling;
+      if (cardHead) {
+        var titleSpan = cardHead.querySelector('span');
+        if (titleSpan) titleSpan.innerText = '🔥 আজকের ডাউনলোড হওয়া মুভি (দৈনিক নতুন)';
+      }
+      if (todayMoviesList.length === 0) {
+        box.innerHTML = '<p style="color:var(--muted); font-size:13px;">আজকে (' + getTodayIso() + ') এখনো নতুন মুভি ডাউনলোড রেকর্ড হয়নি।</p>';
+      } else {
+        box.innerHTML = todayMoviesList.slice(0, 8).map(function(x, idx) {
+          return '<div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--border-soft); font-size:13px;">' +
+            '<span>' + (idx + 1) + '. ' + escapeHtml(x.title) + '</span>' +
+            '<span class="badge badge-purple">📥 ' + x.count + '</span>' +
+          '</div>';
+        }).join('');
+      }
+    }
+  }
+
+  window.openTodayDownloadsModal = function() {
+    document.getElementById('todayModalDateTxt').innerText = getTodayIso();
+    var body = document.getElementById('todayDlModalBody');
+<style>
+  #autoCheckBar { display: none !important; }
+  .cv-auto-hub {
+    background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--purple);
+    border-radius: 12px; padding: 13px 15px; margin-bottom: 16px;
+  }
+  .cv-auto-hub-head {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border-soft);
+  }
+  .cv-auto-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px;
+  }
+  .cv-auto-box {
+    background: var(--bg-input); border: 1px solid var(--border-soft); border-radius: 9px;
+    padding: 9px 11px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .cv-auto-box strong { font-size: 12.5px; display: block; }
+  .cv-auto-box span { font-size: 11px; color: var(--muted); }
+</style>
+
+<div class="modal-backdrop" id="todayDlModalBackdrop" onclick="if(event.target===this) closeModal('todayDlModalBackdrop')">
+  <div class="modal" style="max-width:540px;">
+    <div class="modal-head">
+      <strong>📅 আজকের ডাউনলোড হওয়া মুভি (<span id="todayModalDateTxt"></span>)</strong>
+      <button class="btn btn-sm btn-secondary" onclick="closeModal('todayDlModalBackdrop')">✕ বন্ধ</button>
+    </div>
+    <div class="modal-body" id="todayDlModalBody"></div>
+  </div>
+</div>
+
+<script>
+(function() {
+  var autoEmailBrokenOn = localStorage.getItem('cv_auto_email_broken') !== '0';
+  var todayMoviesList = [];
+
+  window.checkUrlsSmartPool = async function(allItems, onProgress) {
+    if (!allItems || !allItems.length) return [];
+    if (typeof checkBrowserPool === 'function') {
+      return await checkBrowserPool(allItems, 5, onProgress);
+    }
+    return [];
+  };
+
+  window.checkUrlInBrowserSmart = async function(item) {
+    var u = String(item.url || '').trim();
+    if (!/^https?:\/\/[a-z0-9.-]+\.[a-z]{2,}/i.test(u)) {
+      return { ...item, expired: true, reason: 'ভুল বা অকার্যকর URL' };
+    }
+
+    if (/(youtube\.com|youtu\.be)/i.test(u)) {
+      try {
+        var rYt = await fetch('https://www.youtube.com/oembed?url=' + encodeURIComponent(u) + '&format=json');
+        if (!rYt.ok) return { ...item, expired: true, reason: 'YouTube মুছে গেছে (' + rYt.status + ')' };
+        return { ...item, expired: false, reason: 'YouTube সচল' };
+      } catch (e) {}
+    }
+
+    if (/vimeo\.com/i.test(u)) {
+      try {
+        var rVm = await fetch('https://vimeo.com/api/oembed.json?url=' + encodeURIComponent(u));
+        if (!rVm.ok) return { ...item, expired: true, reason: 'Vimeo মুছে গেছে (' + rVm.status + ')' };
+        return { ...item, expired: false, reason: 'Vimeo সচল' };
+      } catch (e) {}
+    }
+
+    try {
+      var wRes = await fetch('https://cinevibebd.pages.dev/api/check?url=' + encodeURIComponent(u) + '&t=' + Date.now());
+      if (wRes.ok) {
+        var wData = await wRes.json();
+        if (wData && wData.ok && typeof wData.expired === 'boolean') {
+          return { ...item, expired: wData.expired, reason: wData.reason || (wData.expired ? 'লিংক নষ্ট' : 'সচল') };
+        }
+      }
+    } catch (e) {}
+
+    return { ...item, expired: false, reason: 'চেক সম্পন্ন হয়নি' };
+  };
+
+  var origScanIndices = window.runSmartScanOnIndices;
+  if (typeof origScanIndices === 'function') {
+    window.runSmartScanOnIndices = async function(indices, isManual) {
       await origScanIndices(indices, isManual);
       if (!autoEmailBrokenOn || !Array.isArray(allMovies)) return;
       var brokenList = allMovies.filter(function(m) { return Array.isArray(m.expiredLinks) && m.expiredLinks.length > 0; });
@@ -2721,7 +2828,6 @@
     };
   }
 
-  // ৩. আজকের ডাউনলোড হওয়া মুভি (দৈনিক রিসেট + চোখ বাটন)
   function computeDailyMovies(workerData) {
     var todayIso = getTodayIso();
     if (workerData && workerData.stats && Array.isArray(workerData.stats.todayMovies)) {
@@ -2808,7 +2914,6 @@
     numEl.appendChild(eye);
   }
 
-  // ৪. সব অটো সিস্টেম এক জায়গায় (Unified Auto Hub)
   function injectUnifiedAutoHub() {
     var dash = document.getElementById('tabDashboard');
     if (!dash || document.getElementById('cvUnifiedAutoHub')) return;
@@ -2902,4 +3007,4 @@
 })();
 </script>
 </body>
-  </html>
+</html>
