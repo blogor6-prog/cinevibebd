@@ -1,5 +1,49 @@
 [
   {
+    "id": 1795879410134,
+    "title": "The Hunchback, Soul of Paris (2026)",
+    "category": "Drama",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/The.Hunchback.Soul.of.Paris.2026.480p.NF.WEB-DL.x264--Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-English) | 395MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/The.Hunchback.Soul.of.Paris.2026.720p.NF.WEB-DL.%7BHindi-English%7DDD5.1.x264--Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-English) | 995MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/The.Hunchback.Soul.of.Paris.2026.1080p.NF.WEB-DL.DD5.1.x264--Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-English) | 2.05GB"
+      }
+    ],
+    "badge": "1080p",
+    "episodes": "",
+    "cast": "Vincent Cassel, Karim Leklou, Daphné Patakia, Benjamin Voisin, Noémie Lvovsky, Sébastien Pouderoux",
+    "trailer": "https://www.youtube.com/watch?v=eBfPTW1YaAQ",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/The.Hunchback.Soul.of.Paris.2026.720p.NF.WEB-DL.%7BHindi-English%7DDD5.1.x264--Fmxbd.com.mkv",
+    "language": "French",
+    "releaseDate": "2026-11-27",
+    "genre": "Drama",
+    "addedDate": "2026-11-28",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "https://image.tmdb.org/t/p/w500/fILFJb7okqkNdzAataH4CxywwZX.jpg",
+      "https://image.tmdb.org/t/p/w500/de3ZYPwpcrHM1EErSoTNgtNr1R6.jpg",
+      "https://image.tmdb.org/t/p/w500/dVhJEClwQnNp8ynGkxJbPR2hpJ4.jpg",
+      "https://image.tmdb.org/t/p/w500/mqoQ4oJfEZ8X7pt3GnjmJGzD1zE.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795879292260,
     "title": "Aadarsha Kutumbam House No: 47 - AK47 (2026)",
     "category": "South Indian, Family, Comedy, Action",
