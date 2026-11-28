@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795879412632,
+    "time": "28/11/2026, 21:23:32",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Hunchback, Soul of Paris (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1795879294669,
     "time": "28/11/2026, 21:21:34",
     "admin": "Main Admin",
