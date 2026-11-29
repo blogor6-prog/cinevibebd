@@ -1,5 +1,45 @@
 [
   {
+    "id": 1795935743107,
+    "title": "Maharaja Hostel (2026)",
+    "category": "South Indian, Horror, Comedy",
+    "rating": "3.0",
+    "sortOrder": 140,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/b7k2NhmlnMMRup94QbbCfBuct05.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Maharaja.Hostel.2026.480p.WEB-DL.Hindi-Malayalam.ESub.x264-Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-Malayalam) | 494MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Maharaja.Hostel.2026.720p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-Malayalam) | 1.26GB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Maharaja.Hostel.2026.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-Malayalam) | 2.76GB"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Akhil Nrd, Akhil Sha, Ann Maria, Sandheep SP, Sajin Cherukayil, Chithra Nair",
+    "trailer": "",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Maharaja.Hostel.2026.720p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-Fmxbd.com.mkv",
+    "language": "Malayalam",
+    "releaseDate": "2026-07-24",
+    "genre": "Horror, Comedy",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/joF415KFrGFa7sFZXoBExVP1BwD.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795935570944,
     "title": "Karmakhya (2026)",
     "category": "South Indian, Thriller, Mystery, Horror",
