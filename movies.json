@@ -1,5 +1,49 @@
 [
   {
+    "id": 1795938713651,
+    "title": "Dhoomakethu (2026)",
+    "category": "South Indian, Comedy, Fantasy",
+    "rating": "7.2",
+    "sortOrder": 155,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/kZCKwhUx7r9HRDqpGbavdMtd8f5.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dhoomakethu.2026.480p.NF.WEB-DL.[Hindi%20+%20Malayalam].AAC2.0.H.264-Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-Malayalam) | 320MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dhoomakethu.2026.720p.NF.WEB-DL.[Hindi%20+%20Malayalam].DDP5.1.H.264-Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-Malayalam) | 818MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dhoomakethu.2026.1080p.NF.WEB-DL.[Hindi%20+%20Malayalam].DDP5.1.H.264-Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-Malayalam) | 2.18GB"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Nikhila Vimal, Sajin Gopu, Ganapathi S. Poduval, Shine Tom Chacko, Sidharth Bharathan, Manju Pillai",
+    "trailer": "https://www.youtube.com/watch?v=-MnNEHE6Dd4",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dhoomakethu.2026.720p.NF.WEB-DL.[Hindi%20+%20Malayalam].DDP5.1.H.264-Fmxbd.com.mkv",
+    "language": "Malayalam",
+    "releaseDate": "2026-09-25",
+    "genre": "Comedy, Fantasy",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/4YxZxGPt702wGaNqgXwN6Jaq390.jpg",
+      "https://image.tmdb.org/t/p/w500/gbc7jpkQBnjvLGhipwvUyB3L0tg.jpg",
+      "https://image.tmdb.org/t/p/w500/l1w5mKsZaqFkowzMHdqtgu2bpNw.jpg",
+      "https://image.tmdb.org/t/p/w500/9beMMDemgK935ISK6FI2lXHbKuQ.jpg",
+      "https://image.tmdb.org/t/p/w500/7VbBRTXCvjDqzb590mn5hbxmoCj.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795938573354,
     "title": "Avaraachan & Sons (2026)",
     "category": "South Indian, Drama",
