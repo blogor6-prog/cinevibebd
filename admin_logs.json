@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795934320687,
+    "time": "29/11/2026, 12:38:40",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Post",
+    "target": "Hotel Relax (2023)",
+    "details": "@supersp52"
+  },
+  {
     "id": 1795934316226,
     "time": "29/11/2026, 12:38:36",
     "admin": "Main Admin",
