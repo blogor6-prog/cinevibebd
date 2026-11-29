@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795934799316,
+    "time": "29/11/2026, 12:46:39",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Resident Evil (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1795934320687,
     "time": "29/11/2026, 12:38:40",
     "admin": "Main Admin",
