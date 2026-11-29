@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795935863862,
+    "time": "29/11/2026, 13:04:23",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Salmokji: Whispering Water (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1795935745909,
     "time": "29/11/2026, 13:02:25",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Edit Movie",
     "target": "Padatik (2024)",
     "details": "Published"
-  },
-  {
-    "id": 1795533968119,
-    "time": "24/11/2026, 21:26:08",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Telegram Post",
-    "target": "Padatik (2024)",
-    "details": "@supersp52"
   }
 ]
