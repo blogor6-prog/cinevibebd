@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795935573747,
+    "time": "29/11/2026, 12:59:33",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Karmakhya (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1795935481779,
     "time": "29/11/2026, 12:58:01",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Add Movie",
     "target": "Padatik (2024)",
     "details": "Published"
-  },
-  {
-    "id": 1795533791869,
-    "time": "24/11/2026, 21:23:11",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Telegram Post",
-    "target": "Katukutu Buro (2026)",
-    "details": "@supersp52"
   }
 ]
