@@ -1,5 +1,46 @@
 [
   {
+    "id": 1795937905095,
+    "title": "Mahendragiri Vaaraahi (2026)",
+    "category": "South Indian, Fantasy, Thriller, Mystery",
+    "rating": "8.0",
+    "sortOrder": 148,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/hYfu1SIE1wViNVPT0zdlqTwpPeb.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Mahendragiri.Vaaraahi.2026.UNCUT.480p.WEB-DL.Hindi-Telugu.ESub.x264-Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-Telugu) | 594MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Mahendragiri.Vaaraahi.2026.UNCUT.720p.WEB-DL.Hindi.2.0-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-Telugu) | 1.44GB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Mahendragiri.Vaaraahi.2026.UNCUT.1080p.WEB-DL.Hindi.2.0-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-Telugu) | 3.15GB"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Sumanth, Meenakshi Goswami, Aishwarya Rajesh, Malvika Nair, Manju Bhargavi, Brahmanandam",
+    "trailer": "https://www.youtube.com/watch?v=LaT_k0FSg0c",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Mahendragiri.Vaaraahi.2026.UNCUT.720p.WEB-DL.Hindi.2.0-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+    "language": "Telugu",
+    "releaseDate": "2026-09-11",
+    "genre": "Fantasy, Thriller, Mystery",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/qfZSKbfit41qcjBOvUDWV2v9WEz.jpg",
+      "https://image.tmdb.org/t/p/w500/trihD5LkXXgDeRw8XFT7m8xEaUV.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795937654272,
     "title": "Vampires of the Velvet Lounge (2026)",
     "category": "Hollywood, Comedy, Horror",
