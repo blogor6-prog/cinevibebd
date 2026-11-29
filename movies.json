@@ -1,5 +1,49 @@
 [
   {
+    "id": 1795938840317,
+    "title": "Aasha (2026)",
+    "category": "South Indian, Thriller, Drama",
+    "rating": "7.5",
+    "sortOrder": 156,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/dZyMVwRhI0Y1ANDRM4sAk7P4hYC.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Aasha%202026%20Dual%20Audio%20Hindi%20(ORG)%20480p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-Malayalam) | 426MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Aasha%202026%20Dual%20Audio%20Hindi%20(ORG)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-Malayalam) | 1.14GB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Aasha%202026%20Dual%20Audio%20Hindi%20(ORG)%201080p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-Malayalam) | 2.46GB"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Urvashi, Joju George, Aishwarya Lekshmi, Vijayaraghavan, Ramesh Girija, Amrutha Krishnakumar",
+    "trailer": "https://www.youtube.com/watch?v=EYSBA1cwBes",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Aasha%202026%20Dual%20Audio%20Hindi%20(ORG)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+    "language": "Malayalam - Hindi",
+    "releaseDate": "2026-09-11",
+    "genre": "Thriller, Drama",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/tkRcmn2ZpXq3k6JEeilgVXGAVJ0.jpg",
+      "https://image.tmdb.org/t/p/w500/hGZsNx4Mzx5FfQ16dLLXiP4ytpS.jpg",
+      "https://image.tmdb.org/t/p/w500/jMRAAbxVCWAdmzrDdiM25qliMHW.jpg",
+      "https://image.tmdb.org/t/p/w500/ieIpAUDSD1Mwi2El6Otp0xL1tDN.jpg",
+      "https://image.tmdb.org/t/p/w500/kGwgDvVivApgSRwyqLSZjmtLGVs.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795938713651,
     "title": "Dhoomakethu (2026)",
     "category": "South Indian, Comedy, Fantasy",
