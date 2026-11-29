@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795936890026,
+    "time": "29/11/2026, 13:21:30",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Backrooms (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1795936876810,
     "time": "29/11/2026, 13:21:16",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Edit Movie",
     "target": "Purono Din er Prem (",
     "details": "Published"
-  },
-  {
-    "id": 1795585708760,
-    "time": "25/11/2026, 11:48:28",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "App Download Button",
-    "details": "Active"
   }
 ]
