@@ -1,5 +1,45 @@
 [
   {
+    "id": 1795938444944,
+    "title": "Anakapalli (2026)",
+    "category": "South Indian, Action, Drama, Romance",
+    "rating": "8.0",
+    "sortOrder": 153,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/gwyOrA2t78PT5xrayNRvqZisTpZ.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Anakapalli.2026.480p.WEB-DL.Hindi.ORG-Telugu.ESub.x264-Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-Telugu) | 597MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Anakapalli.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-Telugu) | 1.44GB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Anakapalli.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-Telugu) | 3.17GB"
+      }
+    ],
+    "badge": "1080p",
+    "episodes": "",
+    "cast": "Vikram Sahidev, Sandhya Vasishta, Trinadha Rao Nakkina, Tarak Ponnappa, Nandini Rai",
+    "trailer": "https://www.youtube.com/watch?v=a4EzLJL6BNU",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Anakapalli.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+    "language": "Telugu - Hindi",
+    "releaseDate": "2026-10-02",
+    "genre": "Action, Drama, Romance",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/tQEWJC6Mnjlltjwgpv8s0BgPOdF.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795938324569,
     "title": "Meesaya Murukku 2 (2026)",
     "category": "South Indian, Comedy, Romance, Drama",
