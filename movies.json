@@ -1,5 +1,46 @@
 [
   {
+    "id": 1795936033298,
+    "title": "Korean Kanakaraju (2026)",
+    "category": "South Indian, Comedy, Horror, Action",
+    "rating": "5.9",
+    "sortOrder": 142,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/cl35nsSE0zDvIrvFewLtM748SBf.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Korean.Kanakaraju.2026.480p.DS4K.WEB-DL.Hindi-Telugu.ESub.x264-Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-Telugu) | 627MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Korean.Kanakaraju.2026.720p.HEVC.DS4K.WEB-DL.Hindi.5.1-Telugu.ESub.x265-Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-Telugu) | 1.08GB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Korean.Kanakaraju.2026.1080p.HEVC.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x265-Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-Telugu) | 2.50GB"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Varun Tej, Ritika Nayak, Sunil Varma, Satya, VTV Ganesh, Mahesh Achanta",
+    "trailer": "https://www.youtube.com/watch?v=kq0X2owCVKw",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Korean.Kanakaraju.2026.720p.HEVC.DS4K.WEB-DL.Hindi.5.1-Telugu.ESub.x265-Fmxbd.com.mkv",
+    "language": "Telugu - Korean",
+    "releaseDate": "2026-08-06",
+    "genre": "Comedy, Horror, Action",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/qMcVNK71eq1oWWbAt62ZLEkEQnO.jpg",
+      "https://image.tmdb.org/t/p/w500/4kbgVaP6O7p1eIPhJIqPb3A1omM.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795935861453,
     "title": "Salmokji: Whispering Water (2026)",
     "category": "Korean, Horror, Thriller",
