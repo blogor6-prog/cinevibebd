@@ -1,5 +1,49 @@
 [
   {
+    "id": 1795938010901,
+    "title": "Madraskaaran (2025)",
+    "category": "South Indian, Action, Thriller",
+    "rating": "7.5",
+    "sortOrder": 149,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/zw4imaAGB8cWa4mrwABxHiVS0KR.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Madraskaaran.2025.UNCUT.480p.WEB-DL.Hindi.ORG-Tamil.ESub.x264-Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-Tamil) | 476MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Madraskaaran.2025.UNCUT.720p.WEB-DL.Hindi.2.0-Tamil.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-Tamil) | 1.15GB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Madraskaaran.2025.UNCUT.1080p.WEB-DL.Hindi.2.0-Tamil.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-Tamil) | 2.48GB"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Shane Nigam, Kalaiyarasan, Niharika Konidela, Aishwarya Dutta, Karunas, Pandiarajan",
+    "trailer": "https://www.youtube.com/watch?v=l7n7o6UXxi8",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Madraskaaran.2025.UNCUT.1080p.WEB-DL.Hindi.2.0-Tamil.5.1.ESub.x264-Fmxbd.com.mkv",
+    "language": "Tamil - Hindi",
+    "releaseDate": "2025-01-10",
+    "genre": "Action, Thriller",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/ijchao39geCZIPmxZJS8MWVd0sh.jpg",
+      "https://image.tmdb.org/t/p/w500/nHlnp1OdYuJeie9PkNrnxzFKkU7.jpg",
+      "https://image.tmdb.org/t/p/w500/qrqi3mCbA8CZf0mP9MfQO4E0Vhn.jpg",
+      "https://image.tmdb.org/t/p/w500/79J3UmjdSr6Bl41lWRMMFHeKOXy.jpg",
+      "https://image.tmdb.org/t/p/w500/yFRJRugk92WlFQZ79OE9jOX1XqX.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795937905095,
     "title": "Mahendragiri Vaaraahi (2026)",
     "category": "South Indian, Fantasy, Thriller, Mystery",
