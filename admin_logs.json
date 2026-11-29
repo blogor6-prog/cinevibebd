@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795935348266,
+    "time": "29/11/2026, 12:55:48",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Colony (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1795934918714,
     "time": "29/11/2026, 12:48:38",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Add Movie",
     "target": "Katukutu Buro (2026)",
     "details": "Published"
-  },
-  {
-    "id": 1795530537046,
-    "time": "24/11/2026, 20:28:57",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "CVBBD Brand Footer SEO",
-    "details": "Active"
   }
 ]
