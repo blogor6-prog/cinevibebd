@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795938575526,
+    "time": "29/11/2026, 13:49:35",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Avaraachan & Sons (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1795938447323,
     "time": "29/11/2026, 13:47:27",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Edit Movie",
     "target": "Nari Choritro Bejay Jotil (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1795599230064,
-    "time": "25/11/2026, 15:33:50",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Movie",
-    "target": "Abar Hawa Bodol (2026)",
     "details": "Published"
   }
 ]
