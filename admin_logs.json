@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795934918714,
+    "time": "29/11/2026, 12:48:38",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Ghost in the Cell (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1795934813234,
     "time": "29/11/2026, 12:46:53",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "CinePatch Engine",
     "target": "CVBBD Brand Footer SEO",
     "details": "Active"
-  },
-  {
-    "id": 1795513809073,
-    "time": "24/11/2026, 15:50:09",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Telegram Post",
-    "target": "Labas Pasok (2026)",
-    "details": "@supersp52"
   }
 ]
