@@ -1,5 +1,49 @@
 [
   {
+    "id": 1795935861453,
+    "title": "Salmokji: Whispering Water (2026)",
+    "category": "Korean, Horror, Thriller",
+    "rating": "6.0",
+    "sortOrder": 141,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/bOl0rJ86WWxVYlQlGttHhHuYiPQ.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Salmokji.Whispering.Water.2026.480p.AMZN.WEB-DL.x264-Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-Korean) | 348MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Salmokji.Whispering.Water.2026.720p.AMZN.WEB-DL.DD5.1.x264-Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-Korean) | 990MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Salmokji.Whispering.Water.2026.1080p.AMZN.WEB-DL.DD5.1.x264-Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-Korean) | 2.15GB"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Kim Hye-yoon, Lee Jong-won, Kim Jun-han, Kim Young-sung, Oh Dong-min, Yoon Jae-chan",
+    "trailer": "https://www.youtube.com/watch?v=eGRQn6woFW0",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Salmokji.Whispering.Water.2026.720p.AMZN.WEB-DL.DD5.1.x264-Fmxbd.com.mkv",
+    "language": "Korean",
+    "releaseDate": "2026-04-08",
+    "genre": "Horror, Thriller",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/edVIvTc8RofOTxoAZN7a5kxIAay.jpg",
+      "https://image.tmdb.org/t/p/w500/u0pvmpa4iUbVm6QqR4MRLwnaYOe.jpg",
+      "https://image.tmdb.org/t/p/w500/azJBbPQiA2iM5yxIxzeIIxffvNF.jpg",
+      "https://image.tmdb.org/t/p/w500/p26qrYBp2DyH5Uv7JjtTPM1Iw1t.jpg",
+      "https://image.tmdb.org/t/p/w500/lZ2OgCaH9mzhRbttqda9dFK2u80.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795935743107,
     "title": "Maharaja Hostel (2026)",
     "category": "South Indian, Horror, Comedy",
