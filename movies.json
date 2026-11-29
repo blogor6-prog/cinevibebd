@@ -1,5 +1,49 @@
 [
   {
+    "id": 1795935346144,
+    "title": "Colony (2026)",
+    "category": "Korean, Horror, Action, Science Fiction",
+    "rating": "8.2",
+    "sortOrder": 137,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/enz3WLx5QU1FUyhXZld04QWIc6N.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Colony.2026.480p.WEB-DL.Hindi-English.ESub.x264-Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-English) | 473MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Colony.2026.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-English) | 1.17GB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Colony.2026.1080p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-English) | 2.59GBHD"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Gianna Jun, Koo Kyo-hwan, Ji Chang-wook, Kim Shin-rock, Shin Hyun-been, Go Soo",
+    "trailer": "https://www.youtube.com/watch?v=LW6dpj1uCK8",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Colony.2026.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-Fmxbd.com.mkv",
+    "language": "Korean",
+    "releaseDate": "2026-05-21",
+    "genre": "Horror, Action, Science Fiction",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
+      "https://image.tmdb.org/t/p/w500/hpBGCnzOvdtQoMyE48gvwp2y5yx.jpg",
+      "https://image.tmdb.org/t/p/w500/cOKATn8lOcvVnOqqV5oYWaI9z2Z.jpg",
+      "https://image.tmdb.org/t/p/w500/pGxUbJ1vKuMYeEjKDokFI7DNbSG.jpg",
+      "https://image.tmdb.org/t/p/w500/84FEpVVbSKYvKXDZJDZXOKBxCEm.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795934916420,
     "title": "Ghost in the Cell (2026)",
     "category": "Horror, Comedy",
