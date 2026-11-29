@@ -1,5 +1,49 @@
 [
   {
+    "id": 1795934797042,
+    "title": "Resident Evil (2026)",
+    "category": "Hollywood, Horror, Science Fiction, Adventure",
+    "rating": "7.5",
+    "sortOrder": 135,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Resident.Evil.2026.480p.WEB-DL.Hindi.ORG-English.ESub.x264-Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-English) | 369MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Resident.Evil.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-English) | 913MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Resident.Evil.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-English) | 1.96GB"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Austin Abrams, Paul Walter Hauser, Kali Reis, Zach Cherry, Johnno Wilson, Shaun W. Loeser",
+    "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-09-16",
+    "genre": "Horror, Science Fiction, Adventure",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+      "https://image.tmdb.org/t/p/w500/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+      "https://image.tmdb.org/t/p/w500/1CIaRYKf3zg2Xyce1CSfCMg2Vfw.jpg",
+      "https://image.tmdb.org/t/p/w500/wlPVfeP99fpTLkTRqlJakRN8d2F.jpg",
+      "https://image.tmdb.org/t/p/w500/3HXw2z4ZddDE1c1wWqrEFT4Bnsr.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795934294932,
     "title": "Hotel Relax (2023)",
     "category": "Series, Bangla, Comedy",
