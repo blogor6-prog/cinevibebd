@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795937656541,
+    "time": "29/11/2026, 13:34:16",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Vampires of the Velvet Lounge (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1795937220822,
     "time": "29/11/2026, 13:27:00",
     "admin": "Main Admin",
@@ -1337,15 +1346,6 @@
     "admin": "Main Admin",
     "role": "Super Admin",
     "action": "Edit Movie",
-    "target": "Saptadingar Guptodhon (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1795598428192,
-    "time": "25/11/2026, 15:20:28",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
     "target": "Saptadingar Guptodhon (2026)",
     "details": "Published"
   }
