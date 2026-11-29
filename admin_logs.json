@@ -1,5 +1,14 @@
 [
   {
+    "id": 1795936773895,
+    "time": "29/11/2026, 13:19:33",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Evil Dead Burn (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1795936035828,
     "time": "29/11/2026, 13:07:15",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Purono Din er Prem (",
-    "details": "Published"
-  },
-  {
-    "id": 1795533996103,
-    "time": "24/11/2026, 21:26:36",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Movie",
-    "target": "Son Of (2026)",
     "details": "Published"
   }
 ]
