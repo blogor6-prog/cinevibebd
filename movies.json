@@ -1,5 +1,49 @@
 [
   {
+    "id": 1795936771535,
+    "title": "Evil Dead Burn (2026)",
+    "category": "Hollywood, Horror",
+    "rating": "7.5",
+    "sortOrder": 143,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Evil.Dead.Burn.480p.DS4K.WEB-DL.Hindi-English.ESub.x264-Fmxbd.com.mkv",
+        "label": "SD 480p | (Hindi-English) | 438MB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Evil.Dead.Burn.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 720p | (Hindi-English) | 1.17GB"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Evil.Dead.Burn.1080p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-Fmxbd.com.mkv",
+        "label": "HD 1080p | (Hindi-English) | 2.42GB"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Souheila Yacoub, Tandi Wright, Hunter Doohan, Luciane Buchanan, Erroll Shand, Maude Davey",
+    "trailer": "https://www.youtube.com/watch?v=RddZObTlmA8",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Evil.Dead.Burn.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-Fmxbd.com.mkv",
+    "language": "English - French",
+    "releaseDate": "2026-07-07",
+    "genre": "Horror",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
+      "https://image.tmdb.org/t/p/w500/A5Tz6ogGt4VV8NESG9oWVct5bo1.jpg",
+      "https://image.tmdb.org/t/p/w500/biwEwIkjZhMUfXzz59bpeDzwYB6.jpg",
+      "https://image.tmdb.org/t/p/w500/7AfTh8FYWbGCZ8BuBwoaofuvwvB.jpg",
+      "https://image.tmdb.org/t/p/w500/69YpigMTzTGurePS8LxMxc0XM0R.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795936033298,
     "title": "Korean Kanakaraju (2026)",
     "category": "South Indian, Comedy, Horror, Action",
