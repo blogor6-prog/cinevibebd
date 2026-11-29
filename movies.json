@@ -1,5 +1,45 @@
 [
   {
+    "id": 1795934294932,
+    "title": "Hotel Relax (2023)",
+    "category": "Series, Bangla, Comedy",
+    "rating": "7.0",
+    "sortOrder": 1346,
+    "trendingOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/hHXjbiBOfNrLcnIQ0DVEq55g4iJ.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Hotel%20Relax%20(2023)%20S01%20Bengali%20BongoBD%20WEB-DL%20480p.mkv",
+        "label": "SD 480p | Bangla | 01 Completed"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Hotel%20Relax%20(2023)%20S01%20Bengali%20BongoBD%20WEB-DL%20720p.mkv",
+        "label": "HD 720p | Bangla | 01 Completed"
+      },
+      {
+        "link": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Hotel%20Relax%20(2023)%20S01%20Bengali%20BongoBD%20WEB-DL%201080p.mkv",
+        "label": "HD 1080p | Bangla | 01 Completed"
+      }
+    ],
+    "badge": "SERIES",
+    "episodes": "",
+    "cast": "Chashi Alam, Mishu Sabbir, Mohammad Saidur Rahman Pavel, Ziaul Hoque Polash, Parsa Evana",
+    "trailer": "https://www.youtube.com/watch?v=SFkW32zHf4E",
+    "bgVideo": "",
+    "watchUrl": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Hotel%20Relax%20(2023)%20S01%20Bengali%20BongoBD%20WEB-DL%20720p.mkv",
+    "language": "Bangla",
+    "releaseDate": "2023-04-24",
+    "genre": "Comedy",
+    "addedDate": "2026-11-29",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/kMNkApA9jCHy7ABVSNRHeuDmxTZ.jpg"
+    ],
+    "draft": false,
+    "expiredLinks": []
+  },
+  {
     "id": 1795932074879,
     "title": "Female 4 (2024)",
     "category": "Bangla, Comedy, Drama",
