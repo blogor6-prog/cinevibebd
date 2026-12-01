@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796096393481,
+    "time": "01/12/2026, 09:39:53",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "New Uploads Go Last",
+    "details": "Active"
+  },
+  {
     "id": 1796096381330,
     "time": "01/12/2026, 09:39:41",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Add Movie",
     "target": "Teach You a Lesson (2026)",
     "details": "Published"
-  },
-  {
-    "id": 1795600937950,
-    "time": "25/11/2026, 16:02:17",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Telegram Post",
-    "target": "Rakkhosh (2026)",
-    "details": "@supersp52"
   }
 ]
