@@ -1,5 +1,15 @@
 [
   {
+    "id": 1796096392126,
+    "name": "New Uploads Go Last",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "",
+    "html": "",
+    "js": "(function() {\n  if (window._cvNewToLastPatched) return;\n  window._cvNewToLastPatched = true;\n\n  var curScript = document.currentScript;\n  var cutoffId = curScript ? Number(curScript.getAttribute('data-cinepatch-js')) : 0;\n  if (!cutoffId || isNaN(cutoffId)) return;\n\n  function moveNewUploadsToLast(list) {\n    if (!Array.isArray(list) || list.length === 0) return list;\n    var oldMovies = [];\n    var newMovies = [];\n    for (var i = 0; i < list.length; i++) {\n      var m = list[i];\n      var mid = Number(m && m.id);\n      if (mid && mid > cutoffId) newMovies.push(m);\n      else oldMovies.push(m);\n    }\n    newMovies.sort(function(a, b) {\n      return Number(a.id) - Number(b.id);\n    });\n    return oldMovies.concat(newMovies);\n  }\n\n  if (typeof window.applyCustomSortOrder === 'function') {\n    var origSort = window.applyCustomSortOrder;\n    window.applyCustomSortOrder = function(list) {\n      var sorted = origSort(list);\n      return moveNewUploadsToLast(sorted);\n    };\n  }\n\n  if (typeof window.updateMovieBuckets === 'function') {\n    var origUpdateBuckets = window.updateMovieBuckets;\n    window.updateMovieBuckets = function() {\n      if (typeof allMovies !== 'undefined' && Array.isArray(allMovies) && allMovies.length > 0) {\n        allMovies = moveNewUploadsToLast(allMovies);\n      }\n      return origUpdateBuckets.apply(this, arguments);\n    };\n  }\n\n  if (typeof allMovies !== 'undefined' && Array.isArray(allMovies) && allMovies.length > 0) {\n    allMovies = moveNewUploadsToLast(allMovies);\n    if (typeof updateMovieBuckets === 'function') updateMovieBuckets();\n    if (typeof initHeroSlider === 'function') initHeroSlider(allMovies);\n    if (typeof renderTrendingSlider === 'function') renderTrendingSlider(allMovies);\n    if (typeof renderHomeSections === 'function') renderHomeSections();\n  }\n})();",
+    "updatedAt": "01/12/2026, 09:39:52"
+  },
+  {
     "id": 1796096379380,
     "name": "Unlimited Pagination",
     "enabled": true,
