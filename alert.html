@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>CineVibeBD - Channel Auto Poster & Movie Radar</title>
+  <title>CineVibeBD - Channel & Social Auto Poster</title>
   <meta name="theme-color" content="#050507">
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -23,7 +23,7 @@
     body { background: var(--bg); color: #fff; padding: 12px 12px 80px; min-height: 100vh; }
 
     .header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; position: sticky; top: 0; background: rgba(5,5,7,0.95); backdrop-filter: blur(10px); padding: 8px 0; z-index: 100; border-bottom: 1px solid var(--border); }
-    .brand h1 { font-size: 17px; font-weight: 800; background: linear-gradient(90deg, #fff, #fda4af, #f97316); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .brand h1 { font-size: 16.5px; font-weight: 800; background: linear-gradient(90deg, #fff, #fda4af, #f97316); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     .header-actions { display: flex; gap: 6px; }
     .icon-pill-btn { background: var(--card); border: 1px solid var(--border); color: #fff; padding: 6px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 700; cursor: pointer; }
     .icon-pill-btn.primary { background: var(--primary); border-color: var(--primary); }
@@ -58,8 +58,9 @@
     .mini-btn { border: none; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 800; cursor: pointer; color: #fff; background: linear-gradient(135deg, #2563eb, #0284c7); }
 
     .card-list { display: flex; flex-direction: column; gap: 10px; }
-    .movie-card { display: flex; gap: 11px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 10px; position: relative; }
+    .movie-card { display: flex; flex-direction: column; gap: 8px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 10px; position: relative; }
     .movie-card.on-site { border-color: rgba(34, 197, 94, 0.5); }
+    .card-top-row { display: flex; gap: 11px; }
     .poster-col { position: relative; width: 82px; flex-shrink: 0; }
     .poster-col img { width: 82px; height: 120px; object-fit: cover; border-radius: 8px; background: #1c1d28; display: block; }
     .play-trailer-chip { position: absolute; bottom: 5px; left: 5px; right: 5px; background: rgba(0,0,0,0.82); border: 1px solid rgba(255,255,255,0.25); color: #fff; font-size: 9.5px; font-weight: 800; text-align: center; padding: 2px 0; border-radius: 5px; cursor: pointer; }
@@ -82,6 +83,18 @@
     .btn-admin { background: linear-gradient(135deg, #f97316, #e11d48); }
     .btn-cp { background: #27272a; border: 1px solid rgba(255,255,255,0.18); }
     .btn-save { background: rgba(250,204,21,0.15); border: 1px solid rgba(250,204,21,0.4); color: #facc15; }
+
+    /* নতুন সোশ্যাল মিডিয়া শেয়ার বার */
+    .social-share-bar { display: flex; flex-wrap: wrap; gap: 5px; padding-top: 8px; border-top: 1px dashed rgba(255,255,255,0.1); align-items: center; }
+    .soc-label { font-size: 10.5px; color: #94a3b8; font-weight: 700; margin-right: 2px; }
+    .soc-btn { border: none; border-radius: 999px; padding: 5px 10px; font-size: 10.5px; font-weight: 800; cursor: pointer; color: #fff; display: inline-flex; align-items: center; gap: 3px; }
+    .soc-pin { background: #E60023; }
+    .soc-x { background: #000000; border: 1px solid rgba(255,255,255,0.3); }
+    .soc-reddit { background: #FF4500; }
+    .soc-threads { background: #1f1f23; border: 1px solid rgba(255,255,255,0.25); }
+    .soc-fb { background: #1877F2; }
+    .soc-all { background: linear-gradient(135deg, #a855f7, #ec4899); }
+    .soc-en { background: #0f172a; border: 1px solid #38bdf8; color: #38bdf8; }
 
     .load-more-btn { width: 100%; margin-top: 12px; padding: 11px; border-radius: 999px; background: var(--card); border: 1px solid var(--border); color: #fff; font-size: 13px; font-weight: 800; cursor: pointer; }
     .news-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
@@ -112,7 +125,7 @@
 
   <div class="header">
     <div class="brand">
-      <h1>🎬 CineVibeBD Channel Hub</h1>
+      <h1>🎬 CineVibe Social & Radar Hub</h1>
     </div>
     <div class="header-actions">
       <button class="icon-pill-btn" onclick="toggleSettings()">⚙️ সেটিংস</button>
@@ -122,6 +135,8 @@
 
   <!-- সেটিংস -->
   <div class="settings-panel" id="settingsPanel">
+    <label>🌐 আপনার USA/English সাইট URL (Pinterest ও সোশ্যাল শেয়ারের জন্য):</label>
+    <input type="text" id="usaSiteUrlInput" value="https://blogor6-prog.github.io/cinevibebd/">
     <label>🤖 চ্যানেল পোস্ট করার Bot Token (আপনার ফোনে সেভ থাকবে):</label>
     <input type="text" id="botTokenInput" placeholder="যেমন: 9241231506:AAH...">
     <label>📢 আপনার টেলিগ্রাম চ্যানেল (@username):</label>
@@ -131,7 +146,7 @@
     <button class="save-btn" onclick="saveConfig()">💾 সেটিংস সেভ করুন</button>
   </div>
 
-  <!-- সার্চ ও সব দেশ / সব ভাষা / জেনার ফিল্টার -->
+  <!-- সার্চ ও ফিল্টার -->
   <div class="search-filter-bar">
     <div class="search-row">
       <input type="text" id="searchQueryInput" placeholder="যেকোনো মুভি বা সিরিজের নাম লিখে খুঁজুন..." onkeydown="if(event.key==='Enter') doLiveSearch()">
@@ -191,7 +206,7 @@
   <div class="bulk-bar">
     <div class="status-msg" id="statusMsg">লোড হচ্ছে... ⏳</div>
     <div id="bulkBtnsWrap">
-      <button class="mini-btn" onclick="bulkSendToChannel()">📢 টপ ৫টি চ্যানেলে পাঠান (৫ সে. পর পর)</button>
+      <button class="mini-btn" onclick="bulkSendToChannel()">📢 টপ ৫টি চ্যানেলে পাঠান</button>
     </div>
   </div>
 
@@ -200,14 +215,14 @@
 
   <div class="toast-banner" id="toastBanner"></div>
 
-  <!-- পৃথিবীর সকল দেশের টিক চিহ্ন মডাল -->
+  <!-- দেশ মডাল -->
   <div class="modal-bg" id="countryModal" onclick="if(event.target===this) closeCountryModal()">
     <div class="modal-box">
       <div class="modal-head">
         <h3>🌍 পৃথিবীর সকল দেশ (টিক চিহ্ন দিন)</h3>
         <button class="modal-close" onclick="closeCountryModal()">✕</button>
       </div>
-      <input type="text" class="country-search" id="countrySearchInput" placeholder="দেশের নাম লিখুন (Bangladesh, India, Korea)..." oninput="renderCountryCheckboxes()">
+      <input type="text" class="country-search" id="countrySearchInput" placeholder="দেশের নাম লিখুন (USA, India, Korea)..." oninput="renderCountryCheckboxes()">
       <div class="country-list-scroll" id="countryListScroll"></div>
       <div class="modal-footer">
         <button style="background:#27272a; color:#fff;" onclick="clearCountries()">সব মুছুন (সব দেশ)</button>
@@ -216,7 +231,7 @@
     </div>
   </div>
 
-  <!-- ট্রেইলার প্রিভিউ মডাল -->
+  <!-- ট্রেইলার মডাল -->
   <div class="modal-bg" id="trailerModal" onclick="if(event.target===this) closeTrailerModal()">
     <div class="modal-box" style="max-width:460px;">
       <div class="modal-head">
@@ -245,6 +260,7 @@
   <script>
     const TMDB_KEY = '8265bd1679663a7ea12ac168da84d2e8';
     const SITE_URL = 'https://cinevibebd.pages.dev/';
+    const DEFAULT_USA_SITE_URL = 'https://blogor6-prog.github.io/cinevibebd/';
     const DEFAULT_ADMIN_URL = 'https://blogor6-prog.github.io/cinevibebd/admin.html';
 
     const LANG_BN = {
@@ -255,18 +271,18 @@
       mr: 'মারাঠি (Marathi)', ru: 'রুশ (Russian)', de: 'জার্মান (German)', it: 'ইতালীয় (Italian)',
       th: 'থাই (Thai)', id: 'ইন্দোনেশীয় (Indonesian)', fa: 'ফার্সি (Persian)'
     };
-    const PRIORITY_LANGS = ['bn', 'hi', 'en', 'ta', 'te', 'ml', 'kn', 'ko', 'ja', 'ur', 'tr', 'zh', 'es', 'fr', 'ar', 'th', 'id'];
+    const PRIORITY_LANGS = ['en', 'bn', 'hi', 'ta', 'te', 'ml', 'kn', 'ko', 'ja', 'ur', 'tr', 'zh', 'es', 'fr', 'ar', 'th', 'id'];
 
     const COUNTRY_BN = {
-      BD: '🇧🇩 বাংলাদেশ (Bangladesh)', IN: '🇮🇳 ভারত (India)', US: '🇺🇸 আমেরিকা (USA)',
-      GB: '🇬🇧 যুক্তরাজ্য (UK)', KR: '🇰🇷 দক্ষিণ কোরিয়া (South Korea)', JP: '🇯🇵 জাপান (Japan)',
+      US: '🇺🇸 আমেরিকা (USA)', GB: '🇬🇧 যুক্তরাজ্য (UK)', CA: '🇨🇦 কানাডা (Canada)', AU: '🇦🇺 অস্ট্রেলিয়া (Australia)',
+      BD: '🇧🇩 বাংলাদেশ (Bangladesh)', IN: '🇮🇳 ভারত (India)', KR: '🇰🇷 দক্ষিণ কোরিয়া (South Korea)', JP: '🇯🇵 জাপান (Japan)',
       PK: '🇵🇰 পাকিস্তান (Pakistan)', TR: '🇹🇷 তুরস্ক (Turkey)', FR: '🇫🇷 ফ্রান্স (France)',
       CN: '🇨🇳 চীন (China)', ES: '🇪🇸 স্পেন (Spain)', DE: '🇩🇪 জার্মানি (Germany)',
       IT: '🇮🇹 ইতালি (Italy)', RU: '🇷🇺 রাশিয়া (Russia)', AE: '🇦🇪 আরব আমিরাত (UAE)',
       SA: '🇸🇦 সৌদি আরব (Saudi Arabia)', TH: '🇹🇭 থাইল্যান্ড (Thailand)', ID: '🇮🇩 ইন্দোনেশিয়া (Indonesia)',
-      MY: '🇲🇾 মালয়েশিয়া (Malaysia)', CA: '🇨🇦 কানাডা (Canada)', AU: '🇦🇺 অস্ট্রেলিয়া (Australia)'
+      MY: '🇲🇾 মালয়েশিয়া (Malaysia)'
     };
-    const PRIORITY_COUNTRIES = ['BD', 'IN', 'US', 'KR', 'GB', 'JP', 'PK', 'TR', 'FR', 'CN', 'ES', 'DE', 'IT', 'TH', 'ID', 'AE', 'SA'];
+    const PRIORITY_COUNTRIES = ['US', 'GB', 'CA', 'AU', 'BD', 'IN', 'KR', 'JP', 'PK', 'TR', 'FR', 'CN', 'ES', 'DE', 'IT', 'TH', 'ID'];
 
     const GENRE_MAP = { 28:'Action',12:'Adventure',16:'Animation',35:'Comedy',80:'Crime',99:'Documentary',18:'Drama',10751:'Family',14:'Fantasy',36:'History',27:'Horror',10402:'Music',9648:'Mystery',10749:'Romance',878:'Sci-Fi',53:'Thriller',10752:'War',37:'Western',10759:'Action & Adventure',10765:'Sci-Fi & Fantasy' };
 
@@ -299,6 +315,7 @@
 
     function toggleSettings() { document.getElementById('settingsPanel').classList.toggle('open'); }
     function loadConfig() {
+      document.getElementById('usaSiteUrlInput').value = localStorage.getItem('cv_usa_site_url') || DEFAULT_USA_SITE_URL;
       document.getElementById('botTokenInput').value = localStorage.getItem('cv_alert_token') || '';
       document.getElementById('channelIdInput').value = localStorage.getItem('cv_alert_channel') || '@supersp52';
       let savedAdminUrl = localStorage.getItem('cv_alert_admin_url') || '';
@@ -309,6 +326,7 @@
       document.getElementById('adminPanelUrlInput').value = savedAdminUrl;
     }
     function saveConfig() {
+      localStorage.setItem('cv_usa_site_url', document.getElementById('usaSiteUrlInput').value.trim() || DEFAULT_USA_SITE_URL);
       localStorage.setItem('cv_alert_token', document.getElementById('botTokenInput').value.trim());
       localStorage.setItem('cv_alert_channel', document.getElementById('channelIdInput').value.trim());
       localStorage.setItem('cv_alert_admin_url', document.getElementById('adminPanelUrlInput').value.trim() || DEFAULT_ADMIN_URL);
@@ -341,6 +359,101 @@
       const clean = cleanTitleNorm(title);
       if (clean.length < 2) return null;
       return uploadedMoviesList.find(m => m.norm === clean || m.norm.includes(clean) || clean.includes(m.norm)) || null;
+    }
+
+    /* === নতুন: USA/English সোশ্যাল মিডিয়া শেয়ার ফাংশন === */
+    function buildUsaSharePayload(m) {
+      const baseUsaUrl = (document.getElementById('usaSiteUrlInput')?.value || DEFAULT_USA_SITE_URL).trim();
+      const rawTitle = m.title || m.name || 'Must Watch Movie';
+      const rel = m.release_date || m.first_air_date || '2026';
+      const year = rel.split('-')[0] || '2026';
+      const rate = m.vote_average ? Number(m.vote_average).toFixed(1) : '8.0';
+      const genres = (m.genre_ids || []).map(id => GENRE_MAP[id]).filter(Boolean).slice(0, 3).join(', ') || 'Movies';
+      const isTv = (m._mediaType || (m.first_air_date ? 'tv' : 'movie')) === 'tv';
+
+      const matched = findMovieOnSite(rawTitle);
+      const cleanBase = baseUsaUrl.endsWith('/') ? baseUsaUrl : baseUsaUrl + '/';
+      const targetUrl = matched ? `${cleanBase}?id=${matched.id}` : cleanBase;
+
+      // Pinterest-এর জন্য হাই কোয়ালিটি পোস্টার
+      const posterUrl = m.poster_path ? `https://image.tmdb.org/t/p/w780${m.poster_path}` : '';
+
+      const cleanTag = rawTitle.replace(/[^a-zA-Z0-9]/g, '');
+      const genreTags = genres.split(',').map(g => '#' + g.trim().replace(/[^a-zA-Z0-9]/g, '') + 'Movies').join(' ');
+      const hashtags = `#${cleanTag} ${genreTags} #Movies${year} #WhatToWatch #MovieWatchlist #NetflixMovies`;
+
+      const seoTitle = `${rawTitle} (${year}) | IMDb ${rate}/10 - Official Trailer, Cast & Streaming Info`;
+      const shortHook = `🎬 ${rawTitle} (${year}) — ⭐ ${rate}/10 (${genres})\n\nCheck out the official trailer, full cast, release details & where to watch this ${isTv ? 'series' : 'movie'} online! 👇`;
+      const fullPinDesc = `${seoTitle}\n\nLooking for what to watch tonight? ${rawTitle} (${year}) is trending in ${genres}! Tap the link to explore the full cast, IMDb rating, scenes, and streaming options.\n\n${hashtags}`;
+      const fullSocialCopy = `${shortHook}\n🔗 ${targetUrl}\n\n${hashtags}`;
+
+      return { seoTitle, shortHook, fullPinDesc, fullSocialCopy, targetUrl, posterUrl, hashtags, rawTitle };
+    }
+
+    function shareSocial(idx, platform) {
+      const m = currentItems[idx];
+      if (!m) return;
+      const p = buildUsaSharePayload(m);
+
+      // পপ-আপ ব্লক এড়াতে কপি ব্যাকগ্রাউন্ডে করে সাথে সাথে উইন্ডো খোলা হচ্ছে
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(p.fullSocialCopy).catch(() => {});
+      }
+
+      let shareUrl = '';
+      if (platform === 'pinterest') {
+        shareUrl = `https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(p.targetUrl)}&media=${encodeURIComponent(p.posterUrl)}&description=${encodeURIComponent(p.fullPinDesc)}`;
+        setStatus(`📌 "${p.rawTitle}" Pinterest-এ ওপেন হচ্ছে! (ডিসক্রিপশন কপিও হয়েছে)`, true);
+      } else if (platform === 'x') {
+        shareUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(p.shortHook + '\n\n' + p.hashtags)}&url=${encodeURIComponent(p.targetUrl)}`;
+        setStatus(`𝕏 "${p.rawTitle}" X (Twitter)-এ ওপেন হচ্ছে!`, true);
+      } else if (platform === 'reddit') {
+        shareUrl = `https://www.reddit.com/submit?url=${encodeURIComponent(p.targetUrl)}&title=${encodeURIComponent(p.seoTitle)}`;
+        setStatus(`🤖 "${p.rawTitle}" Reddit-এ ওপেন হচ্ছে!`, true);
+      } else if (platform === 'threads') {
+        shareUrl = `https://www.threads.net/intent/post?text=${encodeURIComponent(p.fullSocialCopy)}`;
+        setStatus(`🧵 "${p.rawTitle}" Threads-এ ওপেন হচ্ছে!`, true);
+      } else if (platform === 'fb') {
+        shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(p.targetUrl)}`;
+        setStatus(`📘 Facebook শেয়ার ওপেন হচ্ছে! (ক্যাপশন কপি হয়েছে, Paste করুন)`, true);
+      }
+
+      if (shareUrl) {
+        window.open(shareUrl, '_blank');
+      }
+    }
+
+    async function shareNativeAll(idx) {
+      const m = currentItems[idx];
+      if (!m) return;
+      const p = buildUsaSharePayload(m);
+      if (navigator.clipboard) navigator.clipboard.writeText(p.fullSocialCopy).catch(() => {});
+
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: p.seoTitle,
+            text: `${p.shortHook}\n\n${p.hashtags}`,
+            url: p.targetUrl
+          });
+          setStatus(`✅ শেয়ার সম্পন্ন হয়েছে!`, true);
+        } catch (err) {
+          setStatus(`📋 ক্যাপশন কপি হয়েছে! যেকোনো অ্যাপে Paste করুন।`, true);
+        }
+      } else {
+        setStatus(`📋 আপনার ব্রাউজার ডিরেক্ট শেয়ার সাপোর্ট করে না, ক্যাপশন কপি হয়েছে!`, true);
+      }
+    }
+
+    function copyEnglishSeoPost(idx) {
+      const m = currentItems[idx];
+      if (!m) return;
+      const p = buildUsaSharePayload(m);
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(p.fullSocialCopy).then(() => {
+          setStatus(`🇺🇸 "${p.rawTitle}"-এর ইংরেজি SEO ক্যাপশন ও লিংক কপি হয়েছে!`, true);
+        });
+      }
     }
 
     async function loadAllLanguages() {
@@ -962,27 +1075,41 @@
 
         return `
           <div class="movie-card ${matched ? 'on-site' : ''}">
-            <div class="poster-col">
-              <img src="${img}" alt="${esc(name)}" loading="lazy">
-              <div class="play-trailer-chip" onclick="previewTrailer(${idx})">▶ ট্রেইলার</div>
-            </div>
-            <div class="item-body">
-              <div>
-                <div class="badges-line">
-                  <span class="badge b-yellow">⭐ ${rate}</span>
-                  <span class="badge b-blue">📅 ${rel}</span>
-                  ${m._mediaType === 'tv' ? '<span class="badge b-purple">SERIES</span>' : ''}
-                  ${matched ? '<span class="badge b-green">✅ সাইটে আছে</span>' : '<span class="badge b-red">নতুন</span>'}
+            <div class="card-top-row">
+              <div class="poster-col">
+                <img src="${img}" alt="${esc(name)}" loading="lazy">
+                <div class="play-trailer-chip" onclick="previewTrailer(${idx})">▶ ট্রেইলার</div>
+              </div>
+              <div class="item-body">
+                <div>
+                  <div class="badges-line">
+                    <span class="badge b-yellow">⭐ ${rate}</span>
+                    <span class="badge b-blue">📅 ${rel}</span>
+                    ${m._mediaType === 'tv' ? '<span class="badge b-purple">SERIES</span>' : ''}
+                    ${matched ? '<span class="badge b-green">✅ সাইটে আছে</span>' : '<span class="badge b-red">নতুন</span>'}
+                  </div>
+                  <div class="item-title">${esc(name)}</div>
+                  <div class="item-meta">🎭 ${esc(genres)}<br>🗣️ ${esc(lang)}</div>
                 </div>
-                <div class="item-title">${esc(name)}</div>
-                <div class="item-meta">🎭 ${esc(genres)}<br>🗣️ ${esc(lang)}</div>
+                <div class="btn-row">
+                  <button class="act-btn btn-admin" onclick="sendToAdminPanel(${idx})">⚡ এডমিন প্যানেলে পাঠান</button>
+                  <button class="act-btn btn-ch" onclick="sendToChannel(${idx})">📢 চ্যানেলে</button>
+                  <button class="act-btn btn-cp" onclick="copyMovieText(${idx})">📋 কপি</button>
+                  <button class="act-btn btn-save" onclick="toggleSaveMovie(${idx})">${isSaved ? '★ সেভড' : '☆ সেভ'}</button>
+                </div>
               </div>
-              <div class="btn-row">
-                <button class="act-btn btn-admin" onclick="sendToAdminPanel(${idx})">⚡ এডমিন প্যানেলে পাঠান</button>
-                <button class="act-btn btn-ch" onclick="sendToChannel(${idx})">📢 চ্যানেলে পাঠান</button>
-                <button class="act-btn btn-cp" onclick="copyMovieText(${idx})">📋 কপি</button>
-                <button class="act-btn btn-save" onclick="toggleSaveMovie(${idx})">${isSaved ? '★ সেভড' : '☆ সেভ'}</button>
-              </div>
+            </div>
+
+            <!-- নতুন USA সোশ্যাল মিডিয়া অটো-শেয়ার বার -->
+            <div class="social-share-bar">
+              <span class="soc-label">🚀 শেয়ার:</span>
+              <button class="soc-btn soc-pin" onclick="shareSocial(${idx}, 'pinterest')">📌 Pinterest</button>
+              <button class="soc-btn soc-x" onclick="shareSocial(${idx}, 'x')">𝕏 Post</button>
+              <button class="soc-btn soc-reddit" onclick="shareSocial(${idx}, 'reddit')">🤖 Reddit</button>
+              <button class="soc-btn soc-threads" onclick="shareSocial(${idx}, 'threads')">🧵 Threads</button>
+              <button class="soc-btn soc-fb" onclick="shareSocial(${idx}, 'fb')">📘 FB</button>
+              <button class="soc-btn soc-all" onclick="shareNativeAll(${idx})">📲 সব অ্যাপ</button>
+              <button class="soc-btn soc-en" onclick="copyEnglishSeoPost(${idx})">🇺🇸 EN কপি</button>
             </div>
           </div>
         `;
