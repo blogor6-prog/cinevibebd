@@ -44,7 +44,6 @@
     }
     .wp-textarea { min-height: 95px; font-family: monospace; font-size: 12px; resize: vertical; }
     .wp-input:focus, .wp-select:focus, .wp-textarea:focus { border-color: var(--purple); box-shadow: 0 0 0 2px rgba(139,92,246,0.2); }
-    .input-expired { border-color: var(--red) !important; background: rgba(239,68,68,0.08) !important; }
 
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 14px;
@@ -76,7 +75,7 @@
 
     .shell { display: none; padding-top: 54px; min-height: 100vh; }
     .sidebar {
-      position: fixed; top: 54px; left: 0; bottom: 0; width: 238px; background: var(--bg-panel);
+      position: fixed; top: 54px; left: 0; bottom: 0; width: 242px; background: var(--bg-panel);
       border-right: 1px solid var(--border); overflow-y: auto; z-index: 900; transition: transform 0.2s ease; padding: 12px 10px;
     }
     .menu-item {
@@ -90,20 +89,9 @@
     .pill-count.purple { background: var(--purple); }
     .pill-count.amber { background: var(--amber); color: #111; }
 
-    .main { margin-left: 238px; padding: 18px; }
+    .main { margin-left: 242px; padding: 18px; }
     .page-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
     .page-title { font-size: 21px; font-weight: 800; }
-
-    /* Status Bar */
-    .auto-bar {
-      background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--green);
-      border-radius: 10px; padding: 11px 14px; margin-bottom: 16px; display: flex; align-items: center;
-      justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px;
-    }
-    .auto-bar.off { border-left-color: var(--muted); }
-    .scan-progress { display: none; background: var(--bg-card); border: 1px solid var(--blue); border-radius: 10px; padding: 12px 14px; margin-bottom: 16px; }
-    .progress-track { width: 100%; height: 8px; background: #090a0f; border-radius: 999px; overflow: hidden; margin-top: 8px; }
-    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--purple), var(--blue)); transition: width 0.2s; }
 
     /* Stats Grid */
     .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 12px; margin-bottom: 18px; }
@@ -114,12 +102,22 @@
     .stat-card:hover { transform: translateY(-2px); border-color: var(--purple); }
     .stat-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: linear-gradient(90deg, var(--purple), var(--blue)); }
     .stat-card.live::before { background: linear-gradient(90deg, #22c55e, #06b6d4); }
-    .stat-card.red::before { background: #ef4444; }
+    .stat-card.danger::before { background: var(--red); }
     .stat-card.amber::before { background: #f59e0b; }
-    .stat-num { font-size: 25px; font-weight: 800; display: flex; align-items: center; gap: 7px; }
+    .stat-num { font-size: 25px; font-weight: 800; display: flex; align-items: center; justify-content: space-between; gap: 7px; }
     .stat-label { font-size: 12px; color: var(--muted); font-weight: 600; margin-top: 2px; }
     .live-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); animation: pulseLive 1.5s infinite; }
     @keyframes pulseLive { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(1.25); } }
+
+    /* Auto-Checker Bar */
+    .auto-check-bar {
+      background: linear-gradient(135deg, rgba(139,92,246,0.14), rgba(59,130,246,0.12));
+      border: 1px solid var(--border); border-radius: 12px; padding: 12px 15px; margin-bottom: 16px;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    .progress-bar-wrap { width: 100%; margin-top: 8px; display: none; }
+    .progress-track { width: 100%; height: 7px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; margin-top: 5px; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--purple), var(--cyan)); transition: width 0.25s; }
 
     /* Cards & Tables */
     .card { background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 12px; margin-bottom: 16px; overflow: hidden; }
@@ -130,7 +128,6 @@
     .filter-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
     .filter-tab { padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--bg-card); border: 1px solid var(--border-soft); color: var(--muted); cursor: pointer; }
     .filter-tab.active { background: linear-gradient(135deg, var(--purple), var(--blue)); color: #fff; border-color: transparent; }
-    .filter-tab.red-tab.active { background: var(--red); }
 
     .bulk-bar {
       display: none; background: rgba(139,92,246,0.16); border: 1px solid var(--purple); border-radius: 10px;
@@ -142,22 +139,20 @@
     table.tbl th, table.tbl td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border-soft); vertical-align: middle; }
     table.tbl th { background: rgba(255,255,255,0.03); color: #cbd5e1; font-weight: 700; }
     table.tbl tr:hover { background: rgba(139,92,246,0.06); }
-    table.tbl tr.row-expired { background: rgba(239,68,68,0.12) !important; }
-    table.tbl tr.row-expired td:first-child { border-left: 4px solid var(--red); }
+    table.tbl tr.row-expired { background: rgba(239, 68, 68, 0.14) !important; border-left: 4px solid var(--red); }
 
     .thumb-img { width: 40px; height: 56px; object-fit: cover; border-radius: 6px; background: #090a0f; }
     .badge { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; background: #1e2235; color: #cbd5e1; }
     .badge-ok { background: rgba(34,197,94,0.16); color: #4ade80; border: 1px solid rgba(34,197,94,0.35); }
     .badge-warn { background: rgba(245,158,11,0.16); color: #fbbf24; border: 1px solid rgba(245,158,11,0.35); }
-    .badge-expired { background: rgba(239,68,68,0.22); color: #fca5a5; border: 1px solid rgba(239,68,68,0.5); }
+    .badge-dead { background: rgba(239,68,68,0.2); color: #fca5a5; border: 1px solid rgba(239,68,68,0.45); }
     .badge-draft { background: rgba(148,163,184,0.2); color: #e2e8f0; border: 1px solid rgba(148,163,184,0.4); }
     .badge-purple { background: rgba(139,92,246,0.22); color: #c4b5fd; border: 1px solid rgba(139,92,246,0.4); }
 
     .eye-btn { display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border); background: #1e2235; color: #fff; cursor: pointer; font-size: 12px; font-weight: 700; }
-    .eye-btn.eye-red { background: var(--red); border-color: #f87171; animation: pulseRed 1.5s infinite; }
-    @keyframes pulseRed { 0% { box-shadow: 0 0 0 0 rgba(239,68,68,0.5); } 70% { box-shadow: 0 0 0 7px rgba(239,68,68,0); } 100% { box-shadow: 0 0 0 0 rgba(239,68,68,0); } }
+    .eye-btn.dead { background: rgba(239,68,68,0.25); border-color: var(--red); color: #fecaca; animation: pulseLive 1.8s infinite; }
 
-    /* Radar Queue Cards */
+    /* Radar & Patch Cards */
     .radar-item-card {
       display: flex; gap: 14px; background: rgba(255,255,255,0.025); border: 1px solid rgba(245,158,11,0.35);
       border-radius: 12px; padding: 12px; margin-bottom: 12px; align-items: flex-start; flex-wrap: wrap;
@@ -165,7 +160,6 @@
     .radar-item-poster { width: 72px; height: 105px; object-fit: cover; border-radius: 8px; background: #090a0f; flex-shrink: 0; }
     .radar-item-body { flex: 1; min-width: 220px; }
 
-    /* CinePatch Cards */
     .patch-card {
       background: rgba(255,255,255,0.025); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-bottom: 10px;
     }
@@ -188,6 +182,9 @@
     }
     .lang-chip-btn.active { background: rgba(59,130,246,0.28); border-color: var(--blue); color: #93c5fd; }
 
+    .wp-check-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 13px; font-weight: 700; cursor: pointer; color: #e2e8f0; }
+    .wp-check-row input { width: 16px; height: 16px; accent-color: var(--purple); }
+
     .builder-row { display: flex; gap: 6px; align-items: center; margin-bottom: 8px; flex-wrap: wrap; }
     .ep-card { border: 1px solid var(--border); border-radius: 10px; padding: 10px; margin-bottom: 10px; background: rgba(255,255,255,0.02); }
     .ep-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
@@ -204,7 +201,6 @@
     .eye-item { border: 1px solid var(--border-soft); border-radius: 8px; padding: 10px; margin-bottom: 8px; background: var(--bg-input); }
     .eye-item.dead { border-color: rgba(239,68,68,0.5); background: rgba(239,68,68,0.08); }
     .eye-item.ok { border-color: rgba(34,197,94,0.4); background: rgba(34,197,94,0.06); }
-    .eye-url { font-size: 12px; color: #60a5fa; word-break: break-all; display: block; margin: 4px 0; }
 
     .toast { position: fixed; bottom: 20px; right: 20px; background: #1e2235; border: 1px solid var(--border); border-left: 4px solid var(--green); color: #fff; padding: 11px 16px; border-radius: 8px; font-size: 13px; font-weight: 700; z-index: 3000; display: none; max-width: 350px; box-shadow: 0 10px 30px rgba(0,0,0,0.6); }
     .toast.error { border-left-color: var(--red); }
@@ -224,11 +220,11 @@
 
   <div class="toast" id="toastBox"></div>
 
-  <!-- EYE MODAL -->
+  <!-- EYE INSPECT MODAL -->
   <div class="modal-backdrop" id="eyeModalBackdrop" onclick="if(event.target===this) closeModal('eyeModalBackdrop')">
     <div class="modal">
       <div class="modal-head">
-        <strong id="eyeModalHeader">👁️ লিংক স্ট্যাটাস রিপোর্ট</strong>
+        <strong id="eyeModalTitle">👁️ লিংক রিপোর্ট ও প্রিভিউ</strong>
         <button class="btn btn-sm btn-secondary" onclick="closeModal('eyeModalBackdrop')">✕ বন্ধ</button>
       </div>
       <div class="modal-body" id="eyeModalBody"></div>
@@ -239,10 +235,21 @@
   <div class="modal-backdrop" id="testModalBackdrop" onclick="if(event.target===this) closeTestModal()">
     <div class="modal" style="max-width:560px;">
       <div class="modal-head">
-        <strong>▶ ইন-এডিটর লিংক টেস্ট</strong>
+        <strong>▶ ইন-এডিটর লিংক প্রিভিউ</strong>
         <button class="btn btn-sm btn-secondary" onclick="closeTestModal()">✕ বন্ধ</button>
       </div>
       <div class="modal-body" id="testModalBody"></div>
+    </div>
+  </div>
+
+  <!-- TODAY DOWNLOADS MODAL -->
+  <div class="modal-backdrop" id="todayDlModalBackdrop" onclick="if(event.target===this) closeModal('todayDlModalBackdrop')">
+    <div class="modal" style="max-width:540px;">
+      <div class="modal-head">
+        <strong>📅 আজকের ডাউনলোড হওয়া মুভি (<span id="todayModalDateTxt"></span>)</strong>
+        <button class="btn btn-sm btn-secondary" onclick="closeModal('todayDlModalBackdrop')">✕ বন্ধ</button>
+      </div>
+      <div class="modal-body" id="todayDlModalBody"></div>
     </div>
   </div>
 
@@ -252,7 +259,7 @@
       <div class="login-logo">
         <div class="login-badge">🎬</div>
         <h1 class="brand-txt" style="font-size:24px;">CineVibeBD Pro Admin</h1>
-        <p style="font-size:12.5px; color:var(--muted);">Dark Dashboard · Smart Checker · CinePatch Engine</p>
+        <p style="font-size:12.5px; color:var(--muted);">Dark Dashboard · Smart Link Checker · AdminPatch</p>
       </div>
       <div class="login-card">
         <div id="loginRadarNotice" style="display:none; background:rgba(245,158,11,0.16); border:1px solid #f59e0b; color:#fde68a; padding:9px 11px; border-radius:8px; font-size:12.5px; margin-bottom:12px; font-weight:700;"></div>
@@ -261,7 +268,7 @@
           <input type="text" id="ghUser" class="wp-input" value="blogor6-prog" autocapitalize="none" autocorrect="off">
         </div>
         <div class="form-group">
-          <label>GitHub Repository</label>
+          <label>GitHub Repository নাম</label>
           <input type="text" id="ghRepo" class="wp-input" value="cinevibebd" autocapitalize="none" autocorrect="off">
         </div>
         <div class="form-group">
@@ -271,7 +278,7 @@
         <div class="two-col">
           <div class="form-group">
             <label>আপনার নাম (Admin/Editor)</label>
-            <input type="text" id="loginAdminName" class="wp-input" value="Main Admin" placeholder="যেমন: Shorif">
+            <input type="text" id="loginAdminName" class="wp-input" value="Main Admin" placeholder="যেমন: Suaib">
           </div>
           <div class="form-group">
             <label>পাসওয়ার্ড</label>
@@ -306,6 +313,7 @@
       </div>
       <div class="menu-item" data-tab="allMovies" onclick="switchTab('allMovies', 'All')"><span>🎬 সব মুভি (All)</span></div>
       <div class="menu-item" data-tab="addMovie" onclick="openAddNewMovie()"><span>➕ নতুন মুভি যোগ</span></div>
+      <div class="menu-item" data-tab="seriesOnly" onclick="switchTab('allMovies', 'Series')"><span>📺 ওয়েব সিরিজ</span></div>
       <div class="menu-item" data-tab="expiredOnly" onclick="switchTab('allMovies', 'Expired')">
         <span>🔴 মেয়াদ শেষ লিংক</span><span class="pill-count" id="sideExpiredBadge">0</span>
       </div>
@@ -319,6 +327,9 @@
       <div class="menu-item" data-tab="cinePatch" onclick="switchTab('cinePatch')">
         <span>🧩 CinePatch Engine</span><span class="pill-count purple" id="sidePatchBadge">0</span>
       </div>
+      <div class="menu-item" data-tab="adminPatch" onclick="switchTab('adminPatch')">
+        <span>🛠️ AdminPatch Engine</span><span class="pill-count amber" id="sideAdminPatchBadge">0</span>
+      </div>
       <div class="menu-item" data-tab="ads" onclick="switchTab('ads')"><span>📢 বিজ্ঞাপন পরিচালনা</span></div>
       <div class="menu-item" data-tab="trash" onclick="switchTab('trash')">
         <span>🗑️ ট্র্যাশ (পুনরুদ্ধার)</span><span class="pill-count purple" id="sideTrashBadge">0</span>
@@ -328,33 +339,12 @@
     </aside>
 
     <main class="main">
-      <!-- AUTO CHECK BAR -->
-      <div class="auto-bar" id="autoCheckBar">
-        <div>
-          <strong id="autoCheckLabel">⏰ ১ ঘণ্টা পর পর স্মার্ট অটো-চেক: চালু</strong>
-          <span id="autoCheckTimerText" style="margin-left:8px; color:#60a5fa; font-weight:700;"></span>
-          <span id="lastScanTimeText" style="margin-left:8px; color:var(--muted); font-size:12px;"></span>
-        </div>
-        <div style="display:flex; gap:6px; flex-wrap:wrap;">
-          <button class="btn btn-sm btn-secondary" id="btnToggleAuto" onclick="toggleAutoCheck()">⏸️ বন্ধ</button>
-          <button class="btn btn-sm btn-secondary" onclick="clearAllExpiredMarks()">🧹 লাল ক্লিয়ার</button>
-          <button class="btn btn-sm btn-danger" onclick="scanAllMoviesLinks(true)">⚡ সব চেক করুন</button>
-        </div>
-      </div>
-
-      <div class="scan-progress" id="scanProgressBox">
-        <div style="display:flex; justify-content:space-between; align-items:center; font-size:13px; font-weight:700;">
-          <span id="scanProgressText">🔍 লিংক চেক হচ্ছে...</span>
-          <button class="btn btn-sm btn-danger" onclick="scanCancelled=true">থামান</button>
-        </div>
-        <div class="progress-track"><div class="progress-fill" id="scanProgressFill"></div></div>
-      </div>
-
       <!-- DASHBOARD -->
       <section id="tabDashboard">
         <div class="page-header">
           <h2 class="page-title">📊 ড্যাশবোর্ড ও লাইভ অ্যানালিটিক্স</h2>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-secondary" id="btnUploadLastToggle" onclick="toggleUploadLastMode()">📥 আপলোড: সবার সামনে (Normal)</button>
             <button class="btn btn-amber" id="dashRadarQuickBtn" style="display:none;" onclick="switchTab('radarQueue')">📥 র‍্যাডার কিউ দেখুন (<span id="dashRadarCount">0</span>)</button>
             <button class="btn btn-secondary" onclick="refreshEverythingNow()">🔄 সম্পূর্ণ রিফ্রেশ</button>
             <button class="btn btn-success" id="btnImportSheet" onclick="importFromGoogleSheet()">📥 Google Sheet ইমপোর্ট</button>
@@ -370,9 +360,26 @@
           <div class="card-body" id="dashRadarPreviewList"></div>
         </div>
 
+        <div class="auto-check-bar">
+          <div>
+            <strong>⏱️ ১ ঘণ্টা পরপর লিংক অটো-চেকার</strong>
+            <span class="badge badge-ok" id="autoCheckStatusBadge" style="margin-left:6px;">চালু</span>
+            <div style="font-size:12px; color:var(--muted); margin-top:2px;" id="lastScanTimeText">শেষ স্ক্যান: এখনো হয়নি</div>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-sm btn-secondary" id="btnToggleAutoCheck" onclick="toggleAutoCheck()">অটো-চেক বন্ধ করুন</button>
+            <button class="btn btn-sm" id="btnScanAllLinks" onclick="scanAllMoviesLinks()">🔍 সব লিংক এখনই চেক</button>
+            <button class="btn btn-sm btn-secondary" id="btnClearExpired" onclick="clearAllExpiredMarks()">🧹 লাল মার্ক ক্লিয়ার</button>
+          </div>
+          <div class="progress-bar-wrap" id="scanProgressBox">
+            <div style="font-size:12px; color:#c4b5fd;" id="scanProgressText">স্ক্যান হচ্ছে...</div>
+            <div class="progress-track"><div class="progress-fill" id="scanProgressFill"></div></div>
+          </div>
+        </div>
+
         <div class="stats-grid">
           <div class="stat-card live" onclick="refreshLiveAnalytics(true)">
-            <div class="stat-num"><span class="live-dot"></span><span id="statLiveUsers">0</span></div>
+            <div class="stat-num"><span style="display:inline-flex;align-items:center;gap:7px;"><span class="live-dot"></span><span id="statLiveUsers">0</span></span></div>
             <div class="stat-label">🟢 এখন সাইটে Active</div>
           </div>
           <div class="stat-card live">
@@ -380,20 +387,24 @@
             <div class="stat-label">📥 মোট ডাউনলোড</div>
           </div>
           <div class="stat-card">
-            <div class="stat-num" id="statTodayDownloads">0</div>
+            <div class="stat-num"><span id="statTodayDownloads">0</span><button type="button" class="eye-btn" onclick="event.stopPropagation(); openTodayDownloadsModal()">👁️ দেখুন</button></div>
             <div class="stat-label">📅 আজকের ডাউনলোড</div>
           </div>
           <div class="stat-card" onclick="switchTab('allMovies', 'All')">
             <div class="stat-num" id="statTotalMovies">0</div>
             <div class="stat-label">🎬 মোট মুভি ও সিরিজ</div>
           </div>
+          <div class="stat-card">
+            <div class="stat-num" id="statSeries" style="color:#c4b5fd;">0</div>
+            <div class="stat-label">📺 ওয়েব সিরিজ</div>
+          </div>
+          <div class="stat-card danger" onclick="switchTab('allMovies', 'Expired')">
+            <div class="stat-num" id="statExpired" style="color:#f87171;">0</div>
+            <div class="stat-label">🔴 মেয়াদ শেষ লিংক</div>
+          </div>
           <div class="stat-card amber" onclick="switchTab('radarQueue')">
             <div class="stat-num" id="statRadarCount" style="color:#fbbf24;">0</div>
             <div class="stat-label">📥 ইনকামিং (Radar)</div>
-          </div>
-          <div class="stat-card red" onclick="switchTab('allMovies', 'Expired')">
-            <div class="stat-num" id="statExpired" style="color:#f87171;">0</div>
-            <div class="stat-label">🔴 মেয়াদ শেষ লিংক</div>
           </div>
           <div class="stat-card amber" onclick="switchTab('reports')">
             <div class="stat-num" id="statReports" style="color:#fbbf24;">0</div>
@@ -401,23 +412,23 @@
           </div>
         </div>
 
+        <div class="card" id="expiredSummaryCard" style="display:none; border-color:rgba(239,68,68,0.5);">
+          <div class="card-head" style="background:rgba(239,68,68,0.14); color:#fecaca;">
+            <span>🔴 যেসব মুভির লিংক ভেঙেছে / মেয়াদ শেষ (চোখের আইকন 👁️ ক্লিক করে দেখুন)</span>
+            <button class="btn btn-sm btn-danger" onclick="switchTab('allMovies', 'Expired')">সব দেখুন ➔</button>
+          </div>
+          <div class="card-body" id="expiredSummaryList"></div>
+        </div>
+
         <div class="two-col">
           <div class="card">
-            <div class="card-head"><span>🔥 সবচেয়ে বেশি ডাউনলোড হওয়া মুভি</span><span style="font-size:11.5px; color:var(--muted);" id="gasStatusHint"></span></div>
+            <div class="card-head"><span>🔥 আজকের / সর্বাধিক ডাউনলোড হওয়া মুভি</span><span style="font-size:11.5px; color:var(--muted);" id="gasStatusHint">Worker/API কানেক্ট হচ্ছে...</span></div>
             <div class="card-body" id="topDownloadedBox"><p style="color:var(--muted); font-size:13px;">ডাটা লোড হচ্ছে...</p></div>
           </div>
           <div class="card">
             <div class="card-head"><span>🆕 সর্বশেষ যুক্ত ৫টি মুভি</span><button class="btn btn-sm btn-secondary" onclick="switchTab('allMovies', 'All')">সব ➔</button></div>
             <div class="card-body" id="recentFiveList">লোড হচ্ছে...</div>
           </div>
-        </div>
-
-        <div class="card" id="expiredSummaryCard" style="display:none; border-color:rgba(239,68,68,0.5);">
-          <div class="card-head" style="background:rgba(239,68,68,0.12); color:#fca5a5;">
-            <span>🚨 মেয়াদ শেষ লিংকযুক্ত মুভি</span>
-            <button class="btn btn-sm btn-danger" onclick="switchTab('allMovies', 'Expired')">সব দেখুন ➔</button>
-          </div>
-          <div class="card-body" id="expiredSummaryList"></div>
         </div>
       </section>
 
@@ -445,7 +456,6 @@
         <div class="page-header">
           <h2 class="page-title">🎬 সব মুভি তালিকা</h2>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <button class="btn btn-danger" onclick="scanAllMoviesLinks(true)">🔍 সব লিংক চেক</button>
             <button class="btn btn-secondary" onclick="loadAllGitHubData()">🔄 রিফ্রেশ</button>
             <button class="btn" onclick="openAddNewMovie()">➕ Add New</button>
           </div>
@@ -454,13 +464,16 @@
         <div class="table-toolbar">
           <div class="filter-tabs">
             <span class="filter-tab active" onclick="setTableFilter('All', this)">All</span>
-            <span class="filter-tab" onclick="setTableFilter('Trending', this)">Trending</span>
-            <span class="filter-tab" onclick="setTableFilter('Series', this)">Series</span>
             <span class="filter-tab" onclick="setTableFilter('Bangla', this)">Bangla</span>
             <span class="filter-tab" onclick="setTableFilter('Hindi', this)">Hindi</span>
+            <span class="filter-tab" onclick="setTableFilter('South Indian', this)">South Indian</span>
+            <span class="filter-tab" onclick="setTableFilter('Hollywood', this)">Hollywood</span>
+            <span class="filter-tab" onclick="setTableFilter('Korean', this)">Korean</span>
+            <span class="filter-tab" onclick="setTableFilter('Series', this)">Series</span>
+            <span class="filter-tab" onclick="setTableFilter('Trending', this)">Trending</span>
             <span class="filter-tab" onclick="setTableFilter('18+ Adult', this)">18+ Adult</span>
+            <span class="filter-tab" onclick="setTableFilter('Expired', this)">🔴 মেয়াদ শেষ</span>
             <span class="filter-tab" onclick="setTableFilter('Drafts', this)">📝 Drafts</span>
-            <span class="filter-tab red-tab" onclick="setTableFilter('Expired', this)">🔴 মেয়াদ শেষ</span>
           </div>
           <input type="text" id="adminSearchInput" class="wp-input" style="width:220px;" placeholder="মুভির নাম খুঁজুন..." oninput="renderMoviesTable()">
         </div>
@@ -470,7 +483,7 @@
           <div style="display:flex; gap:6px; flex-wrap:wrap;">
             <button class="btn btn-sm btn-success" onclick="bulkSetDraft(false)">✅ Publish করুন</button>
             <button class="btn btn-sm btn-secondary" onclick="bulkSetDraft(true)">📝 Draft করুন</button>
-            <button class="btn btn-sm btn-amber" onclick="bulkCheckSelected()">🔍 শুধু এগুলো চেক</button>
+            <button class="btn btn-sm btn-amber" onclick="bulkCheckSelected()">🔍 লিংক চেক করুন</button>
             <button class="btn btn-sm btn-danger" onclick="bulkMoveToTrash()">🗑️ ট্র্যাশে পাঠান</button>
           </div>
         </div>
@@ -484,7 +497,7 @@
                 <th>নাম ও স্ট্যাটাস</th>
                 <th>ক্যাটাগরি</th>
                 <th>সিরিয়াল</th>
-                <th>লিংক ও 👁️</th>
+                <th>লিংক হেলথ</th>
                 <th>অ্যাকশন (টেলিগ্রামসহ)</th>
               </tr>
             </thead>
@@ -498,7 +511,7 @@
         <div class="page-header">
           <h2 class="page-title" id="editorPageTitle">➕ নতুন মুভি যোগ করুন</h2>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <button class="btn btn-amber" id="btnCheckCurrentMovie" onclick="checkEditorCurrentMovie()" style="display:none;">🔍 এই মুভি চেক</button>
+            <button class="btn btn-amber" id="btnCheckCurrentMovie" onclick="checkCurrentEditingMovie()">🔍 এই মুভির সব লিংক চেক</button>
             <button class="btn btn-secondary" onclick="switchTab('allMovies', 'All')">⬅️ তালিকায় ফিরুন</button>
           </div>
         </div>
@@ -507,7 +520,7 @@
           <div class="card-head">✨ TMDB অটো-ফিল (নাম লিখলেই সব তথ্য, স্ক্রিনশট ও ক্যাটাগরি অটো বসবে)</div>
           <div class="card-body">
             <div style="display:flex; gap:8px;">
-              <input type="text" id="tmdbSearchInput" class="wp-input" placeholder="মুভি বা সিরিজের নাম লিখুন..." onkeydown="if(event.key==='Enter') searchTMDB()">
+              <input type="text" id="tmdbSearchInput" class="wp-input" placeholder="মুভি বা সিরিজের নাম লিখুন (যেমন: Avatar, Pathaan)..." onkeydown="if(event.key==='Enter') searchTMDB()">
               <button class="btn" onclick="searchTMDB()">🔍 খুঁজুন</button>
             </div>
             <div class="tmdb-grid" id="tmdbResultsGrid" style="display:none;"></div>
@@ -521,28 +534,28 @@
               <div class="card-body">
                 <div class="form-group">
                   <label>মুভি বা সিরিজের নাম *</label>
-                  <input type="text" id="fTitle" class="wp-input" placeholder="যেমন: Pushpa 2 The Rule (2024)" oninput="checkDuplicateTitleLive()">
+                  <input type="text" id="fTitle" class="wp-input" placeholder="যেমন: Jawan (2023)" oninput="checkDuplicateTitleLive()">
                   <div class="dup-alert" id="duplicateAlertBox"></div>
                 </div>
 
                 <div class="form-group">
-                  <label>🗣️ Language (একাধিক ভাষা হলে: Hindi - Tamil এভাবে বসবে)</label>
+                  <label>🗣️ Language (একাধিক ভাষা হলে: Hindi - English এভাবে বসবে)</label>
                   <div style="display:flex; gap:6px; flex-wrap:wrap;">
-                    <input type="text" id="fLanguage" class="wp-input" style="flex:1; min-width:180px;" placeholder="যেমন: Hindi - Tamil" oninput="refreshLanguageQuickChips()">
+                    <input type="text" id="fLanguage" class="wp-input" style="flex:1; min-width:180px;" placeholder="যেমন: Hindi - English" oninput="refreshLanguageQuickChips()">
                     <button type="button" class="btn btn-sm btn-secondary" id="btnAutoLang" onclick="autoDetectLanguagesFromTitle()">🌐 অটো ভাষা খুঁজুন</button>
                   </div>
                   <div class="lang-quick-strip" id="langQuickStrip"></div>
                 </div>
 
                 <div class="two-col">
-                  <div class="form-group"><label>📅 Release Date</label><input type="text" id="fReleaseDate" class="wp-input"></div>
-                  <div class="form-group"><label>🎬 Genre</label><input type="text" id="fGenre" class="wp-input"></div>
+                  <div class="form-group"><label>📅 Release Date</label><input type="text" id="fReleaseDate" class="wp-input" placeholder="2026-05-01"></div>
+                  <div class="form-group"><label>🎬 Genre</label><input type="text" id="fGenre" class="wp-input" placeholder="Action, Thriller"></div>
                 </div>
 
                 <div class="three-col">
-                  <div class="form-group"><label>⭐ IMDb রেটিং</label><input type="text" id="fRating" class="wp-input"></div>
-                  <div class="form-group"><label>🔢 সিরিয়াল নম্বর</label><input type="number" min="1" id="fSortOrder" class="wp-input"></div>
-                  <div class="form-group"><label>🔥 ট্রেন্ডিং সিরিয়াল</label><input type="number" min="1" id="fTrendingOrder" class="wp-input"></div>
+                  <div class="form-group"><label>⭐ IMDb রেটিং</label><input type="text" id="fRating" class="wp-input" placeholder="8.2"></div>
+                  <div class="form-group"><label>🔢 সিরিয়াল নম্বর</label><input type="number" min="1" id="fSortOrder" class="wp-input" placeholder="যেমন: 1"></div>
+                  <div class="form-group"><label>🔥 ট্রেন্ডিং সিরিয়াল</label><input type="number" min="1" id="fTrendingOrder" class="wp-input" placeholder="যেমন: 1"></div>
                 </div>
 
                 <div class="form-group">
@@ -559,7 +572,7 @@
                 </div>
 
                 <div class="form-group">
-                  <label>🎬 সরাসরি Watch Online লিংক</label>
+                  <label>🎬 সরাসরি Watch Online লিংক (MP4 / R2 / Drive / Embed)</label>
                   <div style="display:flex; gap:6px;">
                     <input type="url" id="fWatchUrl" class="wp-input" placeholder="https://...">
                     <button type="button" class="btn btn-sm btn-secondary" onclick="testSingleInputUrl('fWatchUrl')">▶ Test</button>
@@ -614,6 +627,7 @@
                     <option value="true">📝 Draft / Hidden (লুকানো)</option>
                   </select>
                 </div>
+                <label class="wp-check-row" style="color:#fbbf24;"><input type="checkbox" id="chkUploadToLast" onchange="toggleUploadLastMode(this.checked)"> 🔚 এই মুভি সবার শেষে (Last) রাখুন</label>
                 <div class="form-group">
                   <label>📅 আপলোড তারিখ</label>
                   <input type="date" id="fAddedDate" class="wp-input">
@@ -679,11 +693,11 @@
           </div>
         </div>
         <div class="card">
-          <div class="card-body" id="reportsListBox"><p style="color:var(--muted);">রিপোর্ট লোড হচ্ছে...</p></div>
+          <div class="card-body" id="reportsListBox"><p style="color:var(--muted);">লোড হচ্ছে...</p></div>
         </div>
       </section>
 
-      <!-- CINEPATCH ENGINE (অটো সাইট কোড আপডেট সিস্টেম) -->
+      <!-- CINEPATCH ENGINE -->
       <section id="tabCinePatch" style="display:none;">
         <div class="page-header">
           <h2 class="page-title">🧩 CinePatch Engine (সাইটে অটো কোড যোগ করুন)</h2>
@@ -691,7 +705,7 @@
         </div>
         <div class="card">
           <div class="card-head">
-            <span>এখানে যেকোনো CSS, HTML বা JavaScript আপডেট কোড দিয়ে সেভ করলেই সেটি অটোমেটিক আপনার মূল সাইটে (`index.html`) যুক্ত হয়ে কাজ করবে (আগের কোনো ফিচার বা অ্যাড নষ্ট হবে না)।</span>
+            <span>এখানে যেকোনো CSS, HTML বা JavaScript আপডেট কোড দিয়ে সেভ করলেই সেটি অটোমেটিক আপনার মূল সাইটে (`cinepatch.json`) যুক্ত হবে।</span>
           </div>
           <div class="card-body">
             <div class="two-col">
@@ -716,7 +730,7 @@
             </div>
             <div class="form-group">
               <label>🧱 HTML কোড (ঐচ্ছিক)</label>
-              <textarea id="patchHtml" class="wp-textarea" placeholder="যেমন: <div style='text-align:center;padding:8px;'>স্বাগতম!</div>"></textarea>
+              <textarea id="patchHtml" class="wp-textarea" placeholder="যেমন: <div style='text-align:center;padding:8px;'>Welcome!</div>"></textarea>
             </div>
             <div class="form-group">
               <label>⚡ JavaScript কোড (ঐচ্ছিক)</label>
@@ -732,6 +746,58 @@
         <div class="card">
           <div class="card-head"><span>📦 যুক্ত করা সব CinePatch আপডেট (cinepatch.json)</span></div>
           <div class="card-body" id="patchesListBox"><p style="color:var(--muted);">এখনো কোনো আপডেট কোড যোগ করা হয়নি।</p></div>
+        </div>
+      </section>
+
+      <!-- ADMINPATCH ENGINE -->
+      <section id="tabAdminPatch" style="display:none;">
+        <div class="page-header">
+          <h2 class="page-title">🛠️ AdminPatch Engine (অ্যাডমিন প্যানেলে অটো কোড যোগ করুন)</h2>
+          <button class="btn btn-secondary" onclick="loadAllGitHubData()">🔄 রিফ্রেশ</button>
+        </div>
+        <div class="card" style="border-color:rgba(245,158,11,0.35);">
+          <div class="card-head" style="background:rgba(245,158,11,0.08); color:#fde68a;">
+            <span>এখানে যেকোনো CSS, HTML বা JavaScript কোড দিয়ে সেভ করলে অ্যাডমিন কোডে হাত না দিয়েই সাথে সাথে এই অ্যাডমিন প্যানেলে (`admin_patches.json`) যুক্ত ও চালু হবে!</span>
+          </div>
+          <div class="card-body">
+            <div class="two-col">
+              <div class="form-group">
+                <label>অ্যাডমিন আপডেটের নাম *</label>
+                <input type="text" id="adminPatchName" class="wp-input" placeholder="যেমন: কাস্টম শর্টকাট বাটন / নতুন ফিল্ড">
+              </div>
+              <div class="form-group">
+                <label>স্ট্যাটাস ও HTML টার্গেট (ঐচ্ছিক)</label>
+                <div style="display:flex; gap:6px;">
+                  <select id="adminPatchEnabled" class="wp-select" style="width:140px;">
+                    <option value="true">✅ চালু (ON)</option>
+                    <option value="false">⛔ বন্ধ (OFF)</option>
+                  </select>
+                  <input type="text" id="adminPatchTarget" class="wp-input" placeholder="Target CSS selector (যেমন: #tabDashboard)">
+                </div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>🎨 CSS কোড (ঐচ্ছিক)</label>
+              <textarea id="adminPatchCss" class="wp-textarea" placeholder="যেমন: .page-title { color: #facc15; }"></textarea>
+            </div>
+            <div class="form-group">
+              <label>🧱 HTML কোড (ঐচ্ছিক)</label>
+              <textarea id="adminPatchHtml" class="wp-textarea" placeholder="যেমন: <div class='card'><div class='card-body'>Custom Admin Box</div></div>"></textarea>
+            </div>
+            <div class="form-group">
+              <label>⚡ JavaScript কোড (ঐচ্ছিক)</label>
+              <textarea id="adminPatchJs" class="wp-textarea" placeholder="যেমন: console.log('AdminPatch Running!');"></textarea>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn btn-amber" id="btnSaveAdminPatch" onclick="saveAdminPatch()">💾 AdminPatch সেভ ও এডমিনে যোগ করুন</button>
+              <button class="btn btn-secondary" onclick="resetAdminPatchEditor()">🧹 ফর্ম খালি করুন</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><span>📦 অ্যাডমিনে যুক্ত করা সব AdminPatch (admin_patches.json)</span></div>
+          <div class="card-body" id="adminPatchesListBox"><p style="color:var(--muted);">এখনো কোনো AdminPatch কোড যোগ করা হয়নি।</p></div>
         </div>
       </section>
 
@@ -812,7 +878,7 @@
         </div>
 
         <div class="card">
-          <div class="card-head">🔗 Gmail ও লাইভ API (রিপোর্ট, লাইভ ইউজার ও অটো ইমেইল)</div>
+          <div class="card-head">🔗 Gmail ও লাইভ API (লিংক চেক, রিপোর্ট, লাইভ ইউজার ও অটো ইমেইল)</div>
           <div class="card-body">
             <div class="three-col">
               <div class="form-group"><label>📧 Gmail এড্রেস</label><input type="email" id="cfgGmail" class="wp-input"></div>
@@ -826,7 +892,7 @@
               </div>
             </div>
             <div style="display:flex; gap:8px; flex-wrap:wrap;">
-              <button class="btn" onclick="saveCheckerSettings()">💾 সেটিংস সেভ করুন</button>
+              <button class="btn" onclick="saveApiSettings()">💾 সেটিংস সেভ করুন</button>
               <button class="btn btn-secondary" onclick="sendTestReportEmail()">🧪 টেস্ট ইমেইল পাঠান</button>
             </div>
           </div>
@@ -863,33 +929,31 @@
   </div>
 
   <script>
-    const GOOGLE_SHEET_ID = "1RtUsHpLyk3NoxLCPSb8u4iqBqwMqtfUmWYMkD8tPWeU";
+    const GOOGLE_SHEET_ID = "1sOum97g3gD7zC1W0j88uC97rE2T0l7wV3n9L1bM2mX5s";
     const TMDB_API_KEY = "8265bd1679663a7ea12ac168da84d2e8";
     const SUPER_ADMIN_PASS = "suaib5249";
     const DEFAULT_GMAIL = "blogor6@gmail.com";
     const DEFAULT_LIVE_API = "https://cinevibebd-api.blogor6.workers.dev";
     const DEFAULT_SITE_URL = "https://cinevibebd.pages.dev/";
-    const ONE_HOUR_MS = 60 * 60 * 1000;
 
     const ALL_WORLD_CATEGORIES = [
-      "Trending","Series","Hindi","Hindi Dubbed","Bollywood","Bangla","Bangla Dubbed",
-      "Hollywood","English","South Indian","Tamil","Telugu","Malayalam","Kannada",
-      "18+ Adult","Action","Action & Adventure","Adventure","Animation","Anime",
-      "Biography","Comedy","Crime","Documentary","Drama","Family","Fantasy",
-      "History","Horror","Kids","Korean","K-Drama","Japanese","Chinese","C-Drama",
-      "Music","Musical","Mystery","Natok","Pakistani","Ramayanal","Reality",
-      "Romance","Sci-Fi & Fantasy","Science Fiction","Short Film","Sport",
-      "Thriller","Turkish","Spanish","French","War","Western","Dual Audio","chelor F"
+      "Bangla", "Hindi", "Bollywood", "South Indian", "Hollywood", "English",
+      "Korean", "Japanese", "Chinese", "Spanish", "Turkish", "Tamil",
+      "Telugu", "Malayalam", "Kannada", "Punjabi", "Pakistani", "Indonesian", "Thai",
+      "Action", "Adventure", "Animation", "Anime", "Biography", "Comedy",
+      "Crime", "Documentary", "Drama", "Family", "Fantasy", "History",
+      "Horror", "Kids", "Mystery", "Romance", "Sci-Fi", "Thriller",
+      "War", "Western", "Series", "Natok", "Trending", "Pinned", "Dual Audio", "18+ Adult"
     ];
 
     const LANG_SHORT_MAP = {
-      hi: "Hindi", en: "English", bn: "Bangla", ta: "Tamil", te: "Telugu",
+      en: "English", hi: "Hindi", bn: "Bangla", ta: "Tamil", te: "Telugu",
       ml: "Malayalam", kn: "Kannada", ko: "Korean", ja: "Japanese", zh: "Chinese",
       es: "Spanish", tr: "Turkish", fr: "French", ur: "Urdu", ar: "Arabic",
       pa: "Punjabi", mr: "Marathi", ru: "Russian", de: "German", it: "Italian",
       th: "Thai", id: "Indonesian", fa: "Persian"
     };
-    const QUICK_LANG_OPTIONS = ["Hindi","Bangla","English","Tamil","Telugu","Malayalam","Kannada","Korean","Japanese","Chinese","Urdu","Turkish","Spanish","French","Dual Audio"];
+    const QUICK_LANG_OPTIONS = ["Bangla","Hindi","English","Tamil","Telugu","Malayalam","Kannada","Korean","Japanese","Chinese","Urdu","Turkish","Spanish","French","Dual Audio"];
 
     const QUALITY_PRESETS = [
       "480p", "720p", "1080p", "2K (1440p)", "4K (2160p)",
@@ -899,20 +963,15 @@
 
     const DEFAULT_ADS_CFG = {
       adsEnabled: true, unlockWaitSec: 5, preRollSec: 5,
-      entryAdUrl: "https://directyp.org/4/4efb0f438c711d6932662cc00c8e4d56",
-      nonSheetAd1: "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
-      nonSheetAd2: "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
-      backupAd1: "https://auctionr.org/4/e987faae17c1331cc1fe83762de3c190",
-      backupAd2: "https://asiafilm.org/4/c998294d6d6bf0c66ee377f41e144fa3",
-      monetagMain: "https://uplcm.com/4/12312628",
-      monetagBackup1: "https://uplcm.com/4/12154636",
-      monetagBackup2: "https://uplcm.com/4/12312510"
+      entryAdUrl: "", nonSheetAd1: "", nonSheetAd2: "",
+      backupAd1: "", backupAd2: "",
+      monetagMain: "", monetagBackup1: "", monetagBackup2: ""
     };
 
     let ghConfig = JSON.parse(localStorage.getItem("cine_gh_config") || "null");
-    let checkerCfg = JSON.parse(localStorage.getItem("cine_checker_cfg") || "null") || { gmail: DEFAULT_GMAIL, gasUrl: DEFAULT_LIVE_API, autoEmailReports: true };
-    if (!checkerCfg.gasUrl) checkerCfg.gasUrl = DEFAULT_LIVE_API;
-    if (checkerCfg.autoEmailReports === undefined) checkerCfg.autoEmailReports = true;
+    let apiCfg = JSON.parse(localStorage.getItem("cine_api_cfg") || "null") || { gmail: DEFAULT_GMAIL, gasUrl: DEFAULT_LIVE_API, autoEmailReports: true };
+    if (!apiCfg.gasUrl || apiCfg.gasUrl.includes("script.google.com/macros/s/AKfycb...")) apiCfg.gasUrl = DEFAULT_LIVE_API;
+    if (apiCfg.autoEmailReports === undefined) apiCfg.autoEmailReports = true;
 
     let tgCfg = JSON.parse(localStorage.getItem("cine_tg_cfg") || "null") || {
       token: localStorage.getItem("cv_alert_token") || "",
@@ -921,22 +980,47 @@
     };
 
     let currentAdmin = JSON.parse(localStorage.getItem("cine_current_admin") || "null") || { name: "Main Admin", role: "Super Admin" };
-    let autoCheckEnabled = localStorage.getItem("cine_auto_check_on") !== "0";
-    let nextAutoCheckAt = Number(localStorage.getItem("cine_next_autocheck_at") || (Date.now() + ONE_HOUR_MS));
-    let lastScanAt = localStorage.getItem("cine_last_scan_at") || "";
+    let checkerCfg = JSON.parse(localStorage.getItem("cine_checker_cfg") || "null") || { autoCheckEnabled: true, lastFullScanAt: 0 };
+    let uploadToLastMode = localStorage.getItem("cine_upload_last") === "1";
 
     let defaultBranch = "main";
-    let shaMap = { movies: null, trash: null, logs: null, ads: null, admins: null, patches: null };
-    let allMovies = [], trashMovies = [], activityLogs = [], adsConfig = { ...DEFAULT_ADS_CFG }, teamAdmins = [], cinePatches = [];
+    let shaMap = { movies: null, trash: null, logs: null, ads: null, admins: null, patches: null, adminPatches: null };
+    let allMovies = [], trashMovies = [], activityLogs = [], adsConfig = { ...DEFAULT_ADS_CFG }, teamAdmins = [], cinePatches = [], adminPatches = [];
     let radarQueue = JSON.parse(localStorage.getItem("cine_radar_queue") || "[]");
     let liveReports = [], liveStats = { activeUsers: 0, totalDownloads: 0, todayDownloads: 0, topMovies: [] };
+    let todayMoviesList = [];
 
-    let currentFilter = "All", editingIndex = null, editingRadarIndex = null, editingPatchIndex = null, selectedCategories = [], episodeCounter = 0;
-    let selectedRowIndices = new Set();
-    let isScanningNow = false, scanCancelled = false, autoTickerId = null, liveRefreshId = null;
-    let justCapturedRadarFromUrl = false;
+    let currentFilter = "All", editingIndex = null, editingRadarIndex = null, editingPatchIndex = null, editingAdminPatchIndex = null, selectedCategories = [], episodeCounter = 0;
+    let selectedRowIndices = new Set(), isScanningNow = false;
+    let autoCheckTimerId = null, liveRefreshId = null, justCapturedRadarFromUrl = false;
 
     document.getElementById("catSelectDropdown").innerHTML = ALL_WORLD_CATEGORIES.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
+
+    function syncUploadLastUI() {
+      const btn = document.getElementById("btnUploadLastToggle");
+      if (btn) {
+        if (uploadToLastMode) {
+          btn.className = "btn btn-amber";
+          btn.innerText = "🔚 আপলোড: সবার শেষে (ON)";
+        } else {
+          btn.className = "btn btn-secondary";
+          btn.innerText = "📥 আপলোড: সবার সামনে (Normal)";
+        }
+      }
+      const chk = document.getElementById("chkUploadToLast");
+      if (chk) chk.checked = uploadToLastMode;
+    }
+
+    function toggleUploadLastMode(forceVal) {
+      uploadToLastMode = typeof forceVal === "boolean" ? forceVal : !uploadToLastMode;
+      localStorage.setItem("cine_upload_last", uploadToLastMode ? "1" : "0");
+      syncUploadLastUI();
+      showToast(uploadToLastMode
+        ? "🔚 চালু হয়েছে: এখন থেকে যা আপলোড করবেন সব সবার শেষে যাবে!"
+        : "📥 বন্ধ হয়েছে: এখন থেকে নতুন আপলোড সবার সামনে যাবে (আগেরগুলো শেষে থেকেই যাবে)!");
+    }
+
+    syncUploadLastUI();
 
     function formatLanguageHyphen(raw) {
       if (!raw) return "";
@@ -976,7 +1060,7 @@
       const cleanItem = {
         radarId: item.tmdbId || item.id || Date.now(),
         title: String(item.title).trim(),
-        category: item.category || "Trending",
+        category: item.category || "Bangla",
         mediaType: item.mediaType || (String(item.category || "").toLowerCase().includes("series") ? "tv" : "movie"),
         rating: item.rating || "7.5",
         image: item.image || "",
@@ -1017,7 +1101,7 @@
             releaseDate: params.get("releaseDate") || "",
             cast: params.get("cast") || "",
             trailer: params.get("trailer") || "",
-            category: params.get("category") || "Trending",
+            category: params.get("category") || "Bangla",
             mediaType: params.get("mediaType") || "",
             badge: params.get("badge") || "",
             overview: params.get("overview") || "",
@@ -1040,7 +1124,7 @@
         }
       } catch (e) {}
 
-      if (captured) sessionStorage.setItem("cine_just_sent_radar", "1");
+      if (captured) sessionStorage.setItem("cv_just_sent_radar", "1");
 
       const loginNotice = document.getElementById("loginRadarNotice");
       if (loginNotice && radarQueue.length > 0) {
@@ -1197,13 +1281,15 @@
         document.getElementById("loginView").style.display = "none";
         document.getElementById("adminShell").style.display = "block";
         document.getElementById("activeAdminPill").innerText = `👤 ${currentAdmin.name} (${currentAdmin.role})`;
-        startAutoTicker();
+
+        updateAutoCheckUI();
+        startAutoCheckLoop();
         refreshLiveAnalytics(false);
         if (liveRefreshId) clearInterval(liveRefreshId);
         liveRefreshId = setInterval(() => refreshLiveAnalytics(false), 30000);
 
-        if ((justCapturedRadarFromUrl || sessionStorage.getItem("cine_just_sent_radar") === "1") && radarQueue.length > 0) {
-          sessionStorage.removeItem("cine_just_sent_radar");
+        if ((justCapturedRadarFromUrl || sessionStorage.getItem("cv_just_sent_radar") === "1") && radarQueue.length > 0) {
+          sessionStorage.removeItem("cv_just_sent_radar");
           justCapturedRadarFromUrl = false;
           switchTab("radarQueue");
           enrichRadarItemFromTmdb(0);
@@ -1214,13 +1300,14 @@
 
     async function loadAllGitHubData(silent = false) {
       if (!silent) showToast("🔄 ডাটা লোড হচ্ছে...");
-      const [m, t, l, a, adm, p] = await Promise.all([
+      const [m, t, l, a, adm, p, ap] = await Promise.all([
         ghGetJson("movies.json", []),
         ghGetJson("trash.json", []),
         ghGetJson("admin_logs.json", []),
         ghGetJson("ads.json", DEFAULT_ADS_CFG),
         ghGetJson("admins.json", []),
-        ghGetJson("cinepatch.json", [])
+        ghGetJson("cinepatch.json", []),
+        ghGetJson("admin_patches.json", [])
       ]);
       allMovies = Array.isArray(m.data) ? m.data : []; shaMap.movies = m.sha;
       trashMovies = Array.isArray(t.data) ? t.data : []; shaMap.trash = t.sha;
@@ -1228,8 +1315,10 @@
       adsConfig = { ...DEFAULT_ADS_CFG, ...(a.data || {}) }; shaMap.ads = a.sha;
       teamAdmins = Array.isArray(adm.data) ? adm.data : []; shaMap.admins = adm.sha;
       cinePatches = Array.isArray(p.data) ? p.data : []; shaMap.patches = p.sha;
+      adminPatches = Array.isArray(ap.data) ? ap.data : []; shaMap.adminPatches = ap.sha;
 
       renderAllViews();
+      applyAdminPatches();
       if (!silent) showToast("✅ সব ডাটা আপডেট হয়েছে!");
     }
 
@@ -1247,9 +1336,10 @@
 
     function logoutAdmin() {
       localStorage.removeItem("cine_gh_logged");
-      clearInterval(autoTickerId); clearInterval(liveRefreshId);
+      clearInterval(autoCheckTimerId); clearInterval(liveRefreshId);
       document.getElementById("adminShell").style.display = "none";
       document.getElementById("loginView").style.display = "flex";
+      document.getElementById("loginPassword").value = "";
     }
 
     async function addActivityLog(action, target, details = "") {
@@ -1261,10 +1351,13 @@
     }
 
     function renderAllViews() {
+      syncUploadLastUI();
       renderDashboardStats();
+      renderExpiredSummary();
       renderRadarQueue();
       renderMoviesTable();
       renderCinePatchesList();
+      renderAdminPatchesList();
       renderTrash();
       renderLogs();
       renderAdsForm();
@@ -1272,14 +1365,14 @@
     }
 
     function switchTab(tab, filterCat = null) {
-      ["tabDashboard","tabRadarQueue","tabAllMovies","tabEditor","tabReports","tabCinePatch","tabAds","tabTrash","tabLogs","tabSettings"].forEach(id => {
+      ["tabDashboard","tabRadarQueue","tabAllMovies","tabEditor","tabReports","tabCinePatch","tabAdminPatch","tabAds","tabTrash","tabLogs","tabSettings"].forEach(id => {
         document.getElementById(id).style.display = "none";
       });
-      const map = { dashboard:"tabDashboard", radarQueue:"tabRadarQueue", allMovies:"tabAllMovies", addMovie:"tabEditor", reports:"tabReports", cinePatch:"tabCinePatch", ads:"tabAds", trash:"tabTrash", logs:"tabLogs", settings:"tabSettings" };
+      const map = { dashboard:"tabDashboard", radarQueue:"tabRadarQueue", allMovies:"tabAllMovies", addMovie:"tabEditor", reports:"tabReports", cinePatch:"tabCinePatch", adminPatch:"tabAdminPatch", ads:"tabAds", trash:"tabTrash", logs:"tabLogs", settings:"tabSettings" };
       document.getElementById(map[tab]).style.display = "block";
 
       document.querySelectorAll(".menu-item").forEach(el => el.classList.remove("active"));
-      const mKey = filterCat === "Expired" ? "expiredOnly" : (filterCat === "Drafts" ? "draftsOnly" : tab);
+      const mKey = filterCat === "Expired" ? "expiredOnly" : (filterCat === "Drafts" ? "draftsOnly" : (filterCat === "Series" ? "seriesOnly" : tab));
       const mEl = document.querySelector(`.menu-item[data-tab="${mKey}"]`);
       if (mEl) mEl.classList.add("active");
 
@@ -1287,13 +1380,158 @@
         currentFilter = filterCat;
         document.querySelectorAll(".filter-tab").forEach(t => {
           const txt = t.innerText.trim();
-          const match = (filterCat === "Expired" && txt.includes("মেয়াদ শেষ")) || (filterCat === "Drafts" && txt.includes("Drafts")) || txt === filterCat;
+          const match = (filterCat === "Expired" && txt.includes("মেয়াদ")) || (filterCat === "Drafts" && txt.includes("Drafts")) || txt === filterCat;
           t.classList.toggle("active", match);
         });
         renderMoviesTable();
       }
       document.getElementById("sidebar").classList.remove("open");
       window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // AdminPatch Engine (Runs directly inside Admin Panel)
+    function applyAdminPatches() {
+      document.querySelectorAll("[data-adminpatch],[data-adminpatch-html],[data-adminpatch-js]").forEach(el => el.remove());
+      if (!Array.isArray(adminPatches)) return;
+
+      adminPatches.forEach(p => {
+        if (!p || p.enabled === false) return;
+
+        if (p.css && p.css.trim()) {
+          const st = document.createElement("style");
+          st.setAttribute("data-adminpatch", p.id || "");
+          st.textContent = p.css;
+          document.head.appendChild(st);
+        }
+
+        if (p.html && p.html.trim()) {
+          const target = (p.targetSelector && document.querySelector(p.targetSelector)) || document.getElementById("tabDashboard") || document.body;
+          if (target) {
+            const wrap = document.createElement("div");
+            wrap.setAttribute("data-adminpatch-html", p.id || "");
+            wrap.innerHTML = p.html;
+            target.appendChild(wrap);
+          }
+        }
+
+        if (p.js && p.js.trim()) {
+          try {
+            const sc = document.createElement("script");
+            sc.setAttribute("data-adminpatch-js", p.id || "");
+            sc.textContent = p.js;
+            document.body.appendChild(sc);
+          } catch (err) {
+            console.error("AdminPatch JS Error (" + (p.name || "") + "):", err);
+          }
+        }
+      });
+    }
+
+    function resetAdminPatchEditor() {
+      editingAdminPatchIndex = null;
+      document.getElementById("adminPatchName").value = "";
+      document.getElementById("adminPatchEnabled").value = "true";
+      document.getElementById("adminPatchTarget").value = "";
+      document.getElementById("adminPatchCss").value = "";
+      document.getElementById("adminPatchHtml").value = "";
+      document.getElementById("adminPatchJs").value = "";
+      document.getElementById("btnSaveAdminPatch").innerText = "💾 AdminPatch সেভ ও এডমিনে যোগ করুন";
+    }
+
+    function editAdminPatch(idx) {
+      const p = adminPatches[idx]; if (!p) return;
+      editingAdminPatchIndex = idx;
+      document.getElementById("adminPatchName").value = p.name || "";
+      document.getElementById("adminPatchEnabled").value = p.enabled !== false ? "true" : "false";
+      document.getElementById("adminPatchTarget").value = p.targetSelector || "";
+      document.getElementById("adminPatchCss").value = p.css || "";
+      document.getElementById("adminPatchHtml").value = p.html || "";
+      document.getElementById("adminPatchJs").value = p.js || "";
+      document.getElementById("btnSaveAdminPatch").innerText = "💾 আপডেট সেভ করুন";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    async function saveAdminPatch() {
+      const name = document.getElementById("adminPatchName").value.trim();
+      if (!name) return showToast("অ্যাডমিন আপডেটের নাম দিন!", true);
+      const css = document.getElementById("adminPatchCss").value.trim();
+      const html = document.getElementById("adminPatchHtml").value.trim();
+      const js = document.getElementById("adminPatchJs").value.trim();
+      if (!css && !html && !js) return showToast("CSS, HTML বা JS অন্তত একটি কোড দিন!", true);
+
+      const patchObj = {
+        id: editingAdminPatchIndex !== null ? adminPatches[editingAdminPatchIndex].id : Date.now(),
+        name,
+        enabled: document.getElementById("adminPatchEnabled").value === "true",
+        targetSelector: document.getElementById("adminPatchTarget").value.trim(),
+        css, html, js,
+        updatedAt: new Date().toLocaleString()
+      };
+
+      const updated = [...adminPatches];
+      if (editingAdminPatchIndex !== null) updated[editingAdminPatchIndex] = patchObj;
+      else updated.unshift(patchObj);
+
+      const btn = document.getElementById("btnSaveAdminPatch"); btn.disabled = true; btn.innerText = "⏳ সেভ হচ্ছে...";
+      try {
+        await ghPutJson("admin_patches.json", updated, "adminPatches", `AdminPatch: ${name}`);
+        adminPatches = updated;
+        await addActivityLog("AdminPatch Engine", name, patchObj.enabled ? "Active" : "Disabled");
+        resetAdminPatchEditor();
+        renderAllViews();
+        applyAdminPatches();
+        showToast("✅ AdminPatch সেভ হয়ে সাথে সাথে এডমিন প্যানেলে যুক্ত হয়েছে!");
+      } catch (e) { showToast("সেভ ব্যর্থ: " + e.message, true); }
+      btn.disabled = false; btn.innerText = "💾 AdminPatch সেভ ও এডমিনে যোগ করুন";
+    }
+
+    async function toggleAdminPatchStatus(idx) {
+      const updated = [...adminPatches];
+      updated[idx] = { ...updated[idx], enabled: updated[idx].enabled === false };
+      await ghPutJson("admin_patches.json", updated, "adminPatches", `Toggle AdminPatch: ${updated[idx].name}`);
+      adminPatches = updated;
+      renderAllViews();
+      applyAdminPatches();
+      showToast(updated[idx].enabled ? "✅ চালু করা হয়েছে!" : "⛔ বন্ধ করা হয়েছে (সম্পূর্ণ রিসেট করতে রিফ্রেশ দিন)।");
+    }
+
+    async function deleteAdminPatch(idx) {
+      const name = adminPatches[idx]?.name || "";
+      const updated = adminPatches.filter((_, i) => i !== idx);
+      await ghPutJson("admin_patches.json", updated, "adminPatches", `Delete AdminPatch: ${name}`);
+      adminPatches = updated;
+      await addActivityLog("Delete AdminPatch", name);
+      renderAllViews();
+      applyAdminPatches();
+      showToast("🗑️ AdminPatch মুছে ফেলা হয়েছে।");
+    }
+
+    function renderAdminPatchesList() {
+      const box = document.getElementById("adminPatchesListBox");
+      if (!box) return;
+      if (!adminPatches.length) {
+        box.innerHTML = "<p style='color:var(--muted);'>এখনো কোনো AdminPatch কোড যোগ করা হয়নি।</p>";
+        return;
+      }
+      box.innerHTML = adminPatches.map((p, idx) => `
+        <div class="patch-card ${p.enabled === false ? 'disabled' : ''}">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <div>
+              <strong>🛠️ ${escapeHtml(p.name)}</strong>
+              <span class="badge ${p.enabled !== false ? 'badge-ok' : 'badge-draft'}" style="margin-left:6px;">${p.enabled !== false ? '✅ Active' : '⛔ OFF'}</span>
+              ${p.css ? '<span class="badge badge-purple" style="margin-left:4px;">CSS</span>' : ''}
+              ${p.html ? '<span class="badge badge-warn" style="margin-left:4px;">HTML</span>' : ''}
+              ${p.js ? '<span class="badge" style="margin-left:4px;">JS</span>' : ''}
+              <div style="font-size:11.5px; color:var(--muted); margin-top:3px;">আপডেট: ${escapeHtml(p.updatedAt || "")}</div>
+            </div>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button class="btn btn-sm btn-secondary" onclick="toggleAdminPatchStatus(${idx})">${p.enabled !== false ? '⏸️ বন্ধ' : '▶️ চালু'}</button>
+              <button class="btn btn-sm" onclick="editAdminPatch(${idx})">✏️ এডিট</button>
+              <button class="btn btn-sm btn-danger" onclick="deleteAdminPatch(${idx})">🗑️</button>
+            </div>
+          </div>
+        </div>
+      `).join("");
     }
 
     // Telegram Channel Auto Poster
@@ -1322,16 +1560,16 @@
       const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
       const isSeries = String(m.category || "").toLowerCase().includes("series") || String(m.badge || "").toUpperCase() === "SERIES";
-      const header = isSeries ? "📺 <b>নতুন ওয়েব সিরিজ আপলোড হয়েছে!</b>" : "🎬 <b>নতুন মুভি আপলোড হয়েছে!</b>";
+      const header = isSeries ? "📺 <b>New Web Series Added!</b>" : "🎬 <b>New Movie Added!</b>";
       const caption = (
         `${header}\n\n` +
-        `🎥 <b>নাম:</b> ${esc(m.title)}\n` +
-        `⭐ <b>রেটিং:</b> ${esc(m.rating || "7.5")}/10\n` +
-        `🏷️ <b>কোয়ালিটি:</b> ${esc(m.badge || "1080p")}\n` +
-        `🎭 <b>জেনার:</b> ${esc(m.genre || m.category || "Drama")}\n` +
-        `🗣️ <b>ভাষা:</b> ${esc(m.language || "Hindi - Bangla")}\n` +
-        `📅 <b>রিলিজ:</b> ${esc(m.releaseDate || "2026")}\n\n` +
-        `🔗 <b>সরাসরি দেখুন ও ডাউনলোড করুন:</b>\n${movieUrl}`
+        `🎥 <b>Title:</b> ${esc(m.title)}\n` +
+        `⭐ <b>Rating:</b> ${esc(m.rating || "7.5")}/10\n` +
+        `🏷️ <b>Quality:</b> ${esc(m.badge || "1080p")}\n` +
+        `🎭 <b>Genre:</b> ${esc(m.genre || m.category || "Drama")}\n` +
+        `🗣️ <b>Language:</b> ${esc(m.language || "Bangla")}\n` +
+        `📅 <b>Release:</b> ${esc(m.releaseDate || "2026")}\n\n` +
+        `🔗 <b>Watch &amp; Download Now:</b>\n${movieUrl}`
       ).slice(0, 1000);
 
       showToast(`📢 "${m.title}" টেলিগ্রামে পোস্ট হচ্ছে...`);
@@ -1380,7 +1618,7 @@
         rating: document.getElementById("fRating").value.trim(),
         badge: document.getElementById("fBadge").value.trim() || "1080p",
         genre: document.getElementById("fGenre").value.trim(),
-        category: selectedCategories.join(", ") || "Trending",
+        category: selectedCategories.join(", ") || "Bangla",
         language: formatLanguageHyphen(document.getElementById("fLanguage").value.trim()),
         releaseDate: document.getElementById("fReleaseDate").value.trim(),
         image: document.getElementById("fImage").value.trim()
@@ -1440,7 +1678,7 @@
         await addActivityLog("CinePatch Engine", name, patchObj.enabled ? "Active" : "Disabled");
         resetPatchEditor();
         renderAllViews();
-        showToast("✅ CinePatch সেভ হয়েছে! সাইটে অটো যুক্ত হয়ে গেছে।");
+        showToast("✅ CinePatch সেভ হয়েছে!");
       } catch (e) { showToast("সেভ ব্যর্থ: " + e.message, true); }
       btn.disabled = false; btn.innerText = "💾 CinePatch সেভ ও সাইটে যোগ করুন";
     }
@@ -1514,7 +1752,7 @@
                 <div style="margin-top:4px; display:flex; flex-wrap:wrap; gap:5px;">
                   <span class="badge badge-warn">⭐ ${escapeHtml(item.rating || "7.5")}</span>
                   <span class="badge badge-purple">${escapeHtml(item.badge || "1080p")}</span>
-                  <span class="badge">${escapeHtml(item.category || "Trending")}</span>
+                  <span class="badge">${escapeHtml(item.category || "Bangla")}</span>
                   <span class="badge badge-ok">🗣️ ${escapeHtml(item.language || "English")}</span>
                 </div>
               </div>
@@ -1577,13 +1815,13 @@
       const item = radarQueue[idx];
       if (!item) return;
       const cats = new Set();
-      String(item.category || "Trending").split(",").map(s => s.trim()).filter(Boolean).forEach(c => cats.add(c));
+      String(item.category || "Bangla").split(",").map(s => s.trim()).filter(Boolean).forEach(c => cats.add(c));
       String(item.genre || "").split(",").map(s => s.trim()).filter(Boolean).forEach(c => cats.add(c));
 
       const movieObj = {
         id: Date.now() + idx,
         title: item.title,
-        category: [...cats].join(", ") || "Trending",
+        category: [...cats].join(", ") || "Bangla",
         rating: item.rating || "7.5",
         sortOrder: null, trendingOrder: null,
         image: item.image || "",
@@ -1597,18 +1835,19 @@
         releaseDate: item.releaseDate || "",
         genre: item.genre || "",
         addedDate: getTodayIso(),
-        screenshots: [], draft: !!asDraft, expiredLinks: []
+        screenshots: [], draft: !!asDraft,
+        expiredLinks: [], lastLinkCheck: ""
       };
 
-      const updated = [movieObj, ...allMovies];
+      const updated = uploadToLastMode ? [...allMovies, movieObj] : [movieObj, ...allMovies];
       try {
         await ghPutJson("movies.json", updated, "movies", `Radar ${asDraft ? "Draft" : "Publish"}: ${item.title}`);
         allMovies = updated;
         radarQueue.splice(idx, 1);
         saveRadarQueueStorage();
-        await addActivityLog(asDraft ? "Radar -> Draft" : "Radar -> Publish", item.title);
+        await addActivityLog(asDraft ? "Radar -> Draft" : "Radar -> Publish", item.title, uploadToLastMode ? "Added to Last" : "");
         renderAllViews();
-        showToast(asDraft ? `📝 "${item.title}" ড্রাফট হিসেবে সেভ হয়েছে!` : `🚀 "${item.title}" সরাসরি পাবলিশ হয়েছে!`);
+        showToast(asDraft ? `📝 "${item.title}" ড্রাফট হিসেবে সেভ হয়েছে!` : `🚀 "${item.title}" ${uploadToLastMode ? "সবার শেষে" : "সরাসরি"} পাবলিশ হয়েছে!`);
       } catch (e) { showToast("সেভ ব্যর্থ: " + e.message, true); }
     }
 
@@ -1617,7 +1856,7 @@
       const added = radarQueue.map((item, idx) => ({
         id: Date.now() + idx,
         title: item.title,
-        category: item.category || "Trending",
+        category: item.category || "Bangla",
         rating: item.rating || "7.5",
         sortOrder: null, trendingOrder: null,
         image: item.image || "",
@@ -1631,17 +1870,18 @@
         releaseDate: item.releaseDate || "",
         genre: item.genre || "",
         addedDate: getTodayIso(),
-        screenshots: [], draft: false, expiredLinks: []
+        screenshots: [], draft: false,
+        expiredLinks: [], lastLinkCheck: ""
       }));
-      const updated = [...added, ...allMovies];
+      const updated = uploadToLastMode ? [...allMovies, ...added] : [...added, ...allMovies];
       try {
         await ghPutJson("movies.json", updated, "movies", `Publish ${added.length} radar movies`);
         allMovies = updated;
         radarQueue = [];
         saveRadarQueueStorage();
-        await addActivityLog("Radar Bulk Publish", `${added.length}টি মুভি`);
+        await addActivityLog("Radar Bulk Publish", `${added.length}টি মুভি`, uploadToLastMode ? "Added to Last" : "");
         renderAllViews();
-        showToast(`🚀 ${added.length}টি মুভি পাবলিশ হয়েছে!`);
+        showToast(`🚀 ${added.length}টি মুভি ${uploadToLastMode ? "সবার শেষে" : ""} পাবলিশ হয়েছে!`);
       } catch (e) { showToast("সেভ ব্যর্থ: " + e.message, true); }
     }
 
@@ -1657,14 +1897,17 @@
     }
 
     // Dashboard & Live Analytics
-    function hasExpired(m) { return Array.isArray(m.expiredLinks) && m.expiredLinks.length > 0; }
     function isAdultRow(m) { return ((m.badge || "") + " " + (m.category || "")).toLowerCase().match(/18\+|adult/); }
 
     function renderDashboardStats() {
-      const expired = allMovies.map((m, i) => ({ m, i })).filter(x => hasExpired(x.m));
+      const expired = allMovies.filter(m => Array.isArray(m.expiredLinks) && m.expiredLinks.length > 0);
       const drafts = allMovies.filter(m => m.draft);
+      const series = allMovies.filter(m => (m.category || "").toLowerCase().includes("series"));
       const activePatches = cinePatches.filter(p => p.enabled !== false).length;
+      const activeAdminPatches = adminPatches.filter(p => p.enabled !== false).length;
+
       document.getElementById("statTotalMovies").innerText = allMovies.length;
+      document.getElementById("statSeries").innerText = series.length;
       document.getElementById("statExpired").innerText = expired.length;
       document.getElementById("statReports").innerText = liveReports.length;
       document.getElementById("statRadarCount").innerText = radarQueue.length;
@@ -1676,6 +1919,7 @@
       setPill("sideReportBadge", liveReports.length);
       setPill("sideRadarBadge", radarQueue.length);
       setPill("sidePatchBadge", activePatches);
+      setPill("sideAdminPatchBadge", activeAdminPatches);
 
       const topBtn = document.getElementById("topbarRadarBtn");
       const dashBtn = document.getElementById("dashRadarQuickBtn");
@@ -1703,16 +1947,6 @@
         dashBanner.style.display = "none";
       }
 
-      const expCard = document.getElementById("expiredSummaryCard");
-      if (expired.length > 0) {
-        expCard.style.display = "block";
-        document.getElementById("expiredSummaryList").innerHTML = expired.slice(0, 6).map(({ m, i }) => `
-          <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid var(--border-soft); gap:8px;">
-            <div><strong style="color:#fca5a5;">🔴 ${escapeHtml(m.title)}</strong><div style="font-size:12px; color:var(--muted);">${m.expiredLinks.length}টি নষ্ট লিংক</div></div>
-            <div style="display:flex; gap:6px;"><button class="eye-btn eye-red" onclick="openEyeModal(${i})">👁️</button><button class="btn btn-sm btn-secondary" onclick="openEditMovie(${i})">✏️</button></div>
-          </div>`).join("");
-      } else expCard.style.display = "none";
-
       document.getElementById("recentFiveList").innerHTML = allMovies.slice(0, 5).map((m, i) => `
         <div style="display:flex; justify-content:space-between; align-items:center; padding:7px 0; border-bottom:1px solid var(--border-soft);">
           <div><strong>${m.draft ? "📝 [Draft] " : ""}${escapeHtml(m.title)}</strong><div style="font-size:11.5px; color:var(--muted);">${escapeHtml(m.category)}</div></div>
@@ -1723,11 +1957,82 @@
         </div>`).join("") || "<p style='color:var(--muted);'>কোনো মুভি নেই।</p>";
     }
 
+    function renderExpiredSummary() {
+      const card = document.getElementById("expiredSummaryCard"), listBox = document.getElementById("expiredSummaryList");
+      const broken = allMovies.map((m, idx) => ({ m, idx })).filter(x => Array.isArray(x.m.expiredLinks) && x.m.expiredLinks.length > 0);
+      if (broken.length === 0) { card.style.display = "none"; return; }
+      card.style.display = "block";
+      listBox.innerHTML = broken.slice(0, 8).map(({ m, idx }) => `
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid var(--border-soft); gap:8px; flex-wrap:wrap;">
+          <div>
+            <strong>🔴 ${escapeHtml(m.title)}</strong>
+            <span class="badge badge-dead" style="margin-left:6px;">${m.expiredLinks.length}টি লিংক নষ্ট</span>
+            <div style="font-size:11.5px; color:var(--muted);">${escapeHtml(m.expiredLinks.map(e => `${e.source}: ${e.code}`).join(" · "))}</div>
+          </div>
+          <div style="display:flex; gap:6px;">
+            <button class="eye-btn dead" onclick="inspectMovieLinks(${idx})">👁️ বিস্তারিত</button>
+            <button class="btn btn-sm btn-amber" onclick="checkSingleRowMovie(${idx})">🔍 রি-চেক</button>
+            <button class="btn btn-sm" onclick="openEditMovie(${idx})">✏️ ঠিক করুন</button>
+          </div>
+        </div>`).join("");
+    }
+
+    function computeDailyMovies(workerData) {
+      const todayIso = getTodayIso();
+      if (workerData && workerData.stats && Array.isArray(workerData.stats.todayMovies)) {
+        return workerData.stats.todayMovies;
+      }
+      const topList = (workerData && workerData.stats && Array.isArray(workerData.stats.topMovies))
+        ? workerData.stats.topMovies : (liveStats.topMovies || []);
+      const storeKey = "cv_daily_dl_tracker_v1";
+      let store = null;
+      try { store = JSON.parse(localStorage.getItem(storeKey) || "null"); } catch (e) {}
+
+      if (!store || store.date !== todayIso) {
+        const base = {};
+        topList.forEach(x => { base[x.title] = Number(x.count) || 0; });
+        store = { date: todayIso, baseline: base, todayCounts: {} };
+        localStorage.setItem(storeKey, JSON.stringify(store));
+        return [];
+      }
+
+      topList.forEach(x => {
+        const cur = Number(x.count) || 0;
+        if (store.baseline[x.title] === undefined) store.baseline[x.title] = cur;
+        const diff = cur - store.baseline[x.title];
+        if (diff > 0) store.todayCounts[x.title] = diff;
+      });
+      localStorage.setItem(storeKey, JSON.stringify(store));
+
+      return Object.keys(store.todayCounts)
+        .map(t => ({ title: t, count: store.todayCounts[t] }))
+        .filter(x => x.count > 0)
+        .sort((a, b) => b.count - a.count);
+    }
+
+    function openTodayDownloadsModal() {
+      document.getElementById("todayModalDateTxt").innerText = getTodayIso();
+      const body = document.getElementById("todayDlModalBody");
+      const totalNum = document.getElementById("statTodayDownloads") ? document.getElementById("statTodayDownloads").innerText : "0";
+      let html = `<div style="margin-bottom:10px; font-size:13px; color:#93c5fd; font-weight:700;">আজকের মোট ডাউনলোড ক্লিক: ${escapeHtml(totalNum)}</div>`;
+      if (todayMoviesList.length === 0) {
+        html += `<p style="color:var(--muted); font-size:13px;">আজকে এখনো কোনো আলাদা মুভির ডাউনলোড রেকর্ড হয়নি।</p>`;
+      } else {
+        html += todayMoviesList.map((x, idx) => `
+          <div class="eye-item ok" style="display:flex; justify-content:space-between; align-items:center;">
+            <strong>${idx + 1}. ${escapeHtml(x.title)}</strong>
+            <span class="badge badge-ok">📥 ${x.count} বার</span>
+          </div>`).join("");
+      }
+      body.innerHTML = html;
+      document.getElementById("todayDlModalBackdrop").style.display = "flex";
+    }
+
     async function refreshLiveAnalytics(manual = false) {
       const hint = document.getElementById("gasStatusHint");
-      const apiUrl = (checkerCfg.gasUrl || DEFAULT_LIVE_API).trim();
+      const apiUrl = (apiCfg.gasUrl || DEFAULT_LIVE_API).trim();
       if (!apiUrl) {
-        if (hint) hint.innerText = "API URL যুক্ত নেই";
+        if (hint) hint.innerText = "সেটিংসে Worker URL যুক্ত নেই";
         return;
       }
       try {
@@ -1739,10 +2044,13 @@
           document.getElementById("statLiveUsers").innerText = liveStats.activeUsers || 0;
           document.getElementById("statTotalDownloads").innerText = liveStats.totalDownloads || 0;
           document.getElementById("statTodayDownloads").innerText = liveStats.todayDownloads || 0;
-          const topList = liveStats.topMovies || [];
-          document.getElementById("topDownloadedBox").innerHTML = topList.length === 0
+
+          todayMoviesList = computeDailyMovies(data);
+          const listToShow = todayMoviesList.length ? todayMoviesList : (liveStats.topMovies || []);
+          document.getElementById("topDownloadedBox").innerHTML = listToShow.length === 0
             ? "<p style='color:var(--muted); font-size:13px;'>এখনো কোনো ডাউনলোড রেকর্ড হয়নি।</p>"
-            : topList.slice(0, 6).map((x, idx) => `<div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--border-soft); font-size:13px;"><span>${idx+1}. ${escapeHtml(x.title)}</span><span class="badge badge-purple">📥 ${x.count}</span></div>`).join("");
+            : listToShow.slice(0, 8).map((x, idx) => `<div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--border-soft); font-size:13px;"><span>${idx+1}. ${escapeHtml(x.title)}</span><span class="badge badge-purple">📥 ${x.count}</span></div>`).join("");
+
           if (hint) hint.innerText = "🟢 লাইভ সংযুক্ত";
           renderReports();
           renderDashboardStats();
@@ -1754,13 +2062,13 @@
       }
     }
 
-    // রিপোর্ট অটো ইমেইল (FormSubmit সরাসরি — Code.gs ছাড়াই)
+    // রিপোর্ট অটো ইমেইল
     function getReportUniqueKey(r, idx = 0) {
       return String(r.id || `${r.title || ""}_${r.time || ""}_${r.reason || idx}`);
     }
 
     async function checkAndAutoEmailNewReports() {
-      if (!liveReports.length || checkerCfg.autoEmailReports === false || !checkerCfg.gmail) return;
+      if (!liveReports.length || apiCfg.autoEmailReports === false || !apiCfg.gmail) return;
       const emailedIds = new Set(JSON.parse(localStorage.getItem("cine_emailed_reports") || "[]"));
       const freshReports = liveReports.filter((r, i) => !emailedIds.has(getReportUniqueKey(r, i)));
       if (!freshReports.length) return;
@@ -1774,7 +2082,7 @@
     }
 
     async function dispatchReportEmail(reportsArr, silent = false) {
-      const targetEmail = (checkerCfg.gmail || DEFAULT_GMAIL).trim();
+      const targetEmail = (apiCfg.gmail || DEFAULT_GMAIL).trim();
       if (!targetEmail) { if (!silent) showToast("সেটিংসে Gmail এড্রেস দিন!", true); return false; }
 
       try {
@@ -1805,7 +2113,7 @@
     function openMailtoReportFallback(reportsArr) {
       const subject = encodeURIComponent(`CineVibeBD Report Alert (${reportsArr.length})`);
       const body = encodeURIComponent(reportsArr.map((r, i) => `${i+1}. Movie: ${r.title}\nReason: ${r.reason || "Broken Link"}\nNote: ${r.note || "-"}\nTime: ${r.time || "-"}`).join("\n\n"));
-      window.open(`mailto:${checkerCfg.gmail || DEFAULT_GMAIL}?subject=${subject}&body=${body}`, "_blank");
+      window.open(`mailto:${apiCfg.gmail || DEFAULT_GMAIL}?subject=${subject}&body=${body}`, "_blank");
       showToast("📧 আপনার Gmail অ্যাপে রিপোর্ট ওপেন হয়েছে!");
     }
 
@@ -1815,7 +2123,7 @@
     }
 
     async function sendTestReportEmail() {
-      await dispatchReportEmail([{ title: "Test Movie Alert", reason: "Broken Link Test", note: "Admin panel email test", time: new Date().toLocaleString() }], false);
+      await dispatchReportEmail([{ title: "Test Movie Alert", reason: "Report Test", note: "CineVibeBD Admin email test", time: new Date().toLocaleString() }], false);
     }
 
     function renderReports() {
@@ -1824,7 +2132,7 @@
       box.innerHTML = liveReports.map((r, i) => `
         <div class="eye-item dead" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
           <div>
-            <strong>🎬 ${escapeHtml(r.title)}</strong> <span class="badge badge-expired">${escapeHtml(r.reason || "Broken Link")}</span>
+            <strong>🎬 ${escapeHtml(r.title)}</strong> <span class="badge badge-warn">${escapeHtml(r.reason || "Report")}</span>
             <div style="font-size:12px; color:var(--muted); margin-top:3px;">সময়: ${escapeHtml(r.time || "")} ${r.note ? "· নোট: " + escapeHtml(r.note) : ""}</div>
           </div>
           <div style="display:flex; gap:6px; flex-wrap:wrap;">
@@ -1839,7 +2147,7 @@
       if (idx !== -1) openEditMovie(idx); else showToast("মুভিটি তালিকায় পাওয়া যায়নি!", true);
     }
     async function resolveUserReport(repId) {
-      const apiUrl = (checkerCfg.gasUrl || DEFAULT_LIVE_API).trim();
+      const apiUrl = (apiCfg.gasUrl || DEFAULT_LIVE_API).trim();
       if (!apiUrl) return;
       try {
         await fetch(apiUrl, {
@@ -1867,7 +2175,7 @@
       const rows = allMovies.map((m, idx) => ({ m, idx })).filter(({ m }) => {
         if (q && !m.title.toLowerCase().includes(q) && !(m.category || "").toLowerCase().includes(q)) return false;
         if (currentFilter === "All") return true;
-        if (currentFilter === "Expired") return hasExpired(m);
+        if (currentFilter === "Expired") return Array.isArray(m.expiredLinks) && m.expiredLinks.length > 0;
         if (currentFilter === "Drafts") return !!m.draft;
         if (currentFilter === "18+ Adult") return isAdultRow(m);
         if (currentFilter === "Series") return (m.category || "").toLowerCase().includes("series");
@@ -1877,21 +2185,26 @@
       if (rows.length === 0) { tbody.innerHTML = `<tr><td colspan="7" style="text-align:center; padding:25px; color:var(--muted);">কোনো মুভি পাওয়া যায়নি!</td></tr>`; return; }
 
       tbody.innerHTML = rows.map(({ m, idx }) => {
-        const exp = hasExpired(m);
-        const status = exp ? `<span class="badge badge-expired">🔴 নষ্ট (${m.expiredLinks.length})</span>`
-          : (m.draft ? `<span class="badge badge-draft">📝 Draft</span>` : (m.watchUrl ? `<span class="badge badge-ok">✔ Live</span>` : `<span class="badge badge-warn">No Watch</span>`));
+        const exp = Array.isArray(m.expiredLinks) ? m.expiredLinks : [];
+        const isDead = exp.length > 0;
+        const status = m.draft ? `<span class="badge badge-draft">📝 Draft</span>` : (m.watchUrl ? `<span class="badge badge-ok">✔ Live</span>` : `<span class="badge badge-warn">No Watch</span>`);
         return `
-          <tr class="${exp ? 'row-expired' : ''}">
+          <tr class="${isDead ? "row-expired" : ""}">
             <td><input type="checkbox" ${selectedRowIndices.has(idx) ? "checked" : ""} onchange="toggleRowSelect(${idx}, this.checked)"></td>
             <td><img class="thumb-img" src="${escapeHtml(m.image)}" onerror="this.style.display='none'"></td>
             <td><strong>${escapeHtml(m.title)}</strong><br><span style="font-size:11.5px; color:var(--muted);">⭐ ${escapeHtml(m.rating||"Auto")} · ${escapeHtml(m.badge||"HD")} ${m.language ? "· " + escapeHtml(m.language) : ""}</span></td>
             <td><span class="badge">${escapeHtml(m.category)}</span></td>
             <td>${m.sortOrder ? `#${m.sortOrder}` : "—"} ${m.trendingOrder ? `🔥#${m.trendingOrder}` : ""}</td>
-            <td><div style="display:flex; gap:6px; align-items:center;">${status}<button class="eye-btn ${exp?'eye-red':''}" onclick="openEyeModal(${idx})">👁️</button></div></td>
+            <td>
+              ${status}
+              ${isDead ? `<div style="margin-top:4px;"><span class="badge badge-dead">🔴 ${exp.length} মেয়াদ শেষ</span></div>` : ""}
+              ${m.lastLinkCheck ? `<div style="font-size:10.5px; color:var(--muted); margin-top:2px;">চেক: ${escapeHtml(m.lastLinkCheck)}</div>` : ""}
+            </td>
             <td>
               <div style="display:flex; gap:5px;">
+                <button class="eye-btn ${isDead ? "dead" : ""}" onclick="inspectMovieLinks(${idx})" title="লিংক রিপোর্ট ও প্রিভিউ">👁️</button>
+                <button class="btn btn-sm btn-secondary" onclick="checkSingleRowMovie(${idx})" title="লিংক চেক">🔍</button>
                 <button class="btn btn-sm btn-tg" onclick="postMovieObjToTelegram(allMovies[${idx}])" title="টেলিগ্রাম চ্যানেলে পোস্ট">📢</button>
-                <button class="btn btn-sm btn-amber" onclick="checkSingleMovieAndSave(${idx})" title="লিংক চেক">🔍</button>
                 <button class="btn btn-sm btn-secondary" onclick="openEditMovie(${idx})" title="এডিট">✏️</button>
                 <button class="btn btn-sm btn-danger" onclick="moveMovieToTrash(${idx})" title="ট্র্যাশ">🗑️</button>
               </div>
@@ -1920,10 +2233,11 @@
     }
     async function bulkSetDraft(isDraft) {
       const updated = [...allMovies];
+      const count = selectedRowIndices.size;
       selectedRowIndices.forEach(i => { if (updated[i]) updated[i] = { ...updated[i], draft: isDraft }; });
       await ghPutJson("movies.json", updated, "movies", `Bulk ${isDraft ? "draft" : "publish"}`);
       allMovies = updated; selectedRowIndices.clear(); updateBulkBar();
-      await addActivityLog(isDraft ? "Bulk Draft" : "Bulk Publish", `${updated.length} movies`);
+      await addActivityLog(isDraft ? "Bulk Draft" : "Bulk Publish", `${count} movies`);
       renderAllViews(); showToast("✅ আপডেট সম্পন্ন!");
     }
     async function bulkMoveToTrash() {
@@ -1939,199 +2253,14 @@
       renderAllViews(); showToast(`🗑️ ${toTrash.length}টি মুভি ট্র্যাশে পাঠানো হয়েছে!`);
     }
     async function bulkCheckSelected() {
-      const indices = Array.from(selectedRowIndices);
-      await runSmartScanOnIndices(indices, true);
-    }
-
-    // SMART LINK CHECKER
-    function extractMovieLinks(m) {
-      const items = [];
-      const add = (label, raw) => {
-        let u = String(raw || "").trim();
-        if (!u) return;
-        if (/^www\./i.test(u)) u = "https://" + u;
-        if (/^https?:\/\//i.test(u)) items.push({ label, url: u });
-      };
-      add("Watch Online", m.watchUrl);
-      add("BG Video", m.bgVideo);
-      add("Trailer", m.trailer);
-      if (Array.isArray(m.links)) m.links.forEach((l, i) => add(`Download (${l.label || "#" + (i + 1)})`, l.link));
-      if (m.episodes) {
-        if (m.episodes.includes("::")) {
-          m.episodes.split(" || ").forEach(ep => {
-            const [name, qRaw] = ep.split("::");
-            (qRaw || "").split(";;").forEach(q => { const p = q.split("|"); add(`${(name||"Ep").trim()} (${(p[1]||"HD").trim()})`, p[0]); });
-          });
-        } else {
-          m.episodes.split(/,|\n/).forEach((ep, i) => { const p = ep.trim().split("|"); add(p[1] ? p[1].trim() : `Ep ${i+1}`, p[0]); });
-        }
-      }
-      return items;
-    }
-
-    async function checkUrlsSmartPool(allItems, onProgress) {
-      if (!allItems.length) return [];
-      return await checkBrowserPool(allItems, 10, onProgress);
-    }
-
-    async function checkBrowserPool(items, concurrency = 10, onProgress = null) {
-      const out = new Array(items.length);
-      let cursor = 0, done = 0;
-      async function worker() {
-        while (cursor < items.length && !scanCancelled) {
-          const i = cursor++;
-          out[i] = await checkUrlInBrowserSmart(items[i]);
-          done++;
-          if (onProgress && (done % 4 === 0 || done === items.length)) onProgress(done, items.length);
-        }
-      }
-      await Promise.all(Array.from({ length: Math.min(concurrency, items.length) }, worker));
-      return out.filter(Boolean);
-    }
-
-    async function checkUrlInBrowserSmart(item) {
-      const u = item.url;
-      if (/(youtube\.com|youtu\.be)/i.test(u)) {
-        try {
-          const r = await fetch(`https://www.youtube.com/oembed?url=${encodeURIComponent(u)}&format=json`);
-          if (r.status === 404) return { ...item, expired: true, reason: "YouTube 404" };
-        } catch (e) {}
-        return { ...item, expired: false, reason: "OK" };
-      }
-      const ctrl = new AbortController();
-      const tid = setTimeout(() => ctrl.abort(), 7000);
-      try {
-        let r = await fetch(u, { method: "HEAD", signal: ctrl.signal });
-        clearTimeout(tid);
-        if (r.status === 405 || r.status === 404 || r.status === 410) {
-          const ctrl2 = new AbortController();
-          const tid2 = setTimeout(() => ctrl2.abort(), 7000);
-          try {
-            const g = await fetch(u, { method: "GET", headers: { Range: "bytes=0-511" }, signal: ctrl2.signal });
-            clearTimeout(tid2);
-            if (g.status === 200 || g.status === 206 || g.status === 416) return { ...item, expired: false, reason: "OK" };
-            if (g.status === 404 || g.status === 410) return { ...item, expired: true, reason: `HTTP ${g.status} (Not Found)` };
-            return { ...item, expired: false, reason: `OK (${g.status})` };
-          } catch (e2) { clearTimeout(tid2); }
-        }
-        if (r.status === 404 || r.status === 410) return { ...item, expired: true, reason: `HTTP ${r.status}` };
-        return { ...item, expired: false, reason: "OK" };
-      } catch (e) {
-        clearTimeout(tid);
-        return { ...item, expired: false, reason: "OK (CORS/Protected)" };
-      }
-    }
-
-    async function scanAllMoviesLinks(isManual = true) {
-      const indices = allMovies.map((_, i) => i);
-      await runSmartScanOnIndices(indices, isManual);
-    }
-
-    async function runSmartScanOnIndices(indices, isManual) {
-      if (isScanningNow || !indices.length) return;
-      isScanningNow = true; scanCancelled = false;
-      const box = document.getElementById("scanProgressBox"), txt = document.getElementById("scanProgressText"), fill = document.getElementById("scanProgressFill");
-      box.style.display = "block"; fill.style.width = "4%";
-
-      const items = [];
-      indices.forEach(idx => {
-        if (allMovies[idx]) extractMovieLinks(allMovies[idx]).forEach(l => items.push({ idx, label: l.label, url: l.url }));
-      });
-      txt.innerText = `⚡ মোট ${indices.length}টি মুভির ${items.length}টি লিংক চেক হচ্ছে...`;
-
-      const results = await checkUrlsSmartPool(items, (done, total) => {
-        const pct = Math.max(4, Math.round((done / Math.max(1, total)) * 100));
-        fill.style.width = pct + "%";
-        txt.innerText = `⚡ লিংক চেক হচ্ছে: ${done} / ${total} (${pct}%)`;
-      });
-
-      box.style.display = "none"; isScanningNow = false;
-      if (scanCancelled) return showToast("চেকিং থামানো হয়েছে।", true);
-
-      const byMovie = {};
-      results.forEach(r => { if (r && r.expired) { (byMovie[r.idx] = byMovie[r.idx] || []).push({ label: r.label, url: r.url, reason: r.reason }); } });
-
-      const updated = [...allMovies], nowIso = new Date().toISOString();
-      let expCount = 0;
-      indices.forEach(idx => {
-        const exp = byMovie[idx] || [];
-        if (exp.length) expCount++;
-        updated[idx] = { ...updated[idx], expiredLinks: exp, lastLinkCheck: nowIso };
-      });
-
-      lastScanAt = nowIso; localStorage.setItem("cine_last_scan_at", lastScanAt);
-      nextAutoCheckAt = Date.now() + ONE_HOUR_MS; localStorage.setItem("cine_next_autocheck_at", String(nextAutoCheckAt));
-      updateAutoBarUI();
-
-      try {
-        await ghPutJson("movies.json", updated, "movies", "Smart link check");
-        allMovies = updated; renderAllViews();
-        showToast(expCount ? `🔴 ${expCount}টি মুভিতে নষ্ট লিংক পাওয়া গেছে!` : "✅ সব মুভির লিংক সচল আছে!", expCount > 0);
-      } catch (e) { showToast("সেভ ব্যর্থ: " + e.message, true); }
-    }
-
-    async function checkSingleMovieAndSave(idx, openModal = false) {
-      await runSmartScanOnIndices([idx], true);
-      if (openModal) openEyeModal(idx);
-    }
-    async function clearAllExpiredMarks() {
-      const updated = allMovies.map(m => ({ ...m, expiredLinks: [] }));
-      await ghPutJson("movies.json", updated, "movies", "Clear expired marks");
-      allMovies = updated; renderAllViews(); showToast("🧹 সব লাল মার্ক পরিষ্কার হয়েছে!");
-    }
-
-    function startAutoTicker() {
-      if (autoTickerId) clearInterval(autoTickerId);
-      updateAutoBarUI();
-      autoTickerId = setInterval(() => {
-        updateAutoBarUI();
-        if (!autoCheckEnabled || isScanningNow || document.getElementById("adminShell").style.display === "none") return;
-        if (Date.now() >= nextAutoCheckAt) {
-          nextAutoCheckAt = Date.now() + ONE_HOUR_MS;
-          localStorage.setItem("cine_next_autocheck_at", String(nextAutoCheckAt));
-          scanAllMoviesLinks(false);
-        }
-      }, 1000);
-    }
-    function toggleAutoCheck() {
-      autoCheckEnabled = !autoCheckEnabled; localStorage.setItem("cine_auto_check_on", autoCheckEnabled ? "1" : "0");
-      updateAutoBarUI();
-    }
-    function updateAutoBarUI() {
-      const bar = document.getElementById("autoCheckBar"), lbl = document.getElementById("autoCheckLabel"), tTxt = document.getElementById("autoCheckTimerText"), lTxt = document.getElementById("lastScanTimeText"), btn = document.getElementById("btnToggleAuto");
-      bar.classList.toggle("off", !autoCheckEnabled);
-      lbl.innerText = autoCheckEnabled ? "⏰ ১ ঘণ্টা পর পর স্মার্ট অটো-চেক: চালু" : "⏸️ অটো-চেক: বন্ধ";
-      btn.innerText = autoCheckEnabled ? "⏸️ বন্ধ" : "▶️ চালু";
-      if (autoCheckEnabled) {
-        const diff = Math.max(0, Math.floor((nextAutoCheckAt - Date.now()) / 1000));
-        tTxt.innerText = isScanningNow ? "(চেক চলছে...)" : `(পরবর্তী: ${String(Math.floor(diff/60)).padStart(2,"0")}:${String(diff%60).padStart(2,"0")})`;
-      } else tTxt.innerText = "";
-      lTxt.innerText = lastScanAt ? `· সর্বশেষ: ${new Date(lastScanAt).toLocaleTimeString()}` : "";
-    }
-
-    // Eye Modal
-    function openEyeModal(idx) {
-      const m = allMovies[idx]; if (!m) return;
-      const allLinks = extractMovieLinks(m), expList = Array.isArray(m.expiredLinks) ? m.expiredLinks : [], expMap = new Map(expList.map(e => [e.url, e]));
-      const dead = [], alive = [];
-      allLinks.forEach(x => expMap.has(x.url) ? dead.push({ ...x, reason: expMap.get(x.url).reason }) : alive.push(x));
-      document.getElementById("eyeModalHeader").innerText = `👁️ ${m.title}`;
-      document.getElementById("eyeModalBody").innerHTML = `
-        <div style="display:flex; gap:8px; margin-bottom:12px;">
-          <button class="btn btn-sm btn-amber" onclick="checkSingleMovieAndSave(${idx}, true)">🔄 পুনরায় চেক</button>
-          <button class="btn btn-sm" onclick="closeModal('eyeModalBackdrop'); openEditMovie(${idx})">✏️ এডিট</button>
-        </div>
-        <h4 style="color:#f87171; margin-bottom:6px;">🔴 নষ্ট / মেয়াদ শেষ (${dead.length})</h4>
-        ${dead.map(d => `<div class="eye-item dead"><strong>${escapeHtml(d.label)}</strong> · <span class="badge badge-expired">${escapeHtml(d.reason)}</span><a class="eye-url" href="${escapeHtml(d.url)}" target="_blank">${escapeHtml(d.url)}</a></div>`).join("") || "<p style='color:#4ade80; font-size:13px;'>কোনো নষ্ট লিংক নেই ✅</p>"}
-        <h4 style="color:#4ade80; margin:12px 0 6px 0;">✅ সচল লিংক (${alive.length})</h4>
-        ${alive.map(a => `<div class="eye-item ok"><strong>${escapeHtml(a.label)}</strong><a class="eye-url" href="${escapeHtml(a.url)}" target="_blank">${escapeHtml(a.url)}</a></div>`).join("") || "<p style='color:var(--muted); font-size:13px;'>লিংক নেই</p>"}
-      `;
-      document.getElementById("eyeModalBackdrop").style.display = "flex";
+      const indices = [...selectedRowIndices];
+      if (!indices.length) return;
+      await runSmartScanOnIndices(indices, `নির্বাচিত ${indices.length}টি মুভি`);
     }
 
     // Duplicate Warning & Quick Language Helper
     function normTitleBase(t) {
-      return String(t || "").toLowerCase().replace(/\(\s*\d{4}\s*\)|\[\s*\d{4}\s*\]/g, "").replace(/\b(480p|720p|1080p|2k|4k|hd|hindi|bangla|dubbed|full movie)\b/gi, "").replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
+      return String(t || "").toLowerCase().replace(/\(\s*\d{4}\s*\)|\[\s*\d{4}\s*\]/g, "").replace(/\b(480p|720p|1080p|2k|4k|hd|hindi|bangla|english|dubbed|full movie)\b/gi, "").replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
     }
     function checkDuplicateTitleLive() {
       const box = document.getElementById("duplicateAlertBox");
@@ -2221,10 +2350,266 @@
     }
     function closeTestModal() { document.getElementById("testModalBody").innerHTML = ""; closeModal("testModalBackdrop"); }
 
-    // Quality Preset Helper
     function buildQualitySelectHtml(selectedVal = "", targetClass = ".dl-label") {
       const opts = QUALITY_PRESETS.map(q => `<option value="${escapeHtml(q)}" ${q.toLowerCase() === String(selectedVal || "").trim().toLowerCase() ? "selected" : ""}>${escapeHtml(q)}</option>`).join("");
       return `<select class="wp-select" style="width:125px;" onchange="if(this.value) this.parentElement.querySelector('${targetClass}').value=this.value"><option value="">কোয়ালিটি বাছুন</option>${opts}</select>`;
+    }
+
+    // Smart Link Checker & Auto-Checker
+    function collectMovieUrlItems(m) {
+      const items = [];
+      if (m.watchUrl) items.push({ source: "Watch Online", url: m.watchUrl });
+      if (m.bgVideo) items.push({ source: "BG Video", url: m.bgVideo });
+      if (m.trailer) items.push({ source: "Trailer", url: m.trailer });
+      if (Array.isArray(m.links)) {
+        m.links.forEach((l, i) => { if (l && l.link) items.push({ source: l.label || `Download #${i+1}`, url: l.link }); });
+      }
+      if (m.episodes) {
+        if (m.episodes.includes("::")) {
+          m.episodes.split(" || ").forEach(ep => {
+            const [epName, qRaw] = ep.split("::");
+            (qRaw || "").split(";;").forEach(q => {
+              const p = q.split("|");
+              const u = (p[0] || "").trim();
+              if (u) items.push({ source: `${(epName||"Ep").trim()} (${(p[1]||"HD").trim()})`, url: u });
+            });
+          });
+        } else {
+          m.episodes.split(/,|\n/).forEach((ep, i) => {
+            const u = ep.split("|")[0].trim();
+            if (u) items.push({ source: `Episode ${i+1}`, url: u });
+          });
+        }
+      }
+      return items;
+    }
+
+    function checkUrlInBrowserSmart(rawUrl, timeoutMs = 10000) {
+      return new Promise((resolve) => {
+        const url = String(rawUrl || "").trim();
+        if (!url || !/^https?:\/\//i.test(url)) return resolve({ status: "dead", code: "BAD_URL" });
+        const lower = url.toLowerCase();
+
+        if (/youtube\.com|youtu\.be|vimeo\.com|drive\.google\.com|t\.me|telegram\.me/i.test(lower)) {
+          return resolve({ status: "ok", code: "SKIP_HOST" });
+        }
+
+        if (/\.(mp4|mkv|webm|mov|m3u8)(\?|$)/i.test(lower)) {
+          let done = false;
+          const v = document.createElement("video");
+          v.preload = "metadata";
+          v.muted = true;
+          const finish = (st, code) => {
+            if (done) return;
+            done = true;
+            clearTimeout(tid);
+            v.onloadedmetadata = null;
+            v.onerror = null;
+            v.removeAttribute("src");
+            try { v.load(); } catch (e) {}
+            resolve({ status: st, code });
+          };
+          const tid = setTimeout(() => finish("ok", "TIMEOUT_OK"), timeoutMs);
+          v.onloadedmetadata = () => finish("ok", "VIDEO_OK");
+          v.onerror = () => finish("dead", "VIDEO_ERR");
+          v.src = url;
+          return;
+        }
+
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => { ctrl.abort(); resolve({ status: "ok", code: "TIMEOUT_OK" }); }, timeoutMs);
+        fetch(url, { mode: "no-cors", signal: ctrl.signal })
+          .then(() => { clearTimeout(tid); resolve({ status: "ok", code: "REACHABLE" }); })
+          .catch(() => { clearTimeout(tid); resolve({ status: "dead", code: "UNREACHABLE" }); });
+      });
+    }
+
+    async function checkBrowserPool(urls, concurrency = 4) {
+      const results = new Array(urls.length);
+      let cursor = 0;
+      async function worker() {
+        while (cursor < urls.length) {
+          const i = cursor++;
+          results[i] = await checkUrlInBrowserSmart(urls[i]);
+        }
+      }
+      await Promise.all(Array.from({ length: Math.min(concurrency, urls.length) }, worker));
+      return results;
+    }
+
+    async function checkUrlsSmartPool(urls) {
+      const cleanUrls = urls.map(u => String(u || "").trim());
+      const apiUrl = (apiCfg.gasUrl || DEFAULT_LIVE_API).trim();
+      if (apiUrl) {
+        try {
+          const res = await fetch(apiUrl, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify({ action: "checkLinks", urls: cleanUrls })
+          });
+          const data = await res.json();
+          if (data && Array.isArray(data.results) && data.results.length === cleanUrls.length) {
+            return data.results;
+          }
+        } catch (e) {}
+      }
+      return await checkBrowserPool(cleanUrls, 4);
+    }
+
+    async function runSmartScanOnIndices(indices, label = "সব মুভি") {
+      if (isScanningNow) return showToast("ইতিমধ্যেই স্ক্যান চলছে...", true);
+      if (!indices.length) return showToast("চেক করার মতো কোনো মুভি নেই!", true);
+
+      isScanningNow = true;
+      const box = document.getElementById("scanProgressBox");
+      const txt = document.getElementById("scanProgressText");
+      const fill = document.getElementById("scanProgressFill");
+      if (box) box.style.display = "block";
+
+      let brokenCount = 0;
+      const updated = [...allMovies];
+      const nowStr = new Date().toLocaleString();
+
+      try {
+        for (let k = 0; k < indices.length; k++) {
+          const idx = indices[k];
+          const m = updated[idx];
+          if (!m) continue;
+
+          if (txt) txt.innerText = `স্ক্যান হচ্ছে (${k + 1}/${indices.length}): ${m.title}`;
+          if (fill) fill.style.width = `${Math.round(((k + 1) / indices.length) * 100)}%`;
+
+          const urlItems = collectMovieUrlItems(m);
+          if (urlItems.length === 0) {
+            updated[idx] = { ...m, expiredLinks: [], lastLinkCheck: nowStr };
+            continue;
+          }
+          const checks = await checkUrlsSmartPool(urlItems.map(x => x.url));
+          const expired = [];
+          urlItems.forEach((it, i) => {
+            if (checks[i] && checks[i].status === "dead") {
+              expired.push({ source: it.source, url: it.url, code: checks[i].code || "DEAD" });
+            }
+          });
+          if (expired.length > 0) brokenCount++;
+          updated[idx] = { ...m, expiredLinks: expired, lastLinkCheck: nowStr };
+        }
+
+        await ghPutJson("movies.json", updated, "movies", `Link Scan: ${label}`);
+        allMovies = updated;
+        checkerCfg.lastFullScanAt = Date.now();
+        localStorage.setItem("cine_checker_cfg", JSON.stringify(checkerCfg));
+        await addActivityLog("Link Scan", label, `${brokenCount}টি মুভিতে নষ্ট লিংক`);
+        updateAutoCheckUI();
+        renderAllViews();
+        showToast(brokenCount > 0 ? `🔴 স্ক্যান শেষ: ${brokenCount}টি মুভিতে নষ্ট লিংক পাওয়া গেছে!` : `✅ স্ক্যান শেষ: সব লিংক ঠিক আছে!`);
+      } catch (e) {
+        showToast("স্ক্যান ত্রুটি: " + e.message, true);
+      }
+
+      isScanningNow = false;
+      if (box) box.style.display = "none";
+    }
+
+    async function scanAllMoviesLinks() {
+      const indices = allMovies.map((_, i) => i);
+      await runSmartScanOnIndices(indices, `সব ${indices.length}টি মুভি`);
+    }
+
+    async function checkSingleRowMovie(idx) {
+      if (!allMovies[idx]) return;
+      await runSmartScanOnIndices([idx], allMovies[idx].title);
+    }
+
+    async function checkCurrentEditingMovie() {
+      if (editingIndex !== null) {
+        await checkSingleRowMovie(editingIndex);
+        inspectMovieLinks(editingIndex);
+        return;
+      }
+      const urls = [];
+      const w = document.getElementById("fWatchUrl").value.trim(); if (w) urls.push({ source: "Watch Online", url: w });
+      const b = document.getElementById("fBgVideo").value.trim(); if (b) urls.push({ source: "BG Video", url: b });
+      document.querySelectorAll("#downloadLinksContainer .dl-row").forEach((r, i) => {
+        const u = r.querySelector(".dl-url").value.trim();
+        if (u) urls.push({ source: r.querySelector(".dl-label").value.trim() || `Download #${i+1}`, url: u });
+      });
+      if (!urls.length) return showToast("আগে অন্তত ১টি লিংক বসান!", true);
+      showToast("🔍 লিংকগুলো চেক হচ্ছে...");
+      const res = await checkUrlsSmartPool(urls.map(x => x.url));
+      const dead = res.filter(r => r && r.status === "dead").length;
+      showToast(dead > 0 ? `🔴 ${dead}টি লিংক নষ্ট!` : "✅ সবগুলো লিংক ঠিক আছে!");
+    }
+
+    function inspectMovieLinks(idx) {
+      const m = allMovies[idx];
+      if (!m) return;
+      const items = collectMovieUrlItems(m);
+      const deadMap = new Map((m.expiredLinks || []).map(e => [e.url, e.code]));
+
+      document.getElementById("eyeModalTitle").innerText = `👁️ ${m.title} — লিংক রিপোর্ট`;
+      const body = document.getElementById("eyeModalBody");
+      if (!items.length) {
+        body.innerHTML = "<p style='color:var(--muted);'>এই মুভিতে কোনো ভিডিও/ডাউনলোড লিংক নেই।</p>";
+      } else {
+        body.innerHTML = items.map(it => {
+          const deadCode = deadMap.get(it.url);
+          return `
+            <div class="eye-item ${deadCode ? "dead" : "ok"}">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <strong>${escapeHtml(it.source)}</strong>
+                <span class="badge ${deadCode ? "badge-dead" : "badge-ok"}">${deadCode ? `🔴 নষ্ট (${escapeHtml(deadCode)})` : "✅ OK"}</span>
+              </div>
+              <div style="font-size:11.5px; color:var(--muted); word-break:break-all; margin:5px 0;">${escapeHtml(it.url)}</div>
+              <a href="${escapeHtml(it.url)}" target="_blank" class="btn btn-sm btn-secondary">🌐 খুলুন</a>
+            </div>`;
+        }).join("") + `
+          <div style="display:flex; gap:8px; margin-top:12px;">
+            <button class="btn btn-sm btn-amber" onclick="closeModal('eyeModalBackdrop'); checkSingleRowMovie(${idx})">🔍 এখনই রি-চেক</button>
+            <button class="btn btn-sm" onclick="closeModal('eyeModalBackdrop'); openEditMovie(${idx})">✏️ এডিট করুন</button>
+          </div>`;
+      }
+      document.getElementById("eyeModalBackdrop").style.display = "flex";
+    }
+
+    async function clearAllExpiredMarks() {
+      const updated = allMovies.map(m => ({ ...m, expiredLinks: [] }));
+      await ghPutJson("movies.json", updated, "movies", "Clear expired link marks");
+      allMovies = updated;
+      renderAllViews();
+      showToast("🧹 সব লাল মার্ক পরিষ্কার হয়েছে!");
+    }
+
+    function updateAutoCheckUI() {
+      const badge = document.getElementById("autoCheckStatusBadge");
+      const btn = document.getElementById("btnToggleAutoCheck");
+      const lastTxt = document.getElementById("lastScanTimeText");
+      if (badge) {
+        badge.className = "badge " + (checkerCfg.autoCheckEnabled ? "badge-ok" : "badge-draft");
+        badge.innerText = checkerCfg.autoCheckEnabled ? "চালু" : "বন্ধ";
+      }
+      if (btn) btn.innerText = checkerCfg.autoCheckEnabled ? "অটো-চেক বন্ধ করুন" : "অটো-চেক চালু করুন";
+      if (lastTxt) lastTxt.innerText = checkerCfg.lastFullScanAt
+        ? `শেষ স্ক্যান: ${new Date(checkerCfg.lastFullScanAt).toLocaleString()}`
+        : "শেষ স্ক্যান: এখনো হয়নি";
+    }
+
+    function toggleAutoCheck() {
+      checkerCfg.autoCheckEnabled = !checkerCfg.autoCheckEnabled;
+      localStorage.setItem("cine_checker_cfg", JSON.stringify(checkerCfg));
+      updateAutoCheckUI();
+      startAutoCheckLoop();
+      showToast(checkerCfg.autoCheckEnabled ? "⏱️ অটো-চেকার চালু হয়েছে!" : "⏸️ অটো-চেকার বন্ধ হয়েছে!");
+    }
+
+    function startAutoCheckLoop() {
+      clearInterval(autoCheckTimerId);
+      if (!checkerCfg.autoCheckEnabled) return;
+      autoCheckTimerId = setInterval(() => {
+        if (!isScanningNow && allMovies.length > 0 && Date.now() - (checkerCfg.lastFullScanAt || 0) >= 3600000) {
+          scanAllMoviesLinks();
+        }
+      }, 60000);
     }
 
     // Editor Actions
@@ -2263,18 +2648,18 @@
     function openAddNewMovie() {
       editingIndex = null;
       editingRadarIndex = null;
-      document.getElementById("btnCheckCurrentMovie").style.display = "none";
       document.getElementById("editorPageTitle").innerText = "➕ নতুন মুভি যোগ করুন";
       document.getElementById("duplicateAlertBox").style.display = "none";
       ["fTitle","fLanguage","fReleaseDate","fGenre","fRating","fSortOrder","fTrendingOrder","fImage","fAd1","fAd2","fCast","fTrailer","fBgVideo","fWatchUrl","tmdbSearchInput","customCatInput"].forEach(id => document.getElementById(id).value = "");
       document.getElementById("fBadge").value = "1080p"; syncBadgePreset();
       document.getElementById("fDraft").value = "false";
+      document.getElementById("chkUploadToLast").checked = uploadToLastMode;
       document.getElementById("fAddedDate").value = getTodayIso();
       document.getElementById("chkAutoPostTelegram").checked = false;
       selectedCategories = []; renderCategoryChips();
       refreshLanguageQuickChips();
       document.getElementById("screenshotsContainer").innerHTML = ""; addScreenshotRow("");
-      document.getElementById("downloadLinksContainer").innerHTML = ""; addDownloadRow("", "720p");
+      document.getElementById("downloadLinksContainer").innerHTML = ""; addDownloadRow("", "480p");
       document.getElementById("episodesBuilderContainer").innerHTML = "";
       document.getElementById("tmdbResultsGrid").style.display = "none";
       updatePosterPreview(); switchTab("addMovie");
@@ -2284,7 +2669,6 @@
       const m = allMovies[idx]; if (!m) return;
       editingIndex = idx;
       editingRadarIndex = null;
-      document.getElementById("btnCheckCurrentMovie").style.display = "inline-flex";
       document.getElementById("editorPageTitle").innerText = "✏️ মুভি এডিট করুন";
       document.getElementById("fTitle").value = m.title || "";
       document.getElementById("fLanguage").value = m.language || "";
@@ -2304,6 +2688,7 @@
       document.getElementById("fBgVideo").value = m.bgVideo || "";
       document.getElementById("fWatchUrl").value = m.watchUrl || "";
       document.getElementById("fDraft").value = m.draft ? "true" : "false";
+      document.getElementById("chkUploadToLast").checked = uploadToLastMode;
       document.getElementById("fAddedDate").value = m.addedDate || getTodayIso();
       document.getElementById("chkAutoPostTelegram").checked = false;
 
@@ -2318,17 +2703,25 @@
       if (m.links && m.links.length) m.links.forEach(l => addDownloadRow(l.link, l.label)); else addDownloadRow("", "720p");
 
       document.getElementById("episodesBuilderContainer").innerHTML = "";
-      if (m.episodes && m.episodes.includes("::")) {
-        m.episodes.split(" || ").forEach(ep => {
-          const [n, qRaw] = ep.split("::");
-          const qs = (qRaw||"").split(";;").map(q => { const p = q.split("|"); return { url:(p[0]||"").trim(), label:(p[1]||"HD").trim() }; }).filter(x => x.url);
-          if (qs.length) addEpisodeBlock(n.trim(), qs);
-        });
+      if (m.episodes) {
+        if (m.episodes.includes("::")) {
+          m.episodes.split(" || ").forEach(ep => {
+            const [n, qRaw] = ep.split("::");
+            const qs = (qRaw||"").split(";;").map(q => { const p = q.split("|"); return { url:(p[0]||"").trim(), label:(p[1]||"HD").trim() }; }).filter(x => x.url);
+            if (qs.length) addEpisodeBlock(n.trim(), qs);
+          });
+        } else {
+          m.episodes.split(/,|\n/).forEach((item, idx) => {
+            const clean = item.trim(); if (!clean) return;
+            if (clean.includes("|")) {
+              const p = clean.split("|");
+              addEpisodeBlock(p[1].trim() || `Episode ${idx + 1}`, [{ url: p[0].trim(), label: "HD" }]);
+            } else addEpisodeBlock(`Episode ${idx + 1}`, [{ url: clean, label: "HD" }]);
+          });
+        }
       }
       checkDuplicateTitleLive(); updatePosterPreview(); switchTab("addMovie");
     }
-
-    async function checkEditorCurrentMovie() { if (editingIndex !== null) { await checkSingleMovieAndSave(editingIndex, false); openEditMovie(editingIndex); } }
 
     async function saveMovieToGitHub() {
       const title = document.getElementById("fTitle").value.trim();
@@ -2340,7 +2733,7 @@
 
       const movieObj = {
         id: editingIndex !== null ? allMovies[editingIndex].id : Date.now(),
-        title, category: selectedCategories.length ? selectedCategories.join(", ") : "All",
+        title, category: selectedCategories.length ? selectedCategories.join(", ") : "Bangla",
         rating: document.getElementById("fRating").value.trim(),
         sortOrder: (!isNaN(sortRaw) && sortRaw > 0) ? sortRaw : null,
         trendingOrder: (!isNaN(trendRaw) && trendRaw > 0) ? trendRaw : null,
@@ -2354,13 +2747,19 @@
         releaseDate: document.getElementById("fReleaseDate").value.trim(),
         genre: document.getElementById("fGenre").value.trim(), addedDate: document.getElementById("fAddedDate").value.trim() || getTodayIso(),
         screenshots: shots, draft: document.getElementById("fDraft").value === "true",
-        expiredLinks: editingIndex !== null ? (allMovies[editingIndex].expiredLinks || []) : []
+        expiredLinks: [], lastLinkCheck: ""
       };
 
       const isEdit = editingIndex !== null;
+      const putAtLast = document.getElementById("chkUploadToLast").checked || uploadToLastMode;
       const shouldPostTg = document.getElementById("chkAutoPostTelegram").checked && !movieObj.draft;
       const updated = [...allMovies];
-      if (isEdit) updated[editingIndex] = movieObj; else updated.unshift(movieObj);
+      if (isEdit) {
+        updated[editingIndex] = movieObj;
+      } else {
+        if (putAtLast) updated.push(movieObj);
+        else updated.unshift(movieObj);
+      }
 
       const btn = document.getElementById("btnSaveMovie"); btn.disabled = true; btn.innerText = "⏳ সেভ হচ্ছে...";
       try {
@@ -2371,9 +2770,9 @@
           editingRadarIndex = null;
           localStorage.setItem("cine_radar_queue", JSON.stringify(radarQueue));
         }
-        await addActivityLog(isEdit ? "Edit Movie" : "Add Movie", title, movieObj.draft ? "Saved as Draft" : "Published");
+        await addActivityLog(isEdit ? "Edit Movie" : "Add Movie", title, movieObj.draft ? "Saved as Draft" : (putAtLast && !isEdit ? "Published (Last)" : "Published"));
         renderAllViews();
-        showToast("✅ সফলভাবে সেভ হয়েছে!");
+        showToast(putAtLast && !isEdit ? "✅ সবার শেষে সফলভাবে সেভ হয়েছে!" : "✅ সফলভাবে সেভ হয়েছে!");
         if (shouldPostTg) await postMovieObjToTelegram(movieObj);
         switchTab("allMovies", "All");
       } catch (e) { showToast("সেভ ব্যর্থ: " + e.message, true); }
@@ -2481,20 +2880,20 @@
       document.getElementById("cfgTgToken").value = tgCfg.token || "";
       document.getElementById("cfgTgChannel").value = tgCfg.channel || "@supersp52";
       document.getElementById("cfgSiteUrl").value = tgCfg.siteUrl || DEFAULT_SITE_URL;
-      document.getElementById("cfgGmail").value = checkerCfg.gmail || DEFAULT_GMAIL;
-      document.getElementById("cfgGasUrl").value = checkerCfg.gasUrl || DEFAULT_LIVE_API;
-      document.getElementById("cfgAutoEmailReports").value = checkerCfg.autoEmailReports !== false ? "true" : "false";
+      document.getElementById("cfgGmail").value = apiCfg.gmail || DEFAULT_GMAIL;
+      document.getElementById("cfgGasUrl").value = apiCfg.gasUrl || DEFAULT_LIVE_API;
+      document.getElementById("cfgAutoEmailReports").value = apiCfg.autoEmailReports !== false ? "true" : "false";
       document.getElementById("adminsListBox").innerHTML = teamAdmins.length
         ? teamAdmins.map((a, i) => `<div style="display:flex; justify-content:space-between; padding:7px 0; border-bottom:1px solid var(--border-soft); font-size:13px;"><span>👤 <b>${escapeHtml(a.name)}</b> (${escapeHtml(a.role)})</span><button class="btn btn-sm btn-danger" onclick="removeTeamAdmin(${i})">✕</button></div>`).join("")
         : "<p style='color:var(--muted); font-size:12.5px;'>কোনো অতিরিক্ত অ্যাডমিন যোগ করা হয়নি।</p>";
     }
-    function saveCheckerSettings() {
-      checkerCfg = {
+    function saveApiSettings() {
+      apiCfg = {
         gmail: document.getElementById("cfgGmail").value.trim() || DEFAULT_GMAIL,
         gasUrl: document.getElementById("cfgGasUrl").value.trim() || DEFAULT_LIVE_API,
         autoEmailReports: document.getElementById("cfgAutoEmailReports").value === "true"
       };
-      localStorage.setItem("cine_checker_cfg", JSON.stringify(checkerCfg));
+      localStorage.setItem("cine_api_cfg", JSON.stringify(apiCfg));
       showToast("✅ সেটিংস সেভ হয়েছে!");
       refreshLiveAnalytics(true);
     }
@@ -2515,7 +2914,7 @@
     }
 
     function downloadFullBackup() {
-      const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), movies: allMovies, trash: trashMovies, ads: adsConfig, patches: cinePatches, logs: activityLogs }, null, 2)], { type: "application/json" });
+      const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), movies: allMovies, trash: trashMovies, ads: adsConfig, patches: cinePatches, adminPatches: adminPatches, logs: activityLogs }, null, 2)], { type: "application/json" });
       const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `cinevibebd-backup-${getTodayIso()}.json`; a.click();
       showToast("⬇️ ব্যাকআপ ডাউনলোড হয়েছে!");
     }
@@ -2533,7 +2932,7 @@
       e.target.value = "";
     }
 
-    // Google Sheet Import & TMDB Search
+    // Google Sheet Import
     async function importFromGoogleSheet() {
       const btn = document.getElementById("btnImportSheet"); btn.disabled = true; btn.innerText = "⏳ ইমপোর্ট হচ্ছে...";
       try {
@@ -2546,22 +2945,72 @@
         for (let i = 0; i < rows.length; i++) {
           const c = rows[i]?.c; if (!c) continue;
           const title = cell(c, 0); if (!title || title.toLowerCase()==="title" || existing.has(title.toLowerCase())) continue;
-          const links = []; [{v:cell(c,6),d:"480p"},{v:cell(c,7),d:"720p"},{v:cell(c,8),d:"1080p"},{v:cell(c,9),d:"Fast"}].forEach(it => { if(it.v) it.v.split(/,|\n/).forEach(p=>{ const cl=p.trim(); if(cl){ const sp=cl.split("|"); links.push({link:sp[0].trim(), label:sp[1]?sp.slice(1).join("|").trim():it.d}); } }); });
-          newOnes.push({ id:Date.now()+i, title, category:cell(c,1)||"All", rating:cell(c,2), image:cell(c,3), ad1:cell(c,4), ad2:cell(c,5), links, badge:cell(c,10)||"1080p", episodes:cell(c,12), cast:cell(c,13), trailer:cell(c,14), watchUrl:cell(c,15), language:formatLanguageHyphen(cell(c,16)), releaseDate:cell(c,17), genre:cell(c,18), addedDate:getTodayIso(), screenshots:[], expiredLinks:[] });
+
+          let cat = cell(c, 1) || "Bangla";
+          const rawC = cell(c, 2);
+          const isPinned = rawC.toLowerCase().includes("yes");
+          if (isPinned && !cat.toLowerCase().includes("pinned")) cat += ", Pinned";
+          const rawRate = rawC.replace(/yes/gi, "").match(/(\d+(?:\.\d+)?)/);
+          const sortNum = parseInt(cell(c, 11), 10);
+
+          const links = [];
+          [
+            { v: cell(c, 6), d: "📥 Download 480p [SD]" },
+            { v: cell(c, 7), d: "📥 Download 720p [HD]" },
+            { v: cell(c, 8), d: "📥 Download 1080p [FHD]" },
+            { v: cell(c, 9), d: "⚡ Download Fast Server" }
+          ].forEach(it => {
+            if (!it.v) return;
+            it.v.split(/,|\n/).forEach(p => {
+              const cl = p.trim();
+              if (cl) {
+                const sp = cl.split("|");
+                links.push({ link: sp[0].trim(), label: sp[1] ? sp.slice(1).join("|").trim() : it.d });
+              }
+            });
+          });
+
+          newOnes.push({
+            id: Date.now() + i,
+            title,
+            category: cat,
+            rating: rawRate ? rawRate[1] : "",
+            sortOrder: (!isNaN(sortNum) && sortNum > 0) ? sortNum : null,
+            trendingOrder: null,
+            image: cell(c, 3),
+            ad1: cell(c, 4),
+            ad2: cell(c, 5),
+            links,
+            badge: cell(c, 10) || (cat.toLowerCase().includes("series") ? "SERIES" : "1080p"),
+            episodes: cell(c, 12),
+            cast: cell(c, 13),
+            trailer: cell(c, 14),
+            bgVideo: "",
+            watchUrl: cell(c, 15),
+            language: formatLanguageHyphen(cell(c, 16)),
+            releaseDate: cell(c, 17),
+            genre: cell(c, 18),
+            addedDate: getTodayIso(),
+            screenshots: [],
+            draft: false,
+            expiredLinks: [],
+            lastLinkCheck: ""
+          });
         }
-        const merged = [...newOnes.reverse(), ...allMovies];
+        const merged = uploadToLastMode ? [...allMovies, ...newOnes] : [...newOnes.reverse(), ...allMovies];
         await ghPutJson("movies.json", merged, "movies", "Import Google Sheet");
-        allMovies = merged; await addActivityLog("Google Sheet Import", `${newOnes.length}টি নতুন মুভি`);
+        allMovies = merged; await addActivityLog("Google Sheet Import", `${newOnes.length}টি নতুন মুভি`, uploadToLastMode ? "Added to Last" : "");
         renderAllViews(); showToast(`✅ ${newOnes.length}টি নতুন মুভি যুক্ত হয়েছে!`);
       } catch (e) { showToast("ইমপোর্ট ব্যর্থ: " + e.message, true); }
       btn.disabled = false; btn.innerText = "📥 Google Sheet ইমপোর্ট";
     }
 
+    // TMDB Search
     async function searchTMDB() {
       const q = document.getElementById("tmdbSearchInput").value.trim(), grid = document.getElementById("tmdbResultsGrid");
       if (!q) return; grid.style.display = "grid"; grid.innerHTML = "<p style='grid-column:1/-1;'>খুঁজছে...</p>";
       try {
-        const d = await (await fetch(`https://api.themoviedb.org/3/search/multi?api_key=${TMDB_API_KEY}&query=${encodeURIComponent(q)}`)).json();
+        const d = await (await fetch(`https://api.themoviedb.org/3/search/multi?api_key=${TMDB_API_KEY}&language=en-US&query=${encodeURIComponent(q)}`)).json();
         const items = (d.results || []).filter(i => (i.media_type==="movie"||i.media_type==="tv") && i.poster_path).slice(0,12);
         grid.innerHTML = items.length ? items.map(it => `<div class="tmdb-card" onclick="applyTmdbItem(${it.id},'${it.media_type}')"><img src="https://image.tmdb.org/t/p/w500${it.poster_path}"><div style="font-size:11px;font-weight:700;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(it.title||it.name)}</div></div>`).join("") : "<p>কিছু পাওয়া যায়নি।</p>";
       } catch (e) { grid.innerHTML = "<p>TMDB এরর।</p>"; }
@@ -2569,9 +3018,10 @@
 
     async function applyTmdbItem(id, type) {
       document.getElementById("tmdbResultsGrid").style.display = "none";
+      showToast("⏳ TMDB থেকে সব তথ্য লোড হচ্ছে...");
       try {
         const [d, c, v, im] = await Promise.all([
-          fetch(`https://api.themoviedb.org/3/${type}/${id}?api_key=${TMDB_API_KEY}`).then(r=>r.json()),
+          fetch(`https://api.themoviedb.org/3/${type}/${id}?api_key=${TMDB_API_KEY}&language=en-US`).then(r=>r.json()),
           fetch(`https://api.themoviedb.org/3/${type}/${id}/credits?api_key=${TMDB_API_KEY}`).then(r=>r.json()),
           fetch(`https://api.themoviedb.org/3/${type}/${id}/videos?api_key=${TMDB_API_KEY}`).then(r=>r.json()),
           fetch(`https://api.themoviedb.org/3/${type}/${id}/images?api_key=${TMDB_API_KEY}&include_image_language=null`).then(r=>r.json()).catch(()=>({}))
@@ -2586,7 +3036,7 @@
         if (d.poster_path) { document.getElementById("fImage").value = `https://image.tmdb.org/t/p/w500${d.poster_path}`; updatePosterPreview(); }
         selectedCategories = []; if (type==="tv") { addCategoryName("Series"); document.getElementById("fBadge").value = "SERIES"; } else document.getElementById("fBadge").value = "1080p";
         syncBadgePreset();
-        if (lang==="bn") addCategoryName("Bangla"); else if (lang==="hi") { addCategoryName("Bollywood"); addCategoryName("Hindi"); } else if (lang==="en") addCategoryName("Hollywood"); else if (["ta","te","ml","kn"].includes(lang)) addCategoryName("South Indian"); else if (lang==="ko") addCategoryName("Korean");
+        if (lang==="en") addCategoryName("Hollywood"); else if (lang==="bn") addCategoryName("Bangla"); else if (lang==="hi") { addCategoryName("Bollywood"); addCategoryName("Hindi"); } else if (["ta","te","ml","kn"].includes(lang)) addCategoryName("South Indian"); else if (lang==="ko") addCategoryName("Korean");
         genres.forEach(addCategoryName);
         document.getElementById("fCast").value = (c.cast||[]).slice(0,6).map(a=>a.name).join(", ");
         const yt = (v.results||[]).find(x=>x.site==="YouTube"&&x.type==="Trailer") || (v.results||[]).find(x=>x.site==="YouTube");
@@ -2598,413 +3048,5 @@
       } catch (e) { showToast("TMDB লোড ব্যর্থ!", true); }
     }
   </script>
-<style>
-  #autoCheckBar { display: none !important; }
-  .cv-auto-hub {
-    background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--purple);
-    border-radius: 12px; padding: 13px 15px; margin-bottom: 16px;
-  }
-  .cv-auto-hub-head {
-    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
-    margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border-soft);
-  }
-  .cv-auto-grid {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px;
-  }
-  .cv-auto-box {
-    background: var(--bg-input); border: 1px solid var(--border-soft); border-radius: 9px;
-    padding: 9px 11px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  }
-  .cv-auto-box strong { font-size: 12.5px; display: block; }
-  .cv-auto-box span { font-size: 11px; color: var(--muted); }
-</style>
-
-<div class="modal-backdrop" id="todayDlModalBackdrop" onclick="if(event.target===this) closeModal('todayDlModalBackdrop')">
-  <div class="modal" style="max-width:540px;">
-    <div class="modal-head">
-      <strong>📅 আজকের ডাউনলোড হওয়া মুভি (<span id="todayModalDateTxt"></span>)</strong>
-      <button class="btn btn-sm btn-secondary" onclick="closeModal('todayDlModalBackdrop')">✕ বন্ধ</button>
-    </div>
-    <div class="modal-body" id="todayDlModalBody"></div>
-  </div>
-</div>
-
-<script>
-(function() {
-  var autoEmailBrokenOn = localStorage.getItem('cv_auto_email_broken') !== '0';
-  var todayMoviesList = [];
-
-  // ১. উন্নত Smart Link Checker
-  window.checkUrlInBrowserSmart = async function(item) {
-    var u = String(item.url || '').trim();
-    if (!/^https?:\/\/[a-z0-9.-]+\.[a-z]{2,}/i.test(u)) {
-      return { ...item, expired: true, reason: 'ভুল বা অকার্যকর URL' };
-    }
-
-    if (/(youtube\.com|youtu\.be)/i.test(u)) {
-      try {
-        var rYt = await fetch('https://www.youtube.com/oembed?url=' + encodeURIComponent(u) + '&format=json');
-        if (!rYt.ok) return { ...item, expired: true, reason: 'YouTube মুছে গেছে (' + rYt.status + ')' };
-        return { ...item, expired: false, reason: 'YouTube সচল' };
-      } catch (e) {}
-    }
-
-    if (/vimeo\.com/i.test(u)) {
-      try {
-        var rVm = await fetch('https://vimeo.com/api/oembed.json?url=' + encodeURIComponent(u));
-        if (!rVm.ok) return { ...item, expired: true, reason: 'Vimeo মুছে গেছে (' + rVm.status + ')' };
-        return { ...item, expired: false, reason: 'Vimeo সচল' };
-      } catch (e) {}
-    }
-
-    var isVideoFile = /\.(mp4|mkv|webm|mov|m3u8)(\?|$)/i.test(u);
-    var ctrl = new AbortController();
-    var tid = setTimeout(function() { ctrl.abort(); }, 8000);
-    try {
-      var r = await fetch(u, { method: 'HEAD', signal: ctrl.signal });
-      clearTimeout(tid);
-      if (r.status === 405 || r.status === 403 || r.status === 404) {
-        var ctrl2 = new AbortController();
-        var tid2 = setTimeout(function() { ctrl2.abort(); }, 8000);
-        try {
-          r = await fetch(u, { method: 'GET', headers: { Range: 'bytes=0-511' }, signal: ctrl2.signal });
-          clearTimeout(tid2);
-        } catch (e2) { clearTimeout(tid2); }
-      }
-      if (r.status === 404 || r.status === 410 || r.status === 451 || r.status >= 500) {
-        return { ...item, expired: true, reason: 'HTTP ' + r.status + ' (লিংক নষ্ট)' };
-      }
-      var ctype = (r.headers && r.headers.get('content-type')) || '';
-      if (isVideoFile && ctype.indexOf('text/html') !== -1) {
-        return { ...item, expired: true, reason: 'ভিডিও মুছে গেছে (HTML Error)' };
-      }
-      if (r.ok || r.status === 206 || r.status === 416) {
-        return { ...item, expired: false, reason: 'নিশ্চিত সচল' };
-      }
-    } catch (e) { clearTimeout(tid); }
-
-    var ctrl3 = new AbortController();
-    var tid3 = setTimeout(function() { ctrl3.abort(); }, 8000);
-    try {
-      await fetch(u, { method: 'GET', mode: 'no-cors', signal: ctrl3.signal });
-      clearTimeout(tid3);
-      return { ...item, expired: false, reason: 'সার্ভার চালু (CORS ব্লকড)' };
-    } catch (err) {
-      clearTimeout(tid3);
-      return { ...item, expired: true, reason: err.name === 'AbortError' ? 'Timeout (সার্ভার সাড়া দেয়নি)' : 'সার্ভার/ডোমেইন বন্ধ' };
-    }
-  };
-
-  // ২. নষ্ট লিংক পেলে অটো ইমেইল পাঠানো
-  var origScanIndices = window.runSmartScanOnIndices;
-  if (typeof origScanIndices === 'function') {
-    window.runSmartScanOnIndices = async function(indices, isManual) {
-
-  function renderTodayMoviesUI() {
-    var box = document.getElementById('topDownloadedBox');
-    if (box) {
-      var cardHead = box.previousElementSibling;
-      if (cardHead) {
-        var titleSpan = cardHead.querySelector('span');
-        if (titleSpan) titleSpan.innerText = '🔥 আজকের ডাউনলোড হওয়া মুভি (দৈনিক নতুন)';
-      }
-      if (todayMoviesList.length === 0) {
-        box.innerHTML = '<p style="color:var(--muted); font-size:13px;">আজকে (' + getTodayIso() + ') এখনো নতুন মুভি ডাউনলোড রেকর্ড হয়নি।</p>';
-      } else {
-        box.innerHTML = todayMoviesList.slice(0, 8).map(function(x, idx) {
-          return '<div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--border-soft); font-size:13px;">' +
-            '<span>' + (idx + 1) + '. ' + escapeHtml(x.title) + '</span>' +
-            '<span class="badge badge-purple">📥 ' + x.count + '</span>' +
-          '</div>';
-        }).join('');
-      }
-    }
-  }
-
-  window.openTodayDownloadsModal = function() {
-    document.getElementById('todayModalDateTxt').innerText = getTodayIso();
-    var body = document.getElementById('todayDlModalBody');
-<style>
-  #autoCheckBar { display: none !important; }
-  .cv-auto-hub {
-    background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--purple);
-    border-radius: 12px; padding: 13px 15px; margin-bottom: 16px;
-  }
-  .cv-auto-hub-head {
-    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
-    margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border-soft);
-  }
-  .cv-auto-grid {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px;
-  }
-  .cv-auto-box {
-    background: var(--bg-input); border: 1px solid var(--border-soft); border-radius: 9px;
-    padding: 9px 11px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  }
-  .cv-auto-box strong { font-size: 12.5px; display: block; }
-  .cv-auto-box span { font-size: 11px; color: var(--muted); }
-</style>
-
-<div class="modal-backdrop" id="todayDlModalBackdrop" onclick="if(event.target===this) closeModal('todayDlModalBackdrop')">
-  <div class="modal" style="max-width:540px;">
-    <div class="modal-head">
-      <strong>📅 আজকের ডাউনলোড হওয়া মুভি (<span id="todayModalDateTxt"></span>)</strong>
-      <button class="btn btn-sm btn-secondary" onclick="closeModal('todayDlModalBackdrop')">✕ বন্ধ</button>
-    </div>
-    <div class="modal-body" id="todayDlModalBody"></div>
-  </div>
-</div>
-
-<script>
-(function() {
-  var autoEmailBrokenOn = localStorage.getItem('cv_auto_email_broken') !== '0';
-  var todayMoviesList = [];
-
-  window.checkUrlsSmartPool = async function(allItems, onProgress) {
-    if (!allItems || !allItems.length) return [];
-    if (typeof checkBrowserPool === 'function') {
-      return await checkBrowserPool(allItems, 5, onProgress);
-    }
-    return [];
-  };
-
-  window.checkUrlInBrowserSmart = async function(item) {
-    var u = String(item.url || '').trim();
-    if (!/^https?:\/\/[a-z0-9.-]+\.[a-z]{2,}/i.test(u)) {
-      return { ...item, expired: true, reason: 'ভুল বা অকার্যকর URL' };
-    }
-
-    if (/(youtube\.com|youtu\.be)/i.test(u)) {
-      try {
-        var rYt = await fetch('https://www.youtube.com/oembed?url=' + encodeURIComponent(u) + '&format=json');
-        if (!rYt.ok) return { ...item, expired: true, reason: 'YouTube মুছে গেছে (' + rYt.status + ')' };
-        return { ...item, expired: false, reason: 'YouTube সচল' };
-      } catch (e) {}
-    }
-
-    if (/vimeo\.com/i.test(u)) {
-      try {
-        var rVm = await fetch('https://vimeo.com/api/oembed.json?url=' + encodeURIComponent(u));
-        if (!rVm.ok) return { ...item, expired: true, reason: 'Vimeo মুছে গেছে (' + rVm.status + ')' };
-        return { ...item, expired: false, reason: 'Vimeo সচল' };
-      } catch (e) {}
-    }
-
-    try {
-      var wRes = await fetch('https://cinevibebd.pages.dev/api/check?url=' + encodeURIComponent(u) + '&t=' + Date.now());
-      if (wRes.ok) {
-        var wData = await wRes.json();
-        if (wData && wData.ok && typeof wData.expired === 'boolean') {
-          return { ...item, expired: wData.expired, reason: wData.reason || (wData.expired ? 'লিংক নষ্ট' : 'সচল') };
-        }
-      }
-    } catch (e) {}
-
-    return { ...item, expired: false, reason: 'চেক সম্পন্ন হয়নি' };
-  };
-
-  var origScanIndices = window.runSmartScanOnIndices;
-  if (typeof origScanIndices === 'function') {
-    window.runSmartScanOnIndices = async function(indices, isManual) {
-      await origScanIndices(indices, isManual);
-      if (!autoEmailBrokenOn || !Array.isArray(allMovies)) return;
-      var brokenList = allMovies.filter(function(m) { return Array.isArray(m.expiredLinks) && m.expiredLinks.length > 0; });
-      if (brokenList.length === 0) return;
-      var sig = brokenList.map(function(m) { return m.id + ':' + m.expiredLinks.length; }).join('|');
-      if (localStorage.getItem('cv_last_broken_emailed_sig') === sig) return;
-      localStorage.setItem('cv_last_broken_emailed_sig', sig);
-      var payload = brokenList.slice(0, 15).map(function(m) {
-        return {
-          title: m.title,
-          reason: 'Auto Link Checker (' + m.expiredLinks.length + 'টি নষ্ট লিংক)',
-          note: m.expiredLinks.map(function(x) { return x.label + ': ' + x.reason; }).join(', '),
-          time: new Date().toLocaleString()
-        };
-      });
-      if (typeof dispatchReportEmail === 'function') {
-        await dispatchReportEmail(payload, true);
-        showToast('📧 নষ্ট লিংকের তালিকা ইমেইলে পাঠানো হয়েছে!');
-      }
-    };
-  }
-
-  function computeDailyMovies(workerData) {
-    var todayIso = getTodayIso();
-    if (workerData && workerData.stats && Array.isArray(workerData.stats.todayMovies)) {
-      return workerData.stats.todayMovies;
-    }
-    var topList = (workerData && workerData.stats && Array.isArray(workerData.stats.topMovies))
-      ? workerData.stats.topMovies : (liveStats.topMovies || []);
-    var storeKey = 'cv_daily_dl_tracker_v1';
-    var store = null;
-    try { store = JSON.parse(localStorage.getItem(storeKey) || 'null'); } catch (e) {}
-
-    if (!store || store.date !== todayIso) {
-      var base = {};
-      topList.forEach(function(x) { base[x.title] = Number(x.count) || 0; });
-      store = { date: todayIso, baseline: base, todayCounts: {} };
-      localStorage.setItem(storeKey, JSON.stringify(store));
-      return [];
-    }
-
-    topList.forEach(function(x) {
-      var cur = Number(x.count) || 0;
-      if (store.baseline[x.title] === undefined) store.baseline[x.title] = cur;
-      var diff = cur - store.baseline[x.title];
-      if (diff > 0) store.todayCounts[x.title] = diff;
-    });
-    localStorage.setItem(storeKey, JSON.stringify(store));
-
-    return Object.keys(store.todayCounts)
-      .map(function(t) { return { title: t, count: store.todayCounts[t] }; })
-      .filter(function(x) { return x.count > 0; })
-      .sort(function(a, b) { return b.count - a.count; });
-  }
-
-  function renderTodayMoviesUI() {
-    var box = document.getElementById('topDownloadedBox');
-    if (box) {
-      var cardHead = box.previousElementSibling;
-      if (cardHead) {
-        var titleSpan = cardHead.querySelector('span');
-        if (titleSpan) titleSpan.innerText = '🔥 আজকের ডাউনলোড হওয়া মুভি (দৈনিক নতুন)';
-      }
-      if (todayMoviesList.length === 0) {
-        box.innerHTML = '<p style="color:var(--muted); font-size:13px;">আজকে (' + getTodayIso() + ') এখনো নতুন মুভি ডাউনলোড রেকর্ড হয়নি।</p>';
-      } else {
-        box.innerHTML = todayMoviesList.slice(0, 8).map(function(x, idx) {
-          return '<div style="display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--border-soft); font-size:13px;">' +
-            '<span>' + (idx + 1) + '. ' + escapeHtml(x.title) + '</span>' +
-            '<span class="badge badge-purple">📥 ' + x.count + '</span>' +
-          '</div>';
-        }).join('');
-      }
-    }
-  }
-
-  window.openTodayDownloadsModal = function() {
-    document.getElementById('todayModalDateTxt').innerText = getTodayIso();
-    var body = document.getElementById('todayDlModalBody');
-    var totalNum = document.getElementById('statTodayDownloads') ? document.getElementById('statTodayDownloads').innerText : '0';
-    var html = '<div style="margin-bottom:10px; font-size:13px; color:#93c5fd; font-weight:700;">আজকের মোট ডাউনলোড ক্লিক: ' + escapeHtml(totalNum) + ' (কাল নতুন করে শুরু হবে)</div>';
-    if (todayMoviesList.length === 0) {
-      html += '<p style="color:var(--muted); font-size:13px;">আজকে এখনো কোনো আলাদা মুভির ডাউনলোড রেকর্ড হয়নি।</p>';
-    } else {
-      html += todayMoviesList.map(function(x, idx) {
-        return '<div class="eye-item ok" style="display:flex; justify-content:space-between; align-items:center;">' +
-          '<strong>' + (idx + 1) + '. ' + escapeHtml(x.title) + '</strong>' +
-          '<span class="badge badge-ok">📥 ' + x.count + ' বার</span>' +
-        '</div>';
-      }).join('');
-    }
-    body.innerHTML = html;
-    document.getElementById('todayDlModalBackdrop').style.display = 'flex';
-  };
-
-  function injectTodayEyeBtn() {
-    var numEl = document.getElementById('statTodayDownloads');
-    if (!numEl || document.getElementById('btnTodayDlEye')) return;
-    numEl.style.justifyContent = 'space-between';
-    var eye = document.createElement('button');
-    eye.type = 'button';
-    eye.id = 'btnTodayDlEye';
-    eye.className = 'eye-btn';
-    eye.innerText = '👁️ দেখুন';
-    eye.onclick = function(e) { e.stopPropagation(); openTodayDownloadsModal(); };
-    numEl.appendChild(eye);
-  }
-
-  function injectUnifiedAutoHub() {
-    var dash = document.getElementById('tabDashboard');
-    if (!dash || document.getElementById('cvUnifiedAutoHub')) return;
-    var hub = document.createElement('div');
-    hub.id = 'cvUnifiedAutoHub';
-    hub.className = 'cv-auto-hub';
-    hub.innerHTML =
-      '<div class="cv-auto-hub-head">' +
-        '<strong>⚡ সব অটো সিস্টেম (এক জায়গায় কন্ট্রোল)</strong>' +
-        '<div style="display:flex; gap:6px; flex-wrap:wrap;">' +
-          '<button class="btn btn-sm btn-secondary" onclick="clearAllExpiredMarks()">🧹 লাল ক্লিয়ার</button>' +
-          '<button class="btn btn-sm btn-danger" onclick="scanAllMoviesLinks(true)">⚡ সব লিংক চেক</button>' +
-        '</div>' +
-      '</div>' +
-      '<div class="cv-auto-grid">' +
-        '<div class="cv-auto-box">' +
-          '<div><strong>⏰ ১ ঘণ্টা অটো-চেক</strong><span id="hubAutoTimer">চালু হচ্ছে...</span></div>' +
-          '<button class="btn btn-sm btn-secondary" id="hubBtnAutoScan" onclick="toggleAutoCheck(); syncUnifiedHub();">...</button>' +
-        '</div>' +
-        '<div class="cv-auto-box">' +
-          '<div><strong>📧 নষ্ট লিংকে অটো ইমেইল</strong><span id="hubBrokenMailStatus">...</span></div>' +
-          '<button class="btn btn-sm" id="hubBtnBrokenMail" onclick="cvToggleBrokenEmail()">...</button>' +
-        '</div>' +
-        '<div class="cv-auto-box">' +
-          '<div><strong>📩 রিপোর্ট অটো ইমেইল</strong><span id="hubReportMailStatus">...</span></div>' +
-          '<button class="btn btn-sm" id="hubBtnReportMail" onclick="cvToggleReportEmail()">...</button>' +
-        '</div>' +
-      '</div>';
-    var header = dash.querySelector('.page-header');
-    if (header && header.nextSibling) dash.insertBefore(hub, header.nextSibling);
-    else dash.insertBefore(hub, dash.firstChild);
-    syncUnifiedHub();
-  }
-
-  window.syncUnifiedHub = function() {
-    var tEl = document.getElementById('hubAutoTimer');
-    var bScan = document.getElementById('hubBtnAutoScan');
-    if (tEl && bScan) {
-      var origTimer = document.getElementById('autoCheckTimerText');
-      tEl.innerText = autoCheckEnabled ? ('চালু ' + (origTimer ? origTimer.innerText : '')) : 'বন্ধ আছে';
-      bScan.innerText = autoCheckEnabled ? '⏸️ বন্ধ' : '▶️ চালু';
-    }
-    var bSt = document.getElementById('hubBrokenMailStatus');
-    var bBtn = document.getElementById('hubBtnBrokenMail');
-    if (bSt && bBtn) {
-      bSt.innerText = autoEmailBrokenOn ? 'নষ্ট লিংক পেলে ইমেইল যাবে' : 'বন্ধ আছে';
-      bBtn.innerText = autoEmailBrokenOn ? '✅ চালু' : '⛔ বন্ধ';
-      bBtn.className = 'btn btn-sm ' + (autoEmailBrokenOn ? 'btn-success' : 'btn-secondary');
-    }
-    var rSt = document.getElementById('hubReportMailStatus');
-    var rBtn = document.getElementById('hubBtnReportMail');
-    if (rSt && rBtn && typeof checkerCfg !== 'undefined') {
-      var rOn = checkerCfg.autoEmailReports !== false;
-      rSt.innerText = rOn ? 'রিপোর্ট আসলে ইমেইল যাবে' : 'বন্ধ আছে';
-      rBtn.innerText = rOn ? '✅ চালু' : '⛔ বন্ধ';
-      rBtn.className = 'btn btn-sm ' + (rOn ? 'btn-success' : 'btn-secondary');
-    }
-  };
-
-  window.cvToggleBrokenEmail = function() {
-    autoEmailBrokenOn = !autoEmailBrokenOn;
-    localStorage.setItem('cv_auto_email_broken', autoEmailBrokenOn ? '1' : '0');
-    syncUnifiedHub();
-    showToast(autoEmailBrokenOn ? '✅ নষ্ট লিংকে অটো ইমেইল চালু!' : '⛔ নষ্ট লিংকে অটো ইমেইল বন্ধ!');
-  };
-
-  window.cvToggleReportEmail = function() {
-    checkerCfg.autoEmailReports = !(checkerCfg.autoEmailReports !== false);
-    localStorage.setItem('cine_checker_cfg', JSON.stringify(checkerCfg));
-    syncUnifiedHub();
-    showToast(checkerCfg.autoEmailReports ? '✅ রিপোর্ট অটো ইমেইল চালু!' : '⛔ রিপোর্ট অটো ইমেইল বন্ধ!');
-  };
-
-  var origRefresh = window.refreshLiveAnalytics;
-  window.refreshLiveAnalytics = async function(manual) {
-    if (typeof origRefresh === 'function') await origRefresh(manual);
-    var apiUrl = (checkerCfg.gasUrl || DEFAULT_LIVE_API || '').trim();
-    var latestData = null;
-    if (apiUrl) {
-      try { latestData = await (await fetch(apiUrl + '?action=getAdminDashboard&t=' + Date.now())).json(); } catch (e) {}
-    }
-    todayMoviesList = computeDailyMovies(latestData);
-    renderTodayMoviesUI();
-    injectTodayEyeBtn();
-    injectUnifiedAutoHub();
-  };
-
-  injectTodayEyeBtn();
-  injectUnifiedAutoHub();
-  setInterval(syncUnifiedHub, 1000);
-})();
-</script>
 </body>
 </html>
