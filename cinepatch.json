@@ -1,5 +1,15 @@
 [
   {
+    "id": 1796096379380,
+    "name": "Unlimited Pagination",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "",
+    "html": "",
+    "js": "(function() {\n  if (window._cvPaginationPatched) return;\n  window._cvPaginationPatched = true;\n\n  window.renderPagination = function(totalItems, currentPage, barId, onPageChange) {\n    var bar = document.getElementById(barId);\n    if (!bar) return;\n    var perPage = (typeof itemsPerPage !== 'undefined' ? itemsPerPage : 21);\n    var totalPages = Math.ceil(totalItems / perPage);\n    if (totalPages <= 1) {\n      bar.style.display = 'none';\n      return;\n    }\n    bar.style.display = 'flex';\n    bar.innerHTML = '';\n\n    function addBtn(label, page, disabled, active) {\n      var btn = document.createElement('button');\n      btn.className = 'page-btn' + (active ? ' active' : '');\n      btn.innerText = label;\n      btn.disabled = !!disabled;\n      if (!disabled && page !== null) {\n        btn.onclick = function() { onPageChange(page); };\n      }\n      bar.appendChild(btn);\n    }\n\n    addBtn('◀ Prev', currentPage - 1, currentPage <= 1, false);\n\n    var start = Math.max(1, currentPage - 2);\n    var end = Math.min(totalPages, currentPage + 2);\n    if (currentPage <= 3) end = Math.min(totalPages, 5);\n    if (currentPage >= totalPages - 2) start = Math.max(1, totalPages - 4);\n\n    if (start > 1) {\n      addBtn('1', 1, false, currentPage === 1);\n      if (start > 2) {\n        var dots1 = document.createElement('span');\n        dots1.style.cssText = 'color:#94a3b8;padding:0 4px;font-weight:700;';\n        dots1.innerText = '...';\n        bar.appendChild(dots1);\n      }\n    }\n\n    for (var i = start; i <= end; i++) {\n      addBtn(String(i), i, false, i === currentPage);\n    }\n\n    if (end < totalPages) {\n      if (end < totalPages - 1) {\n        var dots2 = document.createElement('span');\n        dots2.style.cssText = 'color:#94a3b8;padding:0 4px;font-weight:700;';\n        dots2.innerText = '...';\n        bar.appendChild(dots2);\n      }\n      addBtn(String(totalPages), totalPages, false, currentPage === totalPages);\n    }\n\n    addBtn('Next ▶', currentPage + 1, currentPage >= totalPages, false);\n  };\n\n  if (typeof renderRecentMovies === 'function' && document.getElementById('homeSectionsContainer') && document.getElementById('homeSectionsContainer').style.display !== 'none') {\n    renderRecentMovies();\n  }\n  if (typeof fullListCurrentMovies !== 'undefined' && document.getElementById('fullListViewBlock') && document.getElementById('fullListViewBlock').style.display !== 'none') {\n    if (typeof renderFullListPage === 'function') renderFullListPage();\n  }\n})();",
+    "updatedAt": "01/12/2026, 09:39:39"
+  },
+  {
     "id": 1795939717141,
     "name": "Unlimited Pagination",
     "enabled": true,
