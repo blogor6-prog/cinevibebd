@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>CineScore Alert — EN Movie Radar & Social Studio</title>
+  <title>CineScore Alert — Movie Radar & Social Studio</title>
   <meta name="theme-color" content="#06070a">
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -84,21 +84,18 @@
     .fab-ai { position:fixed; bottom:18px; right:16px; z-index:800; background:linear-gradient(135deg,#f5c518,#f97316); color:#000; border:none; border-radius:999px; padding:12px 17px; font-size:13px; font-weight:900; cursor:pointer; box-shadow:0 8px 25px rgba(245,197,24,0.45); }
     .toast { display:none; position:fixed; bottom:74px; left:50%; transform:translateX(-50%); background:#12141d; border:1px solid var(--gold); color:#fff; padding:10px 16px; border-radius:999px; font-size:12px; font-weight:800; z-index:9999; max-width:92vw; text-align:center; }
 
-    /* Modals */
     .modal-bg { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.88); backdrop-filter:blur(8px); z-index:9000; justify-content:center; align-items:center; padding:12px; }
     .modal-box { width:100%; max-width:450px; max-height:90vh; background:#12141d; border:1px solid var(--border); border-radius:16px; padding:14px; display:flex; flex-direction:column; gap:9px; overflow-y:auto; }
     .modal-head { display:flex; justify-content:space-between; align-items:center; }
     .modal-head h3 { font-size:15px; font-weight:800; color:var(--gold); }
     .modal-close { background:rgba(255,255,255,0.12); border:none; color:#fff; padding:4px 10px; border-radius:999px; font-size:12px; font-weight:800; cursor:pointer; }
 
-    /* Poster Studio */
     .studio-preview { display:flex; justify-content:center; background:#07080d; border-radius:12px; padding:8px; border:1px solid var(--border); }
     #posterCanvas { max-width:100%; max-height:280px; border-radius:8px; object-fit:contain; }
     .studio-grid { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
     .studio-input { width:100%; padding:7px 10px; border-radius:8px; border:1px solid var(--border); background:#07080d; color:#fff; font-size:12px; outline:none; }
     .studio-label { font-size:10.5px; color:var(--muted); font-weight:700; display:block; margin-bottom:2px; }
 
-    /* AI Chat */
     .chat-box { flex:1; min-height:260px; max-height:48vh; overflow-y:auto; display:flex; flex-direction:column; gap:8px; padding:8px; background:#07080d; border-radius:12px; border:1px solid var(--border); }
     .msg { max-width:92%; padding:9px 12px; border-radius:12px; font-size:12.5px; line-height:1.5; white-space:pre-wrap; }
     .msg.bot { align-self:flex-start; background:#181a24; border:1px solid rgba(56,189,248,0.25); }
@@ -115,7 +112,7 @@
 <body>
 
   <div class="header">
-    <div class="brand"><h1>🎬 CineScore Alert (EN)</h1></div>
+    <div class="brand"><h1>🎬 CineScore Alert</h1></div>
     <div class="header-actions">
       <button class="pill-btn gold" onclick="openChatModal()">🤖 AI মুভি</button>
       <button class="pill-btn" onclick="toggleSettings()">⚙️ সেটিংস</button>
@@ -125,15 +122,15 @@
 
   <div class="clock-bar">
     <span id="usaClockPill">🇺🇸 NY: লোড হচ্ছে...</span>
-    <span id="activeSiteDisplay" style="color:var(--green);">EN সাইট কানেক্টেড</span>
+    <span id="activeSiteDisplay" style="color:var(--green);">CineScore কানেক্টেড</span>
   </div>
 
-  <!-- সেটিংস (শুধু EN সাইট) -->
+  <!-- সেটিংস -->
   <div class="settings-panel" id="settingsPanel">
-    <label>🇺🇸 আপনার ইংরেজি (EN) ওয়েবসাইট URL (যেমন: https://username.github.io/cinescore/):</label>
-    <input type="text" id="enSiteUrlInput" placeholder="আপনার EN সাইটের লিংক দিন">
-    <label>🔗 Custom Override লিংক (দিলে এটাই যাবে, খালি রাখলে অটো ওই মুভির পেজ ?id=... যাবে):</label>
-    <input type="text" id="customLinkInput" placeholder="ঐচ্ছিক — খালি রাখলে অটো মুভির আসল লিংক নেবে">
+    <label>🌐 আপনার CineScore সাইট URL (যেমন: https://yourname.github.io/cinescore/index.html):</label>
+    <input type="text" id="enSiteUrlInput" placeholder="আপনার CineScore সাইটের লিংক দিন">
+    <label>🔗 Custom Override লিংক (খালি রাখলে অটো CineScore মুভির পেজ ?id=... যাবে):</label>
+    <input type="text" id="customLinkInput" placeholder="ঐচ্ছিক">
     <button class="save-btn" onclick="saveConfig()">💾 সেটিংস সেভ করুন</button>
   </div>
 
@@ -211,7 +208,7 @@
         <div>
           <span class="studio-label">থিম</span>
           <select class="studio-input" id="stTheme" onchange="drawPosterCanvas()">
-            <option value="gold">🟡 IMDb Gold</option>
+            <option value="gold">🟡 CineScore Gold</option>
             <option value="netflix">🔴 Netflix Red</option>
             <option value="neon">🔵 Cyber Blue</option>
           </select>
@@ -255,7 +252,7 @@
     </div>
   </div>
 
-  <!-- ট্রেইলার প্রিভিউ মডাল -->
+  <!-- ট্রেইলার মডাল -->
   <div class="modal-bg" id="trailerModal" onclick="if(event.target===this) closeTrailerModal()">
     <div class="modal-box">
       <div class="modal-head">
@@ -303,37 +300,42 @@
     }
     setInterval(updateUsaClock, 30000);
 
-    /* === শুধুমাত্র EN সাইট URL (কোনো BD লিংক নেই) === */
-    function getDefaultEnUrl() {
-      // যদি GitHub Pages-এ হোস্ট করা থাকে তবে অটো ওই ফোল্ডারের URL নেবে
-      if (location.hostname.includes('github.io')) {
-        return location.origin + location.pathname.replace(/[^/]*$/, '');
+    /* === শুধুমাত্র CineScore সাইট URL === */
+    function getDefaultCineScoreUrl() {
+      if (location.hostname.includes('github.io') || location.hostname.includes('pages.dev')) {
+        return location.origin + location.pathname.replace(/[^/]*$/, '') + 'index.html';
       }
-      return 'https://blogor6-prog.github.io/';
+      return '';
     }
 
     function toggleSettings() { document.getElementById('settingsPanel').classList.toggle('open'); }
     function loadConfig() {
-      const savedUrl = localStorage.getItem('cs_en_only_url') || getDefaultEnUrl();
+      localStorage.removeItem('cs_en_only_url');
+      const savedUrl = localStorage.getItem('cinescore_site_url') || getDefaultCineScoreUrl();
       document.getElementById('enSiteUrlInput').value = savedUrl;
-      document.getElementById('customLinkInput').value = localStorage.getItem('cs_custom_override_url') || '';
-      document.getElementById('activeSiteDisplay').innerText = `EN: ${savedUrl.replace(/^https?:\/\//,'').slice(0,26)}...`;
+      document.getElementById('customLinkInput').value = localStorage.getItem('cinescore_custom_link') || '';
+      document.getElementById('activeSiteDisplay').innerText = savedUrl ? '✅ CineScore কানেক্টেড' : '⚠️ সেটিংসে CineScore লিংক দিন';
     }
     function saveConfig() {
-      const url = document.getElementById('enSiteUrlInput').value.trim() || getDefaultEnUrl();
-      localStorage.setItem('cs_en_only_url', url);
-      localStorage.setItem('cs_custom_override_url', document.getElementById('customLinkInput').value.trim());
+      const url = document.getElementById('enSiteUrlInput').value.trim();
+      if (!url) { alert('আপনার CineScore সাইটের লিংক দিন!'); return; }
+      localStorage.setItem('cinescore_site_url', url);
+      localStorage.setItem('cinescore_custom_link', document.getElementById('customLinkInput').value.trim());
       document.getElementById('settingsPanel').classList.remove('open');
       loadConfig();
-      setStatus('✅ EN সাইট লিংক সেভ হয়েছে!', true);
+      setStatus('✅ CineScore মুভি লিংক সেভ হয়েছে!', true);
     }
 
-    function getEnMovieLink(m) {
-      const custom = (document.getElementById('customLinkInput')?.value || localStorage.getItem('cs_custom_override_url') || '').trim();
+    function getCineScoreMovieLink(m) {
+      const custom = (document.getElementById('customLinkInput')?.value || localStorage.getItem('cinescore_custom_link') || '').trim();
       if (custom) return custom;
-      let base = (document.getElementById('enSiteUrlInput')?.value || localStorage.getItem('cs_en_only_url') || getDefaultEnUrl()).trim();
-      if (!base.endsWith('/')) base += '/';
-      // সরাসরি ওই মুভির TMDB ID পেজ (?id=...) — ক্লিক করলেই Ad Unlock Gate খুলবে!
+      let base = (document.getElementById('enSiteUrlInput')?.value || localStorage.getItem('cinescore_site_url') || getDefaultCineScoreUrl()).trim();
+      if (!base) {
+        toggleSettings();
+        alert('প্রথমে ⚙️ সেটিংসে গিয়ে আপনার CineScore ওয়েবসাইটের লিংক সেভ করুন!');
+        return '#';
+      }
+      base = base.split('?')[0];
       return `${base}?id=${m.id}`;
     }
 
@@ -346,17 +348,17 @@
       return `✅ রিলিজ: ${dateStr}`;
     }
 
-    function buildEnShareData(m) {
+    function buildShareData(m) {
       const title = m.title || m.name || 'Movie';
       const rel = m.release_date || m.first_air_date || '2026';
       const year = rel.split('-')[0] || '2026';
       const rate = m.vote_average ? Number(m.vote_average).toFixed(1) : '8.0';
       const genres = (m.genre_ids || []).map(id => GENRE_MAP[id]).filter(Boolean).slice(0,3).join(', ') || 'Movies';
       const prov = activeProvider ? ` on ${PROVIDER_NAMES[activeProvider]}` : '';
-      const link = getEnMovieLink(m);
+      const link = getCineScoreMovieLink(m);
       const poster = m.poster_path ? `https://image.tmdb.org/t/p/w780${m.poster_path}` : '';
       const tag = title.replace(/[^a-zA-Z0-9]/g, '');
-      const hashtags = `#${tag} #Movies${year} ${activeProvider ? '#'+PROVIDER_NAMES[activeProvider].replace(/\s+/g,'') : '#NewMovies'} #ReleaseDate #WhatToWatch`;
+      const hashtags = `#${tag} #Movies${year} ${activeProvider ? '#'+PROVIDER_NAMES[activeProvider].replace(/\s+/g,'') : '#NewMovies'} #ReleaseDate #CineScore`;
 
       const seoTitle = `${title} (${year})${prov} — Release Date (${rel}), Trailer & Streaming`;
       const caption = `🎬 ${title} (${year})${prov}\n📅 Release: ${rel} | ⭐ ${rate}/10 | 🎭 ${genres}\n\n👉 Unlock Official Trailer, Cast & Streaming Access:\n🔗 ${link}\n\n${hashtags}`;
@@ -365,15 +367,16 @@
     }
 
     function shareMovieObj(m, platform) {
-      const p = buildEnShareData(m);
+      const p = buildShareData(m);
+      if (p.link === '#') return;
       if (navigator.clipboard) navigator.clipboard.writeText(p.caption).catch(()=>{});
       let url = '';
       if (platform === 'pinterest') {
         url = `https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(p.link)}&media=${encodeURIComponent(p.poster)}&description=${encodeURIComponent(p.pinDesc)}`;
-        setStatus(`📌 ক্যাপশন ও EN লিংক কপি হয়েছে! Pinterest-এ পিন ওপেন হচ্ছে...`, true);
+        setStatus(`📌 ক্যাপশন ও CineScore লিংক কপি হয়েছে! Pinterest ওপেন হচ্ছে...`, true);
       } else if (platform === 'fb') {
         url = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(p.link)}`;
-        setStatus(`📘 EN লিংক ও ক্যাপশন কপি হয়েছে! FB-তে Paste করুন।`, true);
+        setStatus(`📘 CineScore লিংক ও ক্যাপশন কপি হয়েছে! FB-তে Paste করুন।`, true);
       } else if (platform === 'x') {
         url = `https://twitter.com/intent/tweet?text=${encodeURIComponent(`🔥 ${p.seoTitle}\n\n${p.hashtags}`)}&url=${encodeURIComponent(p.link)}`;
       } else if (platform === 'reddit') {
@@ -385,23 +388,30 @@
     }
 
     async function shareNativeAll(m) {
-      const p = buildEnShareData(m);
+      const p = buildShareData(m);
+      if (p.link === '#') return;
       if (navigator.clipboard) navigator.clipboard.writeText(p.caption).catch(()=>{});
       if (navigator.share) {
         try { await navigator.share({ title: p.seoTitle, text: p.caption, url: p.link }); return; } catch {}
       }
-      setStatus('✅ EN লিংক ও ক্যাপশন কপি হয়েছে!', true);
+      setStatus('✅ CineScore লিংক ও ক্যাপশন কপি হয়েছে!', true);
     }
 
-    function copyEnLink(m) {
-      const p = buildEnShareData(m);
-      navigator.clipboard.writeText(p.caption).then(() => setStatus(`✅ "${p.title}"-এর EN লিংক (?id=${m.id}) কপি হয়েছে!`, true));
+    function copyMovieLink(m) {
+      const p = buildShareData(m);
+      if (p.link === '#') return;
+      navigator.clipboard.writeText(p.caption).then(() => setStatus(`✅ "${p.title}"-এর CineScore লিংক (?id=${m.id}) কপি হয়েছে!`, true));
+    }
+
+    function openMovieInCineScore(m) {
+      const url = getCineScoreMovieLink(m);
+      if (url !== '#') window.open(url, '_blank');
     }
 
     /* === HD পোস্টার স্টুডিও & আসল এডিটেড ছবি শেয়ার === */
     function openPosterStudioByObj(m) {
       studioMovieObj = m;
-      const p = buildEnShareData(m);
+      const p = buildShareData(m);
       document.getElementById('stTitle').value = `${p.title} (${p.year})`;
       document.getElementById('stSub').value = `📅 ${p.rel}  •  ⭐ ${p.rate}/10  •  ${p.genres}`;
       document.getElementById('stBadge').value = activeProvider ? `🔥 ON ${PROVIDER_NAMES[activeProvider].toUpperCase()}` : `📅 RELEASE: ${p.rel}`;
@@ -468,6 +478,9 @@
       ctx.fillStyle = accent; ctx.beginPath(); ctx.roundRect(70, H - 145, W - 140, 84, 42); ctx.fill();
       ctx.fillStyle = accentTxt; ctx.textBaseline = 'middle'; ctx.font = '800 32px sans-serif';
       ctx.fillText(document.getElementById('stCta').value.trim(), W/2, H - 103);
+
+      ctx.fillStyle = 'rgba(255,255,255,0.65)'; ctx.font = '700 22px sans-serif';
+      ctx.fillText('CineScore • Release Dates & Trailers', W/2, H - 32);
     }
 
     function downloadEditedPoster() {
@@ -481,7 +494,7 @@
 
     function openPinBuilder() {
       if (studioMovieObj) {
-        const p = buildEnShareData(studioMovieObj);
+        const p = buildShareData(studioMovieObj);
         navigator.clipboard.writeText(`${p.seoTitle}\n\n${p.pinDesc}\n\n${p.link}`).catch(()=>{});
       }
       downloadEditedPoster();
@@ -491,12 +504,12 @@
 
     function shareEditedImageNative() {
       const c = document.getElementById('posterCanvas');
-      const p = studioMovieObj ? buildEnShareData(studioMovieObj) : { seoTitle:'Movie Update', caption:'' };
+      const p = studioMovieObj ? buildShareData(studioMovieObj) : { seoTitle:'Movie Update', caption:'' };
       if (navigator.clipboard) navigator.clipboard.writeText(p.caption).catch(()=>{});
 
       c.toBlob(async (blob) => {
         if (!blob) { openPinBuilder(); return; }
-        const file = new File([blob], 'movie_poster_HD.png', { type:'image/png' });
+        const file = new File([blob], 'CineScore_Pin_HD.png', { type:'image/png' });
         if (navigator.canShare && navigator.canShare({ files:[file] })) {
           try {
             await navigator.share({ files:[file], title:p.seoTitle, text:p.caption });
@@ -514,7 +527,7 @@
       document.getElementById('chatModal').style.display = 'flex';
       if (!chatReady) {
         chatReady = true;
-        appendChatText('bot', 'হ্যালো! আমাকে যেকোনো মুভির নাম বা প্রশ্ন করুন—আমি সরাসরি মুভির বাটনসহ উত্তর দেবো! 🎬💰');
+        appendChatText('bot', 'হ্যালো! আমাকে যেকোনো মুভির নাম বা প্রশ্ন করুন—আমি সরাসরি ক্লিকেবল মুভি কার্ড ও বাটনসহ উত্তর দেবো! 🎬💰');
       }
     }
     function closeChatModal() { document.getElementById('chatModal').style.display = 'none'; }
@@ -541,8 +554,8 @@
               <small style="color:var(--gold);">${rel} • ⭐ ${Number(m.vote_average||7.5).toFixed(1)}</small>
               <div style="display:flex;gap:4px;margin-top:5px;flex-wrap:wrap;">
                 <button class="act-btn btn-edit" style="padding:4px 8px;font-size:10px;" onclick="closeChatModal();openPosterStudioByObj(chatMoviesMap[${m.id}])">🎨 HD এডিট</button>
-                <button class="act-btn btn-cp" style="padding:4px 8px;font-size:10px;" onclick="copyEnLink(chatMoviesMap[${m.id}])">🔗 লিংক</button>
-                <button class="act-btn btn-view" style="padding:4px 8px;font-size:10px;" onclick="window.open(getEnMovieLink(chatMoviesMap[${m.id}]),'_blank')">👁️ ওপেন</button>
+                <button class="act-btn btn-cp" style="padding:4px 8px;font-size:10px;" onclick="copyMovieLink(chatMoviesMap[${m.id}])">🔗 লিংক</button>
+                <button class="act-btn btn-view" style="padding:4px 8px;font-size:10px;" onclick="openMovieInCineScore(chatMoviesMap[${m.id}])">👁️ ওপেন</button>
               </div>
             </div>
           </div>`;
@@ -565,7 +578,7 @@
       if (lower.includes('adsterra') || lower.includes('cpm') || lower.includes('ইনকাম') || lower.includes('টিপস')) {
         appendChatText('bot',
           `💰 Adsterra থেকে দ্রুত $50 আয়ের সেরা টিপস:\n` +
-          `১. সবসময় EN সাইট (?id=... লিংক) শেয়ার করুন—USA CPM $3–$8+।\n` +
+          `১. সবসময় CineScore-এর মুভি লিংক (?id=...) শেয়ার করুন—USA CPM $3–$8+।\n` +
           `২. "🎨 HD এডিট" করে "📲 এডিট ছবি সহ সরাসরি শেয়ার" দিয়ে Pinterest-এ দিন।\n` +
           `৩. প্রতিদিন রাত ৮টা–১২টার মধ্যে ৩–৫টি Netflix বা Upcoming মুভি দিন। নিচে আজকের সেরা মুভিগুলো দিলাম:`
         );
@@ -586,7 +599,6 @@
         msgTitle = '🔥 আজকের ট্রেন্ডিং ও সবচেয়ে লাভজনক মুভি:';
         apiUrl = `https://api.themoviedb.org/3/trending/movie/day?api_key=${TMDB_KEY}`;
       } else {
-        // যেকোনো মুভির নাম লিখলে সরাসরি খুঁজে বাটন দেবে!
         msgTitle = `🔍 "${q}"-এর ফলাফল (ক্লিক করে এডিট বা ওপেন করুন):`;
         apiUrl = `https://api.themoviedb.org/3/search/movie?api_key=${TMDB_KEY}&query=${encodeURIComponent(q)}`;
       }
@@ -654,7 +666,6 @@
         let data = await (await fetch(url)).json();
         let incoming = (data.results || []).filter(m => m.poster_path);
 
-        // আজ ঠিক ওই তারিখে কোনো প্ল্যাটফর্মে না থাকলে সাম্প্রতিক ৭ দিনের রিলিজ দেখাবে
         if (currentTab === 'today' && !append && incoming.length === 0) {
           const past7 = new Date(Date.now() - 7 * 86400000).toISOString().split('T')[0];
           const fallbackUrl = `https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&primary_release_date.gte=${past7}&primary_release_date.lte=${today}&sort_by=popularity.desc${provP}${genP}${langP}&page=${page}`;
@@ -731,8 +742,8 @@
                 </div>
                 <div class="btn-row">
                   <button class="act-btn btn-edit" onclick="openPosterStudioByObj(currentItems[${idx}])">🎨 HD এডিট</button>
-                  <button class="act-btn btn-view" onclick="window.open(getEnMovieLink(currentItems[${idx}]),'_blank')">👁️ সাইটে দেখুন</button>
-                  <button class="act-btn btn-cp" onclick="copyEnLink(currentItems[${idx}])">🔗 লিংক</button>
+                  <button class="act-btn btn-view" onclick="openMovieInCineScore(currentItems[${idx}])">👁️ সাইটে দেখুন</button>
+                  <button class="act-btn btn-cp" onclick="copyMovieLink(currentItems[${idx}])">🔗 লিংক</button>
                   <button class="act-btn btn-save" onclick="toggleSaveMovie(${idx})">${isSaved ? '★' : '☆'}</button>
                 </div>
               </div>
