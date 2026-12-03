@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796316522854,
+    "time": "03/12/2026, 22:48:42",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Link Scan",
+    "target": "সব 157টি মুভি",
+    "details": "113টি মুভিতে নষ্ট লিংক"
+  },
+  {
     "id": 1796302386453,
     "time": "03/12/2026, 18:53:06",
     "admin": "Main Admin",
@@ -1337,15 +1346,6 @@
     "admin": "Main Admin",
     "role": "Super Admin",
     "action": "Edit Movie",
-    "target": "Citadel (2023)",
-    "details": "Published"
-  },
-  {
-    "id": 1795607835561,
-    "time": "25/11/2026, 17:57:15",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
     "target": "Citadel (2023)",
     "details": "Published"
   }
