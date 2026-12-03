@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796325008572,
+    "time": "04/12/2026, 01:10:08",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Dark (2017)",
+    "details": "Published"
+  },
+  {
     "id": 1796324678682,
     "time": "04/12/2026, 01:04:38",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Bachelor Ramadan Vibes",
-    "details": "Published"
-  },
-  {
-    "id": 1795631871777,
-    "time": "26/11/2026, 00:37:51",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Movie",
-    "target": "Bachelor Point (2026) S05 [Episode 65-72]",
     "details": "Published"
   }
 ]
