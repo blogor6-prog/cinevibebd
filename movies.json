@@ -12,10 +12,10 @@
     "links": [],
     "badge": "SERIES",
     "episodes": "Episode 1::https://radical-benita-imovies-32fb5cce.koyeb.app/90501/Dark.S01E01.1080p.10Bit.HEVC.DS4K.WEB-DL.Hindi.Studio.Du.mkv?hash=AgADLC|1080p - 893.39 MB;;https://radical-benita-imovies-32fb5cce.koyeb.app/90505/Dark+S01E01+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub.DDP5.1%29.mkv?hash=AgADGS|1080p - 2.51 GB || Episode 2::https://radical-benita-imovies-32fb5cce.koyeb.app/90507/Dark.S01E02.720p.DS4K.WEB-DL.Hindi.Studio.Dub.5.1-Englis.mkv?hash=AgAD_S|720p - 450.99 MB;;https://radical-benita-imovies-32fb5cce.koyeb.app/90509/Dark+S01E02+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgAD-i|1080p - 2.18 GB || Episode 3::https://radical-benita-imovies-32fb5cce.koyeb.app/90511/Dark.S01E03.720p.DS4K.WEB-DL.Hindi.Studio.Dub.5.1-Englis.mkv?hash=AgADSy|720p - 458.52 MB;;https://radical-benita-imovies-32fb5cce.koyeb.app/90513/Dark+S01E03+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgADRS|1080p - 2.21 GB",
-    "cast": "Louis Hofmann",
+    "cast": "Louis Hofmann, Lisa Vicari, Andreas Pietschmann, Maja Schöne, Oliver Masucci, Karoline Eichhorn, Jördis Triebel, Stephan Kampwirth, Paul Lux, Moritz Jahn, Mark Waschke, Daan Lennard Liebrenz, Gina Stiebitz, Deborah Kaufmann, Peter Benedict.",
     "trailer": "https://www.youtube.com/watch?v=ESEUoa-mz2c",
     "bgVideo": "",
-    "watchUrl": "EPISODE_PLAYLIST::EP 1|https://radical-benita-imovies-32fb5cce.koyeb.app/90505/Dark+S01E01+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub.DDP5.1%29.mkv?hash=AgADGS;;EP 2|https://radical-benita-imovies-32fb5cce.koyeb.app/90509/Dark+S01E02+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgAD-i;;EP 3|https://radical-benita-imovies-32fb5cce.koyeb.app/90513/Dark+S01E03+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgADRS",
+    "watchUrl": "EPISODE_PLAYLIST::EP 1|https://radical-benita-imovies-32fb5cce.koyeb.app/90505/Dark+S01E01+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub.DDP5.1%29.mkv?hash=AgADGS;;EP 2|https://radical-benita-imovies-32fb5cce.koyeb.app/90509/Dark+S01E02+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgAD-i;;EP 3|https://f2l.reaperzclub.dpdns.org/AgADRyxp16jzc",
     "language": "German - Hindi",
     "releaseDate": "2017-12-01",
     "genre": "Crime, Drama, Sci-Fi & Fantasy, Mystery",
@@ -28,14 +28,8 @@
       "https://image.tmdb.org/t/p/w500/57jxJRWWQVY3J1ZA9m09QfL1Ttt.jpg"
     ],
     "draft": false,
-    "expiredLinks": [
-      {
-        "source": "Watch Online",
-        "url": "EPISODE_PLAYLIST::EP 1|https://radical-benita-imovies-32fb5cce.koyeb.app/90505/Dark+S01E01+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub.DDP5.1%29.mkv?hash=AgADGS;;EP 2|https://radical-benita-imovies-32fb5cce.koyeb.app/90509/Dark+S01E02+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgAD-i;;EP 3|https://radical-benita-imovies-32fb5cce.koyeb.app/90513/Dark+S01E03+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgADRS",
-        "code": "BAD_URL"
-      }
-    ],
-    "lastLinkCheck": "04/12/2026, 00:17:20"
+    "expiredLinks": [],
+    "lastLinkCheck": ""
   },
   {
     "id": 1795939029380,
