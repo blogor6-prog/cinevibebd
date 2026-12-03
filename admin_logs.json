@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796324650230,
+    "time": "04/12/2026, 01:04:10",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Post",
+    "target": "Dark (2017)",
+    "details": "@supersp52"
+  },
+  {
     "id": 1796324642929,
     "time": "04/12/2026, 01:04:02",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Bachelor Point (2026) S05 [Episode 65-72]",
-    "details": "Published"
-  },
-  {
-    "id": 1795631639459,
-    "time": "26/11/2026, 00:33:59",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Bachelor Point (2026) S05 [Episode 57-64]",
     "details": "Published"
   }
 ]
