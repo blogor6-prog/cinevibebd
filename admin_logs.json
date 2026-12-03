@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796319146983,
+    "time": "03/12/2026, 23:32:26",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "Watch Episode Player",
+    "details": ""
+  },
+  {
     "id": 1796318516910,
     "time": "03/12/2026, 23:21:56",
     "admin": "Main Admin",
@@ -1334,15 +1343,6 @@
   {
     "id": 1795626376738,
     "time": "25/11/2026, 23:06:16",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Update Ads",
-    "target": "ads.json",
-    "details": "Ads OFF"
-  },
-  {
-    "id": 1795626374913,
-    "time": "25/11/2026, 23:06:14",
     "admin": "Main Admin",
     "role": "Super Admin",
     "action": "Update Ads",
