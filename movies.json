@@ -15,7 +15,7 @@
     "cast": "Louis Hofmann",
     "trailer": "https://www.youtube.com/watch?v=ESEUoa-mz2c",
     "bgVideo": "",
-    "watchUrl": "EPISODE_PLAYLIST::EP 1|https://radical-benita-imovies-32fb5cce.koyeb.app/90505/Dark+S01E01+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub.DDP5.1%29.mkv?hash=AgADGS;;EP 2|https://radical-benita-imovies-32fb5cce.koyeb.app/90509/Dark+S01E02+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgAD-i;;EP 3|https://f2l.reaperzclub.dpdns.org/AgADRyxp16jzc",
+    "watchUrl": "EPISODE_PLAYLIST::EP 1|https://radical-benita-imovies-32fb5cce.koyeb.app/90505/Dark+S01E01+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub.DDP5.1%29.mkv?hash=AgADGS;;EP 2|https://radical-benita-imovies-32fb5cce.koyeb.app/90509/Dark+S01E02+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgAD-i;;EP 3|https://radical-benita-imovies-32fb5cce.koyeb.app/90513/Dark+S01E03+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgADRS",
     "language": "German - Hindi",
     "releaseDate": "2017-12-01",
     "genre": "Crime, Drama, Sci-Fi & Fantasy, Mystery",
@@ -28,8 +28,14 @@
       "https://image.tmdb.org/t/p/w500/57jxJRWWQVY3J1ZA9m09QfL1Ttt.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": ""
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "EPISODE_PLAYLIST::EP 1|https://radical-benita-imovies-32fb5cce.koyeb.app/90505/Dark+S01E01+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub.DDP5.1%29.mkv?hash=AgADGS;;EP 2|https://radical-benita-imovies-32fb5cce.koyeb.app/90509/Dark+S01E02+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgAD-i;;EP 3|https://radical-benita-imovies-32fb5cce.koyeb.app/90513/Dark+S01E03+1080p+NF+WEB-DL+%5BHindi+%28Studio-Dub+DDP5.1%29+%2B.mkv?hash=AgADRS",
+        "code": "BAD_URL"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795939029380,
@@ -70,7 +76,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": ""
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795938840317,
@@ -115,7 +121,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795938713651,
@@ -160,7 +166,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795938573354,
@@ -201,7 +207,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795938444944,
@@ -242,7 +248,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795938324569,
@@ -283,7 +289,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795938220061,
@@ -327,7 +333,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795938124270,
@@ -368,7 +374,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795938010901,
@@ -413,7 +419,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795937905095,
@@ -455,7 +461,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795937654272,
@@ -500,7 +506,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795937217677,
@@ -541,7 +547,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795937116976,
@@ -585,7 +591,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795936871771,
@@ -626,7 +632,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795936771535,
@@ -671,7 +677,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795936033298,
@@ -713,7 +719,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795935861453,
@@ -758,7 +764,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795935743107,
@@ -799,7 +805,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795935570944,
@@ -841,7 +847,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795935479671,
@@ -881,14 +887,8 @@
       "https://image.tmdb.org/t/p/w500/asD57THSyXt4SC7SwVpe4R0xjRC.jpg"
     ],
     "draft": false,
-    "expiredLinks": [
-      {
-        "label": "Watch Online",
-        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Hokum.2026.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-Fmxbd.com.mkvu",
-        "reason": "HTTP 404 (Not Found)"
-      }
-    ],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795935346144,
@@ -933,7 +933,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795934916420,
@@ -978,7 +978,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795934797042,
@@ -1023,7 +1023,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795934294932,
@@ -1064,7 +1064,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795932074879,
@@ -1105,7 +1105,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795879410134,
@@ -1150,7 +1150,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795879292260,
@@ -1193,7 +1193,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795840053582,
@@ -1238,7 +1238,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795839750659,
@@ -1279,7 +1279,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795839475169,
@@ -1321,7 +1321,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795839259352,
@@ -1366,7 +1366,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795787053221,
@@ -1405,7 +1405,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795767701374,
@@ -1446,7 +1446,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795683732574,
@@ -1483,7 +1483,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795683627614,
@@ -1520,7 +1520,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795683530730,
@@ -1557,7 +1557,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795683429810,
@@ -1595,7 +1595,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795683293761,
@@ -1632,7 +1632,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795682577084,
@@ -1670,7 +1670,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795681982416,
@@ -1705,7 +1705,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795681759088,
@@ -1740,7 +1740,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795681601660,
@@ -1775,7 +1775,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795681426498,
@@ -1810,7 +1810,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795680937588,
@@ -1845,7 +1845,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795632587932,
@@ -1882,7 +1882,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795632407476,
@@ -1916,8 +1916,19 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E89-96]%20WEB-DL%20[Bengali]%20BONGO%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 1.54GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E89-96]%20WEB-DL%20[Bengali]%20BONGO%20480p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795632205308,
@@ -1952,7 +1963,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795632033811,
@@ -1983,7 +1994,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795631778733,
@@ -2018,7 +2029,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795631637539,
@@ -2053,7 +2064,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795631450137,
@@ -2088,7 +2099,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795631287720,
@@ -2123,7 +2134,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795630910098,
@@ -2158,7 +2169,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795630744313,
@@ -2193,7 +2204,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795630530537,
@@ -2228,7 +2239,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795630328137,
@@ -2263,7 +2274,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795630121868,
@@ -2298,7 +2309,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795608849379,
@@ -2357,7 +2368,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795608081137,
@@ -2398,7 +2409,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795607932369,
@@ -2433,7 +2444,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795607833189,
@@ -2478,7 +2489,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795607224704,
@@ -2516,7 +2527,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795606995807,
@@ -2553,7 +2564,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795600722836,
@@ -2598,7 +2609,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795600441147,
@@ -2643,7 +2654,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795600204592,
@@ -2682,7 +2693,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795600064526,
@@ -2717,7 +2728,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795599467458,
@@ -2758,7 +2769,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795599197585,
@@ -2798,7 +2809,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795599013543,
@@ -2833,7 +2844,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795598891797,
@@ -2867,8 +2878,24 @@
     "addedDate": "2026-11-25",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abhhiman.2026.720p.HDTC.Bengali.ORG.2.0.HSubs.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 682MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abhhiman.2026.480p.HDTC.Bengali.ORG.2.0.HSubs.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.19GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abhhiman.2026.720p.HDTC.Bengali.ORG.2.0.HSubs.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795598723251,
@@ -2902,8 +2929,24 @@
     "addedDate": "2026-11-25",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abar.Hawa.Bodol.2026.720p.AMZN.WEB-DL.Bangla.AAC2.0.H.264--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.10GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abar.Hawa.Bodol.2026.720p.AMZN.WEB-DL.Bangla.AAC2.0.H.264--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p -3.06GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abar.Hawa.Bodol.2026.1080p.HEVC.AMZN.WEB-DL.Bangla.DDP5.1.H.265--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795598623673,
@@ -2940,8 +2983,24 @@
       "https://image.tmdb.org/t/p/w500/4J1hwZRFiu2aYOFkPwt0B1gwsO3.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Politricks%202026%20S01%20Complete%20Bengali%20ORG%201080p%20WEB-DL%20x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Politricks%202026%20S01%20Complete%20Bengali%20ORG%20720p%20WEB-DL%20x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Politricks%202026%20S01%20Complete%20Bengali%20ORG%201080p%20WEB-DL%20x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795598426070,
@@ -2977,8 +3036,24 @@
       "https://image.tmdb.org/t/p/w500/2hvoxSr7ljxUQmnsO24RlP9UWGx.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Saptadingar%20Guptodhon%202026%20Bengali%20(ORG%205.1)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.20GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Saptadingar%20Guptodhon%202026%20Bengali%20(ORG%205.1)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.57GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Saptadingar%20Guptodhon%202026%20Bengali%20(ORG%205.1)%201080p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795534396818,
@@ -3012,8 +3087,24 @@
     "addedDate": "2026-11-24",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Purono%20Din%20er%20Prem%20(2026)%20Bengali%20Bongo%20WEB-DL%20H264%20AAC%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 573MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Purono%20Din%20er%20Prem%20(2026)%20Bengali%20Bongo%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.13GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Purono%20Din%20er%20Prem%20(2026)%20Bengali%20Bongo%20WEB-DL%20H264%20AAC%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795533962155,
@@ -3047,8 +3138,24 @@
     "addedDate": "2026-11-24",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Padatik%202024%20Bengali%20(ORG)%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 768MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Padatik%202024%20Bengali%20(ORG)%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.44GB",
+        "url": "1.44GB",
+        "code": "BAD_URL"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795533757075,
@@ -3084,8 +3191,24 @@
       "https://image.tmdb.org/t/p/w500/3AgNLub3g9S0u4ozmXNtMwqx0Y9.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Katukutu%20Buro%202026%20Bengali%20(ORG)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.02GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Katukutu%20Buro%202026%20Bengali%20(ORG)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 533MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Katukutu%20Buro%202026%20Bengali%20(ORG)%20480p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795447444723,
@@ -3124,8 +3247,19 @@
       "https://i.postimg.cc/V6rgSHLf/kat-2026-11-13-07h04m11s374.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Labas%20Pasok%20(2026)%20Tagalong%20Vivamax%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p- 751 MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Labas%20Pasok%20(2026)%20Tagalong%20Vivamax%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795428139919,
@@ -3181,8 +3315,44 @@
       "https://image.tmdb.org/t/p/w500/AfX3K8oGdRl4nyGxtonwNIkRDuf.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S01%20Dual%20Audio%20Hindi-English%20720p%20HEVC-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S01%20Dual%20Audio%20Hindi-English%20720p%20HEVC-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S02 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S02%20Dual%20Audio%20Hindi-English%20720p%20HEVC%20WEB-DL%20ESub%20-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S03 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S03%20Dual%20Audio%20Hindi-English%20720p%20HEVC%20WEB-DL%20ESub%20-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S04 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S04%20Dual%20Audio%20Hindi-English%20720p%20HEVC%20WEB-DL%20ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S05 Part-1",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S05%20-%20VOL-1%20Dual%20Audio%20Hindi-English%20720p%20WEB-DL%20ESub%20-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S05 Part-2",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money.Heist.S05-VOL.2.720p.WEB-DL.Hindi.5.1-English.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795425877429,
@@ -3216,8 +3386,24 @@
     "addedDate": "2026-11-23",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Son.Of.2026.UNCUT.720p.WEB-DL.Hindi.2.0-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.16 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Son.Of.2026.UNCUT.720p.WEB-DL.Hindi.2.0-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.52 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Son.Of.2026.UNCUT.1080p.WEB-DL.Hindi.2.0-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795425343113,
@@ -3259,8 +3445,29 @@
       "https://image.tmdb.org/t/p/w500/oFC0jhqvn6FSAkNFOrDNRnDx4ga.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Mayookha.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 497 MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Mayookha.2026.480p.WEB-DL.Hindi-Telugu.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.27 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Mayookha.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.78 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Mayookha.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795358646007,
@@ -3295,8 +3502,24 @@
     "screenshots": [
       "https://image.tmdb.org/t/p/w500/37qRC4lWLlMOmTfBUItWss84Fjn.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Prem%20Shots%202026%20S01%20Complete%20Bengali%20(ORG)%20720p%20WEB-DL%20x264%20ESubsFmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p -S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Prem%20Shots%202026%20S01%20Complete%20Bengali%20(ORG)%20720p%20WEB-DL%20x264%20ESubsFmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 1080p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Prem%20Shots%202026%20S01%20Complete%20Bengali%20(ORG)%201080p%20WEB-DL%20x264%20ESubsFmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795358381582,
@@ -3334,8 +3557,24 @@
       "https://image.tmdb.org/t/p/w500/oedvo0bZ7Hz7tIR26JM30wXXdZo.jpg",
       "https://image.tmdb.org/t/p/w500/uRV6vqXNqWnRTNvDRc9xSM4Vwzh.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Rockstar%20(2026)%20WEB-DL%20[Bengali]%20Chorki%20720p%20ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.21GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Rockstar%20(2026)%20WEB-DL%20[Bengali]%20Chorki%20720p%20ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.29GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Rockstar%20(2026)%20WEB-DL%20[Bengali]%20Chorki%201080p%20ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795358272597,
@@ -3368,8 +3607,24 @@
     "genre": "Comedy, Drama",
     "addedDate": "2026-11-22",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Look%20a%20Like%20(2026)%20Bengali%20Bongo%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 536MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Look%20a%20Like%20(2026)%20Bengali%20Bongo%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.06GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Look%20a%20Like%20(2026)%20Bengali%20Bongo%20WEB-DL%20H264%20AAC%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795357957147,
@@ -3404,8 +3659,24 @@
     "screenshots": [
       "https://image.tmdb.org/t/p/w500/4mipJjMRu6bf4vPmiHN3eo5RINr.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Aajo%20Ardhangini%202026%20Bengali%20(ORG)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.09GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Aajo%20Ardhangini%202026%20Bengali%20(ORG)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.28GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Aajo%20Ardhangini%202026%20Bengali%20(ORG)%201080p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795357760196,
@@ -3440,8 +3711,24 @@
     "screenshots": [
       "https://image.tmdb.org/t/p/w500/cKh6CWjtaSEqaHvPOjmkdxPBFFN.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Keu%20Bole%20Biplobi,%20Keu%20Bole%20Dakat%202026%20Bengali%20(ORG)%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.19GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Keu%20Bole%20Biplobi,%20Keu%20Bole%20Dakat%202026%20Bengali%20(ORG)%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.49GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Keu%20Bole%20Biplobi,%20Keu%20Bole%20Dakat%202026%20Bengali%20(ORG)%201080p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795357410536,
@@ -3480,8 +3767,24 @@
       "https://image.tmdb.org/t/p/w500/anbi8KRsAe3FD5l7WwcnHiX6Ez8.jpg",
       "https://image.tmdb.org/t/p/w500/6jCGEsQICi9pUBrUJX1dTxwwTR.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Udta%20Teer%202026%20Hindi%20(Cleaned)%20720p%20HQ%20HDTC%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.20GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Udta%20Teer%202026%20Hindi%20(Cleaned)%20720p%20HQ%20HDTC%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.52GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Udta%20Teer%202026%20Hindi%20(Cleaned)%201080p%20HQ%20HDTC%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795356967136,
@@ -3517,8 +3820,24 @@
       "https://image.tmdb.org/t/p/w500/zoiFEZmuX2dYQcYSIlxlgaLXWKQ.jpg",
       "https://image.tmdb.org/t/p/w500/1suDabDxE8O4PBVF1UK0b4dOrSw.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Tu%20Hai%20Meri%20Kiran%202026%20Hindi%20(Cleaned)%20720p%20HDTC%20x264x-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.13 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Tu%20Hai%20Meri%20Kiran%202026%20Hindi%20(Cleaned)%20720p%20HDTC%20x264x-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.37GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Tu%20Hai%20Meri%20Kiran%202026%20Hindi%20(Cleaned)%201080p%20HDTC%20x264x-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795356779179,
@@ -3557,8 +3876,24 @@
       "https://image.tmdb.org/t/p/w500/xBcKnWJHodUpvzUVIWTuNMnvEwl.jpg",
       "https://image.tmdb.org/t/p/w500/o1UvmHqE2fh0Z62wls5bdrNtBN2.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Hope.2026.720p.WEB-DL.Hindi.LiNE.2.0-Korean.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.53 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Hope.2026.720p.WEB-DL.Hindi.LiNE.2.0-Korean.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 3.35 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Hope.2026.1080p.WEB-DL.Hindi.LiNE.2.0-Korean.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795356531061,
@@ -3597,8 +3932,24 @@
       "https://image.tmdb.org/t/p/w500/gTiV6miylsETAH6qWsq5z5ivsWi.jpg",
       "https://image.tmdb.org/t/p/w500/cdQTVv2bFCVVIZZEbojanigUQMS.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Parasakthi.UNCENSORED.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.52GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Parasakthi.UNCENSORED.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 3.34GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Parasakthi.UNCENSORED.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795356357099,
@@ -3637,8 +3988,24 @@
       "https://i.postimg.cc/HsPKVsRQ/vlcsnap-2026-11-10-23h37m11s897.jpg",
       "https://i.postimg.cc/kXhZBXzW/vlcsnap-2026-11-10-23h37m42s446.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Blind%20Game%202026%20Hindi%20(ORG%205.1)%201080p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 959 MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Blind%20Game%202026%20Hindi%20(ORG%205.1)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.11 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Blind%20Game%202026%20Hindi%20(ORG%205.1)%201080p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795355996880,
@@ -3677,8 +4044,24 @@
       "https://image.tmdb.org/t/p/w500/1ngwrORtxlaCFMnJBTaQp2O2U3e.jpg",
       "https://image.tmdb.org/t/p/w500/idWYM68ru3F43zCR8nLksJSyG8V.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Never%20Surrender.2026.720p.WEB-DL.HIN-ENG.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p -1GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Never%20Surrender.2026.720p.WEB-DL.HIN-ENG.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p -2.o3Gab",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Never.Surrender.2026.1080p.WEB-DL.Hindi.English.DD5.1.ESubs.x264.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795355744461,
@@ -3717,8 +4100,24 @@
       "https://image.tmdb.org/t/p/w500/eowzuJXdoR7byFtvOj9krY90vgc.jpg",
       "https://image.tmdb.org/t/p/w500/zZxtUAwWTa9gvkIK79hkh1zl9WH.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Allen.2026.720p.WEB-DL.HIN-ENG.x264.ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 848 MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Allen.2026.720p.WEB-DL.HIN-ENG.x264.ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.25 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Allen.2026.1080p.WEB-DL.Hindi.English.DD5.1.ESubs.x264.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795355587466,
@@ -3757,8 +4156,24 @@
       "https://image.tmdb.org/t/p/w500/yBhMcjXUcgjoVxmtE19M38bcslL.jpg",
       "https://image.tmdb.org/t/p/w500/nbzTcx2gdAY4ujUNwU2opc8ampg.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Cold.Storage.2026.BluRay.720p.x264.Hindi.Eng.DD2.0.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1001 MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Cold.Storage.2026.BluRay.720p.x264.Hindi.Eng.DD2.0.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.78 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Cold.Storage.2026.BluRay.1080p.x264.Hindi.Eng.DD2.0.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795355444706,
@@ -3796,8 +4211,24 @@
       "https://image.tmdb.org/t/p/w500/jXVNSIVvKpWf7GM5TiN7R8Jk0BZ.jpg",
       "https://image.tmdb.org/t/p/w500/q0vtZicuxRIzVSFDZU6WBrzT2Cw.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Vibe.2026.720p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.37 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Vibe.2026.720p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 3.50 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Vibe.2026.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795355030222,
@@ -3835,8 +4266,24 @@
       "https://image.tmdb.org/t/p/w500/k6KWk9dMOuaLbGW274pOpRuUCjH.jpg",
       "https://image.tmdb.org/t/p/w500/zsNcBCNQDrfiYwWNYWBfksMyKEF.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Fight.Against.Evil.3.(2026).WEB-DL.720p.x264.HIN-ENG.DD2.0.ESub.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.23 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Fight.Against.Evil.3.(2026).WEB-DL.720p.x264.HIN-ENG.DD2.0.ESub.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.14 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Fight.Against.Evil.3.(2026).WEB-DL.1080p.x264.HIN-ENG.DD2.0.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795354851702,
@@ -3871,8 +4318,24 @@
     "screenshots": [
       "https://image.tmdb.org/t/p/w500/xM8N87uAydIe9CelsN1TMDgPJfM.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dulhaniya.Le.Aaeegi.2026.720p.JHS.WEB-DL.Hindi.x264--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.25GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dulhaniya.Le.Aaeegi.2026.720p.JHS.WEB-DL.Hindi.x264--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.63 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dulhaniya.Le.Aaeegi.2026.1080p.JHS.WEB-DL.Hindi.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795353088214,
@@ -3912,8 +4375,29 @@
       "https://image.tmdb.org/t/p/w500/gKq0JtdFQy1vp3A6nb0Tx264wYH.jpg",
       "https://image.tmdb.org/t/p/w500/lFMXsHxOCZehCgRA5EFYpf3giXU.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Kiku.Chiranjeevi.2026.720p.JHS.WEB-DL.[Hindi%20+%20Telugu].DD5.1.x264--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 673.04 MiB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87190/Kiku+Chiranjeevi+%282026%29+%28Hindi+%2B+Telugu%29+Dual+Audio+UnCu.mkv?hash=AgADOi",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720 -  1.02 GiB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87192/Kiku+Chiranjeevi+%282026%29+%28Hindi+%2B+Telugu%29+Dual+Audio+UnCu.mkv?hash=AgADOy",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p -  2.37 GiB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87194/Kiku+Chiranjeevi+%282026%29+%28Hindi+DD5.1-224Kbps+%2B+Telugu%29+D.mkv?hash=AgADOS",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795352453723,
@@ -3948,8 +4432,19 @@
       "https://image.tmdb.org/t/p/w500/2hk7uBHhRrtiX2M23JzahHp3Xan.jpg",
       "https://image.tmdb.org/t/p/w500/3NhCEkpe83axEQSSCrrSwTjkKF0.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Narivetta.2025.WEB-DL.10Bit.x265.Tel.+.Kan.+.Hin..ESub..mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "72pp - 852MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Narivetta.2025.WEB-DL.10Bit.x265.Tel.+.Kan.+.Hin..ESub..mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795337483496,
@@ -3997,8 +4492,34 @@
       "https://image.tmdb.org/t/p/w500/r0CliRoVddOLJ5zVT2Zd8ldbLuu.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/O.M-Operation.Mole.2026.720p.V2-HDTC.Hindi-Tamil-Telugu.LiNE.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 749MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/O.M-Operation.Mole.2026.480p.V2-HDTC.Hindi-Tamil-Telugu.LiNE.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.85GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/O.M-Operation.Mole.2026.720p.V2-HDTC.Hindi-Tamil-Telugu.LiNE.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 4.08GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/O.M-Operation.Mole.2026.1080p.V2-HDTC.Hindi-Tamil-Telugu.LiNE.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 13.09GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/O.M-Operation.Mole.2026.HQ-Rip.1080p.V2-HDTC.Hindi-Tamil-Telugu.LiNE.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795337033279,
@@ -4033,8 +4554,24 @@
     "screenshots": [
       "https://image.tmdb.org/t/p/w500/uHSlzN0WbaNMgmmgkpQlod9hWje.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Anbil.Avan.2026.720p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 935.68. MB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87115/Anbil+Avan+%282026%29+WEB-DL+%5BHindi+%28DD5.1%29+%26+Tamil%5D+720p+HE.mkv?hash=AgAD9C",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 3.09 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87117/Anbil+Avan+%282026%29+WEB-DL+%5BHindi+%28DD5.1%29+%26+Tamil%5D+1080p+D.mkv?hash=AgAD9y",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795336800020,
@@ -4066,8 +4603,19 @@
       "https://image.tmdb.org/t/p/w500/uekvmfoHfefO1w1HDacdo8hvy8x.jpg",
       "https://image.tmdb.org/t/p/w500/lFD4A4HKW2XWnZ0w97P0uQvmVHD.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Cult.2026.720p.AMZN.WEB-DL.Hindi-Telugu.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 945.1 MB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87111/Cult.2026.720p.HEVC.DS4K.WEB-DL.Hindi-Telugu.ESub.x265.mkv?hash=AgADwC",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795336315921,
@@ -4106,8 +4654,24 @@
       "https://image.tmdb.org/t/p/w500/nOz45xxc0TqKIZPiWDub8CddkIY.jpg",
       "https://image.tmdb.org/t/p/w500/rXDnVaAKGE93yktDvWo67WGZiKZ.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Perfect.Liars-Perfectos.Mentirosos.2026.AMZN.WEBDL.720p.x264.HIN.Eng.DD5.1.192Kbps.ESub.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 822.92 MB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87107/Perfect+Liars+%282026%29+WEB-DL+%5BHindi+%28DD5.1%29+%26+English%5D+72.mkv?hash=AgADwh",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.83 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87109/Perfect+Liars+%282026%29+WEB-DL+%5BHindi+%28DD5.1%29+%26+English%5D+10.mkv?hash=AgADxR",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795336103708,
@@ -4140,8 +4704,24 @@
     "genre": "Horror",
     "addedDate": "2026-11-22",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Marrow.2026.720p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 722.92 MB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87103/Marrow+%282026%29+WEB-DL+%5BHindi+%28DD5.1%29+%26+English%5D+720p+Dual.mkv?hash=AgADzB",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.59 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87105/Marrow+%282026%29+WEB-DL+%5BHindi+%28DD5.1%29+%26+English%5D+1080p+Dua.mkv?hash=AgADzx",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795333658023,
@@ -4181,8 +4761,29 @@
       "https://image.tmdb.org/t/p/w500/nJjd0EHP5VPWTdGsere75SaSY4j.jpg",
       "https://image.tmdb.org/t/p/w500/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/418.2026.720p.NF.WEB-DL.[Hindi%20+%20Telugu].DDP5.1.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.39 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87090/%5B%40ClipmateZone%5D+418+%282026%29+720p+HDTC+%5BHindi+-+Kannada%5D+x.mkv?hash=AgADpx",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 928.21 MB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87092/418+%282026%29+DS4K+WEB-DL+%5BHindi+%28DD5.1%29+%26+Telugu%5D+720p+Dua.MKV?hash=AgAD5h",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.89 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87094/%5B%40ClipmateZone%5D+418+%282026%29+1080p+HDTC+%5BHindi+-+Kannada%5D.mkv?hash=AgADqx",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795333366953,
@@ -4221,8 +4822,29 @@
     "screenshots": [
       "https://image.tmdb.org/t/p/w500/40bzHa8LA48yUbXeh6TACnUcOu3.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Haiku.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 795.06 MB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87083/Haiku+%282026%29+%28Hindi+%2B+Tamil%29+Dual+Audio+UnCut+South+Movi.mkv?hash=AgADCy",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.34",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87085/Haiku+%282026%29+%28Hindi+%2B+Tamil%29+Dual+Audio+UnCut+South+Movi.mkv?hash=AgADCi",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.87",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87087/Haiku+%282026%29+%28Hindi+DD5.1-224Kbps+%2B+Tamil%29+Dual+Audio+Un.mkv?hash=AgADDS",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795260874407,
@@ -4257,8 +4879,24 @@
     "screenshots": [
       "https://image.tmdb.org/t/p/w500/7bIrEDdkZCMjLf2pz9YS8t8r2D2.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/DRONES.2026.720p.AMZN.WEB-DL.DUAL.DDP2.0.H.264--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 770.84 MB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87076/%28FilmyFly.CA%29+Drones+%282026%29+%28Hindi+%2B+Tamil%29+Dual+Audio+U.mkv?hash=AgADES",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.32 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87081/%28FilmyFly.CA%29+Drones+%282026%29+%28Hindi+%2B+Tamil%29+Dual+Audio+U.mkv?hash=AgADDi",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795003174520,
@@ -4282,8 +4920,49 @@
     "genre": "Action & Adventure, Crime, Drama",
     "addedDate": "2026-11-18",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Marvels.The.Punisher.S01E01.720p.DSNP.WEB-DL.Hindi.DD5.1-English.DD5.1.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "Episode 1 (HD 720p)",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FMarvels.The.Punisher.S01E01.720p.DSNP.WEB-DL.Hindi.DD5.1-English.DD5.1.x264-Fmxbd.com.mkv&title=Marvels.The.Punisher.S01E01.720p.DSNP.WEB-DL.Hindi.DD5.1-English.DD5.1.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "Episode 2 (HD 720p)",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FMarvels.The.Punisher.S01E02.720p.DSNP.WEB-DL.Hindi.DD5.1-English.DD5.1.x264-Fmxbd.com.mkv&title=Marvels.The.Punisher.S01E02.720p.DSNP.WEB-DL.Hindi.DD5.1-English.DD5.1.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "Episode 3 (HD 720p)",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FMarvels.The.Punisher.S01E03.720p.DSNP.WEB-DL.Hindi.DD5.1-English.DD5.1.x264-Fmxbd.com.mkv&title=Marvels.The.Punisher.S01E03.720p.DSNP.WEB-DL.Hindi.DD5.1-English.DD5.1.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "Episode 4 (HD 720p)",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FMarvels.The.Punisher.S01E04.720p.DSNP.WEB-DL.Hindi.DD5.1-English.DD5.1.x264-Fmxbd.com.mkv&title=Marvels.The.Punisher.S01E04.720p.DSNP.WEB-DL.Hindi.DD5.1-English.DD5.1.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "Episode 5 (HD 720p)",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FMarvels.The.Punisher.S01E05.720p.DSNP.WEB-DL.Hindi-English.x264-Fmxbd.com.mkv&title=Marvels.The.Punisher.S01E05.720p.DSNP.WEB-DL.Hindi-English.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "Episode 6 (HD 720p)",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Punisher.S01E06.720p.DS4K.WEB-DL.Hindi.Studio-Dub.5.1-English.5.1.ESub.x264-Fmxbd.com.mkv&title=The.Punisher.S01E06.720p.DS4K.WEB-DL.Hindi.Studio-Dub.5.1-English.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "Episode 7 (HD 720p)",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Punisher.S01E07.720p.DS4K.WEB-DL.Hindi.Studio-Dub.5.1-English.5.1.ESub.x264-Fmxbd.com.mkv&title=The.Punisher.S01E07.720p.DS4K.WEB-DL.Hindi.Studio-Dub.5.1-English.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795002696555,
@@ -4324,8 +5003,39 @@
     "genre": "Action, Crime, Thriller",
     "addedDate": "2026-11-18",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474182/Mrigaya.1.5.The.Hunt.Continues.2026.720p.HEVC.WeB-DL.mkv?hash=AgADbh",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "Trailer",
+        "url": "https://huggingface.co/datasets/sp5249/trailers/resolve/main/Mrigaya%201.5_%20The%20Hunt%20continues%20_%20Official%20Teaser%20_%20Bangla%20Zee%205%20Original%20_%20Premieres%2013th%20November(720P_HD).mp4",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "SD 480p | Bangla | 285MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FMrigaya%201.5%20The%20Hunt%20Continues%20(2026)%20Bengali%20Zee5%20WEB-DL%20H264%20AAC%20480p-Fmxbd.com.mkv&title=Mrigaya%201.5%20The%20Hunt%20Continues%20(2026)%20Bengali%20Zee5%20WEB-DL%20H264%20AAC%20480p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p | Bangla | 610MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FMrigaya%201.5%20The%20Hunt%20Continues%20(2026)%20Bengali%20Zee5%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv&title=Mrigaya%201.5%20The%20Hunt%20Continues%20(2026)%20Bengali%20Zee5%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 1080p | Bangla | 1.24GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FMrigaya%201.5%20The%20Hunt%20Continues%20(2026)%20Bengali%20Zee5%20WEB-DL%20H264%20AAC%201080p-Fmxbd.com.mkv&title=Mrigaya%201.5%20The%20Hunt%20Continues%20(2026)%20Bengali%20Zee5%20WEB-DL%20H264%20AAC%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 672.06 MB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474182/Mrigaya.1.5.The.Hunt.Continues.2026.720p.HEVC.WeB-DL.mkv?hash=AgADbh",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1795002509425,
@@ -4362,8 +5072,29 @@
     "genre": "Crime, Thriller, Mystery",
     "addedDate": "2026-11-18",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/The.Third.Murder.2026.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p | (Hindi-Malayalam) | 1.16GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Third.Murder.2026.720p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-Fmxbd.com.mkv&title=The.Third.Murder.2026.720p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 1080p | (Hindi-Malayalam) | 2.56GB1",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Third.Murder.2026.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-Fmxbd.com.mkv&title=The.Third.Murder.2026.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "SD 480p | (Hindi-Malayalam) | 481MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Third.Murder.2026.480p.WEB-DL.Hindi.ORG-Malayalam.ESub.x264-Fmxbd.com.mkv&title=The.Third.Murder.2026.480p.WEB-DL.Hindi.ORG-Malayalam.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794993694434,
@@ -4396,8 +5127,29 @@
     "language": "Tamil (தமிழ்)",
     "releaseDate": "2026-09-18",
     "genre": "Crime, Thriller",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/The.Dark.Heaven.2026.1080p.WEB-DL.Hindi.2.0-Tamil.2.0.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "SD 480p | (Hindi-Tamil) | 571MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Dark.Heaven.2026.480p.WEB-DL.Hindi.ORG-Tamil.ESub.x264-Fmxbd.com.mkv&title=The.Dark.Heaven.2026.480p.WEB-DL.Hindi.ORG-Tamil.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p | (Hindi-Tamil) | 1.38GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Dark.Heaven.2026.720p.WEB-DL.Hindi.2.0-Tamil.2.0.ESub.x264-Fmxbd.com.mkv&title=The.Dark.Heaven.2026.720p.WEB-DL.Hindi.2.0-Tamil.2.0.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 1080p | (Hindi-Tamil) | 3.03GB  Download Now",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Dark.Heaven.2026.1080p.WEB-DL.Hindi.2.0-Tamil.2.0.ESub.x264-Fmxbd.com.mkv&title=The.Dark.Heaven.2026.1080p.WEB-DL.Hindi.2.0-Tamil.2.0.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794990639419,
@@ -4434,8 +5186,29 @@
     "genre": "Comedy, Crime, Action",
     "addedDate": "2026-11-18",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Scene.2026.720p.HDTC.Tamil.Clean.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "SD 480p | Tamil | 510MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FScene.2026.480p.HDTC.Tamil.Clean.x264-Fmxbd.com.mkv&title=Scene.2026.480p.HDTC.Tamil.Clean.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p | Tamil | 1.23GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FScene.2026.720p.HDTC.Tamil.Clean.x264-Fmxbd.com.mkv&title=Scene.2026.720p.HDTC.Tamil.Clean.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "[HDTC] 1080p | Tamil | 2.78GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FScene.2026.1080p.HDTC.Tamil.Clean.x264-Fmxbd.com.mkv&title=Scene.2026.1080p.HDTC.Tamil.Clean.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794989785684,
@@ -4468,8 +5241,29 @@
     "language": "Hindi (हिंदी)",
     "releaseDate": "2026-09-18",
     "genre": "Crime, Drama",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Daayra.2026.720p.NF.WEB-DL.DDP5.1.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "SD 480p |  | Hindi |  474MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FDaayra.2026.480p.NF.WEB-DL.DDP5.1.H.264-Fmxbd.com.mkv&title=Daayra.2026.480p.NF.WEB-DL.DDP5.1.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p | Hindi | 1.42GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FDaayra.2026.720p.NF.WEB-DL.DDP5.1.H.264-Fmxbd.com.mkv&title=Daayra.2026.720p.NF.WEB-DL.DDP5.1.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 1080p | Hindi | 2.96GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FDaayra.2026.1080p.NF.WEB-DL.DDP5.1.H.264-Fmxbd.com.mkv&title=Daayra.2026.1080p.NF.WEB-DL.DDP5.1.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794835309876,
@@ -4502,8 +5296,29 @@
     "genre": "Crime, Thriller, Mystery",
     "addedDate": "2026-11-16",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/86867/%5B%40ClipmateZone%5D+Pradhama+Drishtiya+Kuttakkar+%282026%29+UNCU.mkv?hash=AgADrC",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "BG Video",
+        "url": "https://huggingface.co/datasets/sp5249/trailers/resolve/main/Pradhama%20Drishtiya%20Kuttakkar%20_%20Official%20Trailer%20_%20Parvathy%20Thiruvothu_%20Mathew%20_%20Netflix%20India(720P_HD).mp4",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.32 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/86863/%5B%40ClipmateZone%5D+Pradhama+Drishtiya+Kuttakkar+%282026%29+UNCU.mkv?hash=AgADqS",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.45 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/86867/%5B%40ClipmateZone%5D+Pradhama+Drishtiya+Kuttakkar+%282026%29+UNCU.mkv?hash=AgADrC",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794760935486,
@@ -4540,8 +5355,34 @@
     "language": "[English-Hindi]",
     "releaseDate": "Sep. 25, 2026",
     "genre": "Adventure, Science Fiction, Action",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Avengers.Endgame.Encore.2026.720p.WEB-DL.HIN.ENG.DD5.1.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p•900MB",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2mrv3Is6cGmE0IG8Z-YiMewV_hrwVgdPKjt6BhI2wDVRciQ4wtQK_-0q5MkxxFE_6MQvJGXswR4oUUD2KDhB_Qepz6vz422WGCt-lpwSisYJ8NxSRFwTc3YrJ4SD3rkNd-xC1QI8Nz8aOIZC6qOJH1N2EuJmx6gRO53NPO5Xl79SCycCTlJVwA-esXvQxYeOXa6K4qTtZ4dF6R0e9D7cEdeCOCuUeOtsgyg5XfnyzNyK_QkD7m4qUgNMG8hGHmy__Sp8rvtRBiQjeaZLJygDev3sXMZRg",
+        "code": "UNREACHABLE"
+      },
+      {
+        "source": "720p • 1.2GB",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2kwW7sIQDrRoBWleFCisHY8NPzu_fgaIdiPYf1TZSTnq0yGRNUGoqunY6dvvngvYH7bn6CWTcJ9vnVHOFAF0ba0qDq91Kzsx9Azyvrmv1R_ilLuvqOYvY76J0MISJA37AXcokCLCLDHzOg1xYTFEa7nt_Pny5Qe1fIfv4z0VCI6E0YQbSCuCPzvbddjtjnSdNULuTVz7a_YLpWtsVaxpSdiyzQFMC86LgHSpPOgDP82T4KbUj3rwerQj0JehN6UX93d72PeU22LZAatefp-bs7xEHvKdg",
+        "code": "UNREACHABLE"
+      },
+      {
+        "source": "720p • 1.7GB",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2kiQNufpNpBR-szoPjzOoG_iQ9qkR5wSLpLF_LGIAq8dgSDuG5KK-fM1kBgwfPLGuAmUtyJq74ZX3zV16ePMvch4hkS-4Q1UDs8kPV7Mcxke22s-ft7kwuwI1Fat0GQ974lacmViPlgEOOG5gufVdEx7BHPoNzKPTU2NntJwoBCxHMU2CeQi4V80sgqsyP0zM8TlIY_A-AF6gwFOjvg3CNOULS3wG-yb2tyWkJnfbbN3PlrFA1vBIljXq9CYn0DQ0-xGVDyjk22j3cjTeXy5xWpI_HjOw",
+        "code": "UNREACHABLE"
+      },
+      {
+        "source": "1080p • 3.1 GB",
+        "url": "https://video-downloads.googleusercontent.com/ADGPM2ku1r_iP5NYYs3ala-tn0HqzH3cjhxmCvwuhA_qerqUBOsoXn2RFwEQm7EY4vzxsDdYfakJVgJQ0DvuuWNO4Z7lw2wOJWHD-wAZ2g9FCHsXfzeRxcxOlnnTt-0KjQ5mCW6RnGbkJlqE-41AJwT_aaiLFQOILundv0MLPsWLbiskCAjPxX159nUoUvTeHr8O_1qHYH_JRkezYVnoDYfpWOraicEgvAD2vQ5VyWq3lfgSt3xlBcu-84L0eoGRBYKRewUZmu566M8xgNHwYRnM1_VhQsdY4Q",
+        "code": "UNREACHABLE"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794760294594,
@@ -4570,8 +5411,24 @@
     "language": "Tagalog",
     "releaseDate": "Nov. 10, 2026  70 Min.",
     "genre": "Documentary",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bida%20Max%20(2026)%20Tagalong%20Vivamax%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 759MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bida%20Max%20(2026)%20Tagalong%20Vivamax%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 1.99 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bida%20Max%20(2026)%20Tagalong%20Vivamax%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794757718192,
@@ -4600,8 +5457,24 @@
     "language": "Tagalog",
     "releaseDate": "Nov. 06, 2026  70 Min.",
     "genre": "Drama",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/MILF%20(2026)%20Tagalong%20Vivamax%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 570MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/MILF%20(2026)%20Tagalong%20Vivamax%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 1.88GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/MILF%20(2026)%20Tagalong%20Vivamax%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794757212872,
@@ -4644,8 +5517,24 @@
       "https://i.postimg.cc/wj4b7NQY/cinedozetv-threesome-2034-mlsb-d-A2-Vv10-I.png"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Threesome%20(2026)%20Tagalong%20Vivamax%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 654MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Threesome%20(2026)%20Tagalong%20Vivamax%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 2.0.7GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Threesome%20(2026)%20Tagalong%20Vivamax%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794745637003,
@@ -4674,8 +5563,24 @@
     "language": "Philippines",
     "releaseDate": "Oct. 23, 2026",
     "genre": "Drama",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Sukdulan%20(2026)%20Tagalong%20Vivamax%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p-747MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Sukdulan%20(2026)%20Tagalong%20Vivamax%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 2.14 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Sukdulan%20(2026)%20Tagalong%20Vivamax%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794735100691,
@@ -4708,8 +5613,29 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Ranabaali.2026.720p.NF.WEB-DL.DUAL.DDP5.1.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "BG Video",
+        "url": "https://huggingface.co/datasets/sp5249/trailers/resolve/main/Ranabaali%20Official%20Trailer%20(Hindi)%20_%20Vijay%20Deverakonda%20_%20Rashmika%20_%20Rahul%20Sankrityan%20_%20Ajay-Atul(720P_HD).mp4",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.67 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87099/%5B%40RunningMoviesHD%5D+-+Ranabaali+%282026%29+UNCUT+720p+HDRip+x.mkv?hash=AgAD9x",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 957.24 MB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/87101/%5B%40RunningMoviesHD%5D+-+Ranabaali+%282026%29+UNCUT+720p+HEVC+HD.mkv?hash=AgAD9R",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794735100690,
@@ -4740,8 +5666,19 @@
     "screenshots": [
       "https://i.postimg.cc/RV57ZrVD/089e9c7e7335.webp"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Alindog%20ni%20Aiko%20(2026)%20Tagalong%20Vivamax%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.30GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Alindog%20ni%20Aiko%20(2026)%20Tagalong%20Vivamax%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794735100689,
@@ -4777,8 +5714,29 @@
       "https://image.tmdb.org/t/p/w500/6Jz7rnnZrSkgs9ySWUxewpcxr7Q.jpg",
       "https://image.tmdb.org/t/p/w500/vSCltVcBSmckausl25hCnNcZXer.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Khalifa.2026.720p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "BG Video",
+        "url": "https://huggingface.co/datasets/sp5249/trailers/resolve/main/KHALIFA%20Official%20Trailer%20_%20Prithviraj%20Sukumaran%20_%20Mohanlal%20_%20Vysakh%20_%20Jinu%20V%20Abraham(720P_HD).mp4",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.53GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Khalifa.2026.720p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.53GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Khalifa.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794735100687,
@@ -4807,8 +5765,14 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "720p - 1.34 MIB",
+        "url": "https://streamtape.com/v/J0BpMejjAOSZQX/cinevibebd.pages_Desu7.2026.720p.HDTS.Bengali.Clean.AAC.H.264-OTTFA.mkv.mp4",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350469,
@@ -4848,8 +5812,24 @@
       "https://image.tmdb.org/t/p/w500/gU0gc3s8thCibgTSlpOy1AeinDK.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/DC.2026.480p.DS4K.WEB-DL.Hindi-Tamil.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.39GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/DC.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 545MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/DC.2026.480p.DS4K.WEB-DL.Hindi-Tamil.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350468,
@@ -4888,8 +5868,24 @@
       "https://image.tmdb.org/t/p/w500/7j6Krwf0AyPHldoowHkdLphHjxE.jpg",
       "https://image.tmdb.org/t/p/w500/tez7bvfUwniF07SQm1W3ivtWbxa.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "http://radical-benita-imovies-32fb5cce.koyeb.app/82787/%40PrakyTV+-+Parivarik+ManuRanjan+%282026%29+Hindi+HQ+HDRip+-+.mkv?hash=AgADuy",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p",
+        "url": "http://radical-benita-imovies-32fb5cce.koyeb.app/82787/%40PrakyTV+-+Parivarik+ManuRanjan+%282026%29+Hindi+HQ+HDRip+-+.mkv?hash=AgADuy",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p",
+        "url": "http://radical-benita-imovies-32fb5cce.koyeb.app/82791/%40PrakyTV+-+Parivarik+ManuRanjan+%282026%29+Hindi+HQ+HDRip+-+.mkv?hash=AgADly",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350467,
@@ -4923,8 +5919,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor.Point.S05E129-134.480p.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 870MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor.Point.S05E129-134.480p.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.40GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor.Point.S05E129-134.720p.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350466,
@@ -4963,8 +5975,24 @@
       "https://image.tmdb.org/t/p/w500/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
       "https://image.tmdb.org/t/p/w500/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Street.Fighter.2026.WEBRip.720p.x264.Hin.Eng.DD2.0.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.30 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Street.Fighter.2026.WEBRip.720p.x264.Hin.Eng.DD2.0.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.55 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Street.Fighter.2026.WEBRip.1080p.x264.Hin.Eng.DD2.0.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350465,
@@ -4993,8 +6021,19 @@
     "language": "",
     "releaseDate": "",
     "genre": "",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/The.Odyssey.2026.iMAX.480p.BluRay.HIN-LiNE-English.ORG.ESubs.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p",
+        "url": "http://radical-benita-imovies-32fb5cce.koyeb.app/82782/The+Odyssey+%282026%29+%28Hindi+%28Clear%29+%2B+English%29+Dual+Audio.mkv?hash=AgADtB",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350464,
@@ -5027,8 +6066,14 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Ramayana%202026%20Hindi%20(Cleaned)%20720p%20HQ%20HDTC%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350463,
@@ -5063,8 +6108,19 @@
       "https://image.tmdb.org/t/p/w500/tkkKPhrBsA3gwmKnRa4eWJ1Q63b.jpg",
       "https://image.tmdb.org/t/p/w500/vPxXeItKe1wclbyu20ChZWCHhB0.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/2_Lust.Stories.2.2023.Hindi.HD.Netflix.-.720P%20-%20-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 800 MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/2_Lust.Stories.2.2023.Hindi.HD.Netflix.-.720P%20-%20-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350462,
@@ -5099,8 +6155,19 @@
       "https://image.tmdb.org/t/p/w500/yN9mDiMHL0Lu55YozmS9AGUGaK2.jpg",
       "https://image.tmdb.org/t/p/w500/nHBH1teCtID7F8QjttwVWIMM4Gb.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/2_Lust.Stories.2.2023.Hindi.HD.Netflix.-.720P%20-%20-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 800 MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/2_Lust.Stories.2.2023.Hindi.HD.Netflix.-.720P%20-%20-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350461,
@@ -5135,8 +6202,19 @@
       "https://image.tmdb.org/t/p/w500/dbrPaaHR8EuuSQrDd79FNMap0NX.jpg",
       "https://image.tmdb.org/t/p/w500/mbraBcg791ojY1NlB0UUri4yTLA.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Awarapan.2007.AMZN.WebRip.Hindi.720p.x264.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 1.03 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Awarapan.2007.AMZN.WebRip.Hindi.720p.x264.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350460,
@@ -5171,8 +6249,24 @@
     "screenshots": [
       "https://i.postimg.cc/PJ4VMdS2/nc33wl-V-md.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Checkout.2026.Bongo.WEB-DL.1080p.AAC2.0.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 774MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Checkout.2026.Bongo.WEB-DL.720p.AAC2.0.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.56 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Checkout.2026.Bongo.WEB-DL.1080p.AAC2.0.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350459,
@@ -5207,8 +6301,24 @@
     "screenshots": [
       "https://image.tmdb.org/t/p/w500/tK6zJqW1MZ3ASoHnuX6gH1tRFtE.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/RAAVAN.2022.1080p.AMZN.WEB-DL.Hindi-Bengali.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p -1.30GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/RAAVAN.2022.720p.AMZN.WEB-DL.Hindi-Bengali.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.78GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/RAAVAN.2022.1080p.AMZN.WEB-DL.Hindi-Bengali.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350458,
@@ -5244,8 +6354,24 @@
       "https://image.tmdb.org/t/p/w500/8ezOKsAqO3mADPnY6xygQX9L2hc.jpg",
       "https://i.postimg.cc/5Nbmmdd5/eaf9bb543032.jpg"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Rabindra%20Kabya%20Rahasya%20(2025)%20Bengali%20Amazon%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 959 MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Rabindra%20Kabya%20Rahasya%20(2025)%20Bengali%20Amazon%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "2.51 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Rabindra%20Kabya%20Rahasya%20(2025)%20Bengali%20Amazon%20WEB-DL%20H265%201080p%2010bit-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350457,
@@ -5273,8 +6399,19 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://streamtape.com/e/86XDozWXoLSobyA/",
+        "code": "UNREACHABLE"
+      },
+      {
+        "source": "720p - 1.13 GB",
+        "url": "https://streamtape.com/e/86XDozWXoLSobyA",
+        "code": "UNREACHABLE"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350456,
@@ -5307,8 +6444,29 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Pressure%20Cooker%202026%20Bengali%20ORG%201080p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "BG Video",
+        "url": "https://huggingface.co/datasets/sp5249/trailers/resolve/main/Trailer%20-%20Pressure%20Cooker%20_%20Raihan%20Rafi%20_%20Nazifa%20Tushi_%20Chanchal%20C%20_%20Watch%20Now%20_%20hoichoi(720P_HD).mp4",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 856 MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2F%20Pressure%20Cooker%20(2026)%20Bangla%20Hoichoi%20WEB%20DL%20720p-Fmxbd.com.mkv&title=%20Pressure%20Cooker%20(2026)%20Bangla%20Hoichoi%20WEB%20DL%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.86 GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FPressure%20Cooker%202026%20Bengali%20ORG%201080p%20WEB-DL%20x264-Fmxbd.com.mkv&title=Pressure%20Cooker%202026%20Bengali%20ORG%201080p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350455,
@@ -5345,8 +6503,34 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Haiwaan%20(2026)%20Hindi%20HDTC%201080p%20x264%20AAC%20-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "BG Video",
+        "url": "https://huggingface.co/datasets/sp5249/trailers/resolve/main/Haiwaan%20-%20Official%20Trailer%20_%20Akshay%20Kumar_%20Saif%20Ali%20Khan_%20Boman_%20Shriya_%20Saiyami%20_%20Priyadarshan(720P_HD).mp4",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 531.2 MB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/86760/%5B%40ClipmateZone%5D+Haiwaan+%282026%29+480p+HDTC+%5BHindi+Cleaned%5D+x26.mkv?hash=AgADYh",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.22 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/86763/%5B%40ClipmateZone%5D+Haiwaan+%282026%29+720p+HDTC+%5BHindi+Cleaned%5D+x26.mkv?hash=AgADYx",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.59 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/86765/%5B%40ClipmateZone%5D+Haiwaan+%282026%29+1080p+HDTC+%5BHindi+Cleaned%5D+x2.mkv?hash=AgADZB",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350454,
@@ -5386,8 +6570,24 @@
       "https://image.tmdb.org/t/p/w500/4flqHaRFTAfwZ1EwCZLqnXFcP8J.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Lust.Stories.3.2026.1080p.NF.WEB-DL.Hindi.x264.ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.46GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Lust.Stories.3.2026.720p.NF.WEB-DL.Hindi.x264.ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.63GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Lust.Stories.3.2026.1080p.NF.WEB-DL.Hindi.x264.ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350452,
@@ -5421,8 +6621,24 @@
     "addedDate": "2026-11-15",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Awarapan%202%202026%20AMZN%20Hindi%20(ORG%205.1)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 1.25 GIB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476660/%5B%40RunningMoviesHD%5D+-+Awarapan+2+%282026%29+Hindi+720p+HDRip+x264.mkv?hash=AgADtC",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 2.84 GB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476658/%5B%40ClipmateZone%5D+Awarapan+2+%282026%29+1080p+HDRip+Hindi+AAC+5.1+.mkv?hash=AgAD1y",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350451,
@@ -5454,8 +6670,24 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20The%20Vvaan%202026%20AMZN%20Hindi%20(ORG%205.1)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 1.2 GB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476599/%5B%40RunningMoviesHD%5D+-+The+Vvaan+%282026%29+Hindi+720p+HDRip+x.mkv?hash=AgADjC",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 1.02 GB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476601/%5B%40ClipmateZone%5D+The+Vvaan+Force+of+the+Forrest+%282026%29+720p+H.mkv?hash=AgADsC",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350450,
@@ -5487,8 +6719,24 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Kahan.Shuru.Kahan.Khatam.2024.1080p.Hindi.WEB-DL.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p -  801.47 MIB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476696/Kahan+Shuru+Kahan+Khatam+2024+Hindi+HDTS+720p+x264+AAC+C.mkv?hash=AgAD8h",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.99 GİB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476698/Kahan.Shuru.Kahan.Khatam.2024.1080p.JHS.WEB-DL.-BETA.mkv?hash=AgAD7B",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350449,
@@ -5520,8 +6768,24 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Pooja%20Meri%20Jaan%202026%20Hindi%20(ORG%205.1)%201080p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 1.09 GIB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476093/%5B%40RunningMoviesHD%5D+Pooja+Meri+Jaan+%282026%29+Hindi+720p+HDR.mkv?hash=AgAD3B",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 2.32 GİB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476091/%5B%40RunningMoviesHD%5D+Pooja+Meri+Jaan+%282026%29+Hindi+1080p+HD.mkv?hash=AgAD3h",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350448,
@@ -5558,8 +6822,29 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://vikingfile.com/f/f7BbN7RuMX",
+        "code": "UNREACHABLE"
+      },
+      {
+        "source": "720p • 1.03 GIB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476089/Drive.-.The.Pretenders.2026.720p.AMZN.WEB-DL.Hindi.DDP2..mkv?hash=AgADly",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 1.62 GIB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476087/Drive.-.The.Pretenders.2026.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H..mkv?hash=AgADGC",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 2.98 GIB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476085/Drive.-.The.Pretenders.2026.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H..mkv?hash=AgADGS",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350447,
@@ -5592,8 +6877,29 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Immortal.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "BG Video",
+        "url": "https://huggingface.co/datasets/sp5249/trailers/resolve/main/Immortal%20(Hindi)%20-%20Teaser%20_%20GV%20Prakash%20Kumar%20_%20Kayadu%20Lohar%20_%20Sam%20CS%20_%20Mariyappan%20Chinna(720P_HD).mp4",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 1.21 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/86749/Immortal+%282026%29+Hindi+Dubbed+720p+HDTC+x264+AAC2.0%5B+MR.M.mkv?hash=AgADMS",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 2.63 GB",
+        "url": "https://radical-benita-imovies-32fb5cce.koyeb.app/86751/Immortal+%282026%29+%28Hindi+DD5.1-224Kbps+%2B+Tamil%29+Dual+Audio.mkv?hash=AgAD5y",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350446,
@@ -5625,8 +6931,24 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Baththa.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 1.4 GB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476063/Baththa_%282026%29_720p_x264_WEB-DL_TAMIL_Cinemagic_HD.mp4?hash=AgADSK",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 2.21 GB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476061/Baththa+%282026%29+DS4K+WEB-DL+%5BHindi+%28DD5.1%29+%26+Tamil%5D+1080p.mkv?hash=AgAD-S",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350445,
@@ -5667,8 +6989,39 @@
     "language": "",
     "releaseDate": "",
     "genre": "",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "http://radical-benita-imovies-32fb5cce.koyeb.app/watch/86001/Sigma+%282026%29+WEB-DL+%5BHindi+%28DD5.1%29+%26+Tamil%5D+1080p+Dual+A.mkv?hash=AgADpC",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p Dual Au.mkv  FILE SIZE: 565.84 MIB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474394/Sigma+%282026%29+WEB-DL+%5BHindi+%28DD5.1%29+%26+Tamil%5D+480p+Dual+Au.mkv?hash=AgADoy",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p Dual Au.mkv  FILE SIZE: 1.37 GIB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474398/Sigma+%282026%29+WEB-DL+%5BHindi+%28DD5.1%29+%26+Tamil%5D+720p+Dual+Au.mkv?hash=AgADpS",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p Dual Au.mkv  FILE SIZE: 843.92 MİB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474390/Sigma+%282026%29+WEB-DL+%5BHindi+%28DD5.1%29+%26+Tamil%5D+720p+Dual+Au.mkv?hash=AgADoi",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p Dual A.mkv  FILE SIZE: 3.06 GİB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474396/Sigma+%282026%29+WEB-DL+%5BHindi+%28DD5.1%29+%26+Tamil%5D+1080p+Dual+A.mkv?hash=AgADoS",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p Dual A.mkv  FILE SIZE: 1.88 GIB",
+        "url": "1080p Dual A.mkv  FILE SIZE: 1.88 GIB",
+        "code": "BAD_URL"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350444,
@@ -5697,8 +7050,14 @@
     "language": "",
     "releaseDate": "",
     "genre": "",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "480p",
+        "url": "https://dae58eb144f4ee65b680ec3f000ffaac.r2.cloudflarestorage.com/october2026/media/26QWV2Vk/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d3d0f172ff9e0f5aca8a429462c54146%2F20261105%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261105T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&X-Amz-Signature=27dc3a52cb809e846ca7300a447fd815f428ee7973efec88008bbdb280a12b9b",
+        "code": "UNREACHABLE"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350443,
@@ -5731,8 +7090,24 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FCafe%20Umbrella%20(2026)%20WEB-DL%20%5BBengali%5D%201080p.mkv&title=Cafe%20Umbrella%20(2026)%20WEB-DL%20%5BBengali%5D%201080p.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 779 MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2F%20Cafe%20Umbrella%20(2026)%20WEB-DL%20%5BBengali%5D%20720p.mkv&title=%20Cafe%20Umbrella%20(2026)%20WEB-DL%20%5BBengali%5D%20720p.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.56 MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FCafe%20Umbrella%20(2026)%20WEB-DL%20%5BBengali%5D%201080p.mkv&title=Cafe%20Umbrella%20(2026)%20WEB-DL%20%5BBengali%5D%201080p.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350442,
@@ -5777,8 +7152,44 @@
     "language": "",
     "releaseDate": "",
     "genre": "",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/watch/474354/%5B%40ClipmateZone%5D+Dont+Trouble+the+Trouble+%282026%29+1080p+HE.mkv?hash=AgADUS",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p • 501.51 MB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474336/%5B%40ClipmateZone%5D+Dont+Trouble+the+Trouble+%282026%29+480p+HDR.mkv?hash=AgADUi",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p • 501 MB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474338/Dont.Trouble.the.Trouble.2026.480p.NF.WEB-DL.DUAL.AAC2.0.mkv?hash=AgADZy",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 1.41 MB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474342/%5B%40ClipmateZone%5D+Dont+Trouble+the+Trouble+%282026%29+720p+HDR.mkv?hash=AgADVC",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 663.54 MB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474344/Dont.Trouble.the.Trouble.2026.720p.NF.WEB-DL.DUAL.AAC5.1.mkv?hash=AgADaC",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 2.1G B",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474354/%5B%40ClipmateZone%5D+Dont+Trouble+the+Trouble+%282026%29+1080p+HE.mkv?hash=AgADUS",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 1.93 GB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474356/Don%27t_Trouble_the_Trouble_2026%C2%A0HQ_HDRip_1080p_%C2%A0HEVC%C2%A0_%C2%A0x.mkv?hash=AgADZR",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350441,
@@ -5820,8 +7231,34 @@
     "screenshots": [
       "https://i.postimg.cc/fR7rrGs8/Screenshot-20261119-201849-Chrome.png"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Comrade%20Kalyan%202026%20AMZN%20Dual%20Audio%20[Hindi%20(DD5.1)%20&%20Telugu]%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p • 557 MB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474319/Comrade_Kalyan_2026_480p_WEB_DL_HIN_TEL_x264_AAC_2_0_ESub_SkymoviesHD.mkv?hash=AgAD1S",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p • 859.1 MB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474323/Comrade_Kalyan_2026_720p_HEVC_WEB_DL_HIN_TEL_x265_AAC_2_0_ESub_SkymoviesHD.mkv?hash=AgAD1y",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 2.03 GB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474329/%5B%40ClipmateZone%5D+Comrade+Kalyan+%282026%29+1080p+HEVC+HDRip+O.mkv?hash=AgADJy",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p • 3.2 GB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/474331/Comrade_Kalyan_2026_1080p_AMZN_WEB_DL_DUAL_DDP5_1_H_264_ExtraFlix.mkv?hash=AgAD1y",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350440,
@@ -5854,8 +7291,14 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "480p",
+        "url": "https://dae58eb144f4ee65b680ec3f000ffaac.r2.cloudflarestorage.com/october2026/media/JEghNRPR/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d3d0f172ff9e0f5aca8a429462c54146%2F20261105%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261105T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&X-Amz-Signature=c145a4ed04bce0ea81d166063eabd23bcd1c3ee10ee13e841830ea43b0fcb9c7",
+        "code": "UNREACHABLE"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350438,
@@ -5884,8 +7327,14 @@
     "language": "",
     "releaseDate": "",
     "genre": "",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "480p",
+        "url": "https://dae58eb144f4ee65b680ec3f000ffaac.r2.cloudflarestorage.com/october2026/media/XmcGLxY6/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d3d0f172ff9e0f5aca8a429462c54146%2F20261105%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261105T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&X-Amz-Signature=eab0eee386f32637840a6f349119f1809c8fdcfeca45e7722956d704da79a8de",
+        "code": "UNREACHABLE"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350437,
@@ -5914,8 +7363,14 @@
     "language": "",
     "releaseDate": "",
     "genre": "",
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "480p",
+        "url": "https://dae58eb144f4ee65b680ec3f000ffaac.r2.cloudflarestorage.com/october2026/media/54BsRkmg/main?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d3d0f172ff9e0f5aca8a429462c54146%2F20261105%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261105T120000Z&X-Amz-Expires=172800&X-Amz-SignedHeaders=host&X-Amz-Signature=7a2c752d1da7ba68e4ac913578ac177a2c24d0defa6e0da600fd03b3c69da857",
+        "code": "UNREACHABLE"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350436,
@@ -5952,8 +7407,29 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/The.Paradise.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "SD 480p | (Hindi-Telugu) | 648MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Paradise.2026.480p.DS4K.WEB-DL.Hindi-Telugu.ESub.x264-Fmxbd.com.mkv&title=The.Paradise.2026.480p.DS4K.WEB-DL.Hindi-Telugu.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p | (Hindi-Telugu) | 1.64GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Paradise.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv&title=The.Paradise.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 1080p | (Hindi-Telugu) | 3.70GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Paradise.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv&title=The.Paradise.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350435,
@@ -5992,8 +7468,29 @@
     "screenshots": [
       "https://t.me/FilesHubZone_bot/?start=mwno0yo7"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Jailer%202%202026%20AMZN%20[Hindi%202.0-Tamil%202.0]%20480p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "SD 480p | (Hindi-Tamil) | 578MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FJailer%202%202026%20AMZN%20%5BHindi%202.0-Tamil%202.0%5D%20480p%20WEB-DL%20x264-Fmxbd.com.mkv&title=Jailer%202%202026%20AMZN%20%5BHindi%202.0-Tamil%202.0%5D%20480p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p | (Hindi-Tamil) | 1.56GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FJailer%202%202026%20AMZN%20%5BHindi%205.1-Tamil%205.1%5D%20720p%20WEB-DL%20x264-Fmxbd.com.mkv&title=Jailer%202%202026%20AMZN%20%5BHindi%205.1-Tamil%205.1%5D%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 1080p | (Hindi-Tamil) | 3.35GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FJailer%202%202026%20AMZN%20%5BHindi%205.1-Tamil%205.1%5D%201080p%20WEB-DL%20x264-Fmxbd.com.mkv&title=Jailer%202%202026%20AMZN%20%5BHindi%205.1-Tamil%205.1%5D%201080p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   },
   {
     "id": 1794743350434,
@@ -6030,7 +7527,28 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-03T17:47:48.617Z"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Akka%202026%20S01%20[EP01-05]%20Complete%20Hindi%20ORG%201080p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "SD 480p | Hindi | S01 Completed",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2F-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%20480p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv&title=-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%20480p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p | Hindi | S01 Completed",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2F-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%20720p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv&title=-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%20720p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 1080p | Hindi | S01 Completed",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2F-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%201080p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv&title=-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%201080p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 00:17:20"
   }
 ]
