@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796323195747,
+    "time": "04/12/2026, 00:39:55",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "Watch Episode Player",
+    "details": "Active"
+  },
+  {
     "id": 1796322670203,
     "time": "04/12/2026, 00:31:10",
     "admin": "Main Admin",
@@ -1337,15 +1346,6 @@
     "admin": "Main Admin",
     "role": "Super Admin",
     "action": "Edit Movie",
-    "target": "Bachelor Point (2025) S05 [Episode 49-56]",
-    "details": "Published"
-  },
-  {
-    "id": 1795631452722,
-    "time": "26/11/2026, 00:30:52",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
     "target": "Bachelor Point (2025) S05 [Episode 49-56]",
     "details": "Published"
   }
