@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>CineScore Alert — Viral Poster & Social Studio</title>
+  <title>CineScore Alert — Pinterest Pin & Movie Studio</title>
   <meta name="theme-color" content="#06070a">
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -65,7 +65,7 @@
 
     .btn-row { display:flex; flex-wrap:wrap; gap:5px; }
     .act-btn { border:none; border-radius:999px; padding:6px 10px; font-size:11px; font-weight:800; cursor:pointer; color:#fff; }
-    .btn-edit { background:linear-gradient(135deg,#a855f7,#ec4899); }
+    .btn-edit { background:linear-gradient(135deg,#E60023,#f97316); }
     .btn-view { background:var(--gold); color:#000; }
     .btn-cp { background:#1e293b; border:1px solid var(--blue); color:var(--blue); }
     .btn-save { background:rgba(245,197,24,0.15); border:1px solid rgba(245,197,24,0.4); color:var(--gold); }
@@ -84,18 +84,25 @@
     .fab-ai { position:fixed; bottom:18px; right:16px; z-index:800; background:linear-gradient(135deg,#f5c518,#f97316); color:#000; border:none; border-radius:999px; padding:12px 17px; font-size:13px; font-weight:900; cursor:pointer; box-shadow:0 8px 25px rgba(245,197,24,0.45); }
     .toast { display:none; position:fixed; bottom:74px; left:50%; transform:translateX(-50%); background:#12141d; border:1px solid var(--gold); color:#fff; padding:10px 16px; border-radius:999px; font-size:12px; font-weight:800; z-index:9999; max-width:92vw; text-align:center; }
 
-    .modal-bg { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.88); backdrop-filter:blur(8px); z-index:9000; justify-content:center; align-items:center; padding:12px; }
-    .modal-box { width:100%; max-width:460px; max-height:92vh; background:#12141d; border:1px solid var(--border); border-radius:16px; padding:14px; display:flex; flex-direction:column; gap:8px; overflow-y:auto; }
+    .modal-bg { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.9); backdrop-filter:blur(8px); z-index:9000; justify-content:center; align-items:center; padding:10px; }
+    .modal-box { width:100%; max-width:460px; max-height:93vh; background:#12141d; border:1px solid var(--border); border-radius:16px; padding:13px; display:flex; flex-direction:column; gap:8px; overflow-y:auto; }
     .modal-head { display:flex; justify-content:space-between; align-items:center; }
     .modal-head h3 { font-size:15px; font-weight:800; color:var(--gold); }
     .modal-close { background:rgba(255,255,255,0.12); border:none; color:#fff; padding:4px 10px; border-radius:999px; font-size:12px; font-weight:800; cursor:pointer; }
 
-    .studio-preview { display:flex; justify-content:center; background:#07080d; border-radius:12px; padding:8px; border:1px solid var(--border); }
-    #posterCanvas { max-width:100%; max-height:275px; border-radius:8px; object-fit:contain; }
+    .studio-preview { display:flex; justify-content:center; background:#07080d; border-radius:12px; padding:6px; border:1px solid var(--border); }
+    #posterCanvas { max-width:100%; max-height:250px; border-radius:8px; object-fit:contain; }
     .studio-grid { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
     .studio-input { width:100%; padding:7px 10px; border-radius:8px; border:1px solid var(--border); background:#07080d; color:#fff; font-size:12px; outline:none; }
     .studio-label { font-size:10.5px; color:var(--muted); font-weight:700; display:block; margin-bottom:2px; }
     .chk-row { display:flex; justify-content:space-between; align-items:center; background:#07080d; border:1px solid var(--border); padding:7px 10px; border-radius:8px; font-size:11.5px; font-weight:700; color:#e4e4e7; }
+
+    /* Pinterest Ready Assistant Box */
+    .pin-guide-box { background:#08090f; border:1px solid rgba(230,0,35,0.45); border-radius:12px; padding:10px; display:flex; flex-direction:column; gap:7px; }
+    .board-suggest { background:rgba(245,197,24,0.14); border:1px solid rgba(245,197,24,0.4); color:var(--gold); padding:7px 10px; border-radius:8px; font-size:12px; font-weight:800; text-align:center; }
+    .copy-3grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:5px; }
+    .cp-box-btn { background:#181b26; border:1px solid var(--border); color:#fff; padding:7px 5px; border-radius:8px; font-size:11px; font-weight:800; cursor:pointer; text-align:center; }
+    .cp-box-btn:active { background:var(--gold); color:#000; }
 
     .chat-box { flex:1; min-height:260px; max-height:48vh; overflow-y:auto; display:flex; flex-direction:column; gap:8px; padding:8px; background:#07080d; border-radius:12px; border:1px solid var(--border); }
     .msg { max-width:92%; padding:9px 12px; border-radius:12px; font-size:12.5px; line-height:1.5; white-space:pre-wrap; }
@@ -187,18 +194,18 @@
   <button class="fab-ai" onclick="openChatModal()">💬 AI মুভি গাইড</button>
   <div class="toast" id="toastBanner"></div>
 
-  <!-- === নতুন: Mystery Curiosity Viral Poster Studio === -->
+  <!-- === Pinterest & Social Mystery Pin Studio === -->
   <div class="modal-bg" id="posterModal" onclick="if(event.target===this) closePosterModal()">
     <div class="modal-box">
       <div class="modal-head">
-        <h3>🔥 হাই-ক্লিক Mystery পোস্টার স্টুডিও</h3>
+        <h3>📌 Pinterest ও সোশ্যাল পিন স্টুডিও</h3>
         <button class="modal-close" onclick="closePosterModal()">✕ বন্ধ</button>
       </div>
       <div class="studio-preview"><canvas id="posterCanvas"></canvas></div>
 
       <div class="studio-grid">
         <div>
-          <span class="studio-label">ক্লিক স্টাইল (মোড)</span>
+          <span class="studio-label">পোস্টার স্টাইল</span>
           <select class="studio-input" id="stMode" onchange="applyPosterMode()">
             <option value="mystery">🔥 Mystery Hook (নাম গোপন = বেশি ক্লিক)</option>
             <option value="teaser">⏳ Countdown Teaser</option>
@@ -206,40 +213,48 @@
           </select>
         </div>
         <div>
-          <span class="studio-label">সাইজ ও থিম</span>
+          <span class="studio-label">সাইজ</span>
           <select class="studio-input" id="stSize" onchange="drawPosterCanvas()">
             <option value="pin">📌 Pinterest (1000×1500)</option>
             <option value="sq">📘 FB / IG (1080×1080)</option>
-            <option value="reel">🎬 Reels (1080×1920)</option>
           </select>
         </div>
       </div>
 
       <div class="chk-row">
-        <span>🕵️ ছবির আসল নাম ঢেকে রহস্য বাড়ান (Blur + Dark Mask)</span>
+        <span>🕵️ ছবির আসল নাম ঢাকুন (Blur + Play বাটন)</span>
         <input type="checkbox" id="stHidePosterText" checked onchange="drawPosterCanvas()" style="width:18px;height:18px;accent-color:#f5c518;">
       </div>
 
       <div style="display:flex;gap:6px;align-items:flex-end;">
         <div style="flex:1;">
-          <span class="studio-label">কৌতূহল তৈরি করা বড় লেখা (Hook)</span>
+          <span class="studio-label">ছবির বড় হুক লেখা (Hook)</span>
           <input class="studio-input" id="stTitle" oninput="drawPosterCanvas()">
         </div>
-        <button class="pill-btn gold" style="height:33px;margin-bottom:1px;" onclick="randomizeHook()">🎲 বদলান</button>
+        <button class="pill-btn gold" style="height:33px;margin-bottom:1px;" onclick="randomizeHook()">🎲 হুক বদলান</button>
       </div>
 
       <div class="studio-grid">
         <div><span class="studio-label">টপ ব্যাজ</span><input class="studio-input" id="stBadge" oninput="drawPosterCanvas()"></div>
         <div><span class="studio-label">নিচের বাটন</span><input class="studio-input" id="stCta" oninput="drawPosterCanvas()"></div>
       </div>
-      <div><span class="studio-label">রহস্যময় সাব-লাইন (ভিতরে কী আছে)</span><input class="studio-input" id="stSub" oninput="drawPosterCanvas()"></div>
+      <input class="studio-input" id="stSub" oninput="drawPosterCanvas()" placeholder="সাব-টাইটেল">
 
-      <button class="save-btn" style="background:linear-gradient(135deg,#E60023,#f97316);color:#fff;" onclick="shareEditedImageNative()">
-        📲 এডিট ছবি সহ সরাসরি শেয়ার (Pinterest / FB / IG)
-      </button>
-      <div style="display:flex;gap:6px;">
-        <button class="save-btn" style="flex:1;" onclick="downloadEditedPoster()">⬇️ ছবি সেভ</button>
-        <button class="save-btn" style="flex:1;background:#1e293b;color:#fff;" onclick="openPinBuilder()">📌 Pin Builder খুলুন</button>
+      <!-- Pinterest Board + 3 Copy Buttons -->
+      <div class="pin-guide-box">
+        <div class="board-suggest" id="suggestedBoardBox">📌 বোর্ড: Best Netflix Movies to Watch</div>
+        <div class="copy-3grid">
+          <button class="cp-box-btn" onclick="copyPinPart('title')">📋 ১. Title কপি</button>
+          <button class="cp-box-btn" onclick="copyPinPart('desc')">📋 ২. Desc কপি</button>
+          <button class="cp-box-btn" onclick="copyPinPart('link')">🔗 ৩. Link কপি</button>
+        </div>
+        <button class="save-btn" style="background:linear-gradient(135deg,#E60023,#f97316);color:#fff;" onclick="shareEditedImageNative()">
+          📲 লেখা সহ ছবি সরাসরি Pinterest/FB-তে পাঠান
+        </button>
+        <div style="display:flex;gap:6px;">
+          <button class="save-btn" style="flex:1;" onclick="downloadEditedPoster()">⬇️ ছবি সেভ করুন</button>
+          <button class="save-btn" style="flex:1;background:#1e293b;color:#fff;" onclick="openPinBuilderOnly()">🌐 Pinterest খুলুন</button>
+        </div>
       </div>
     </div>
   </div>
@@ -361,6 +376,16 @@
       return `${base}?id=${m.id}`;
     }
 
+    /* === কোন Pinterest Board-এ পোস্ট করবেন তার অটো সাজেশন === */
+    function getSuggestedBoard(m) {
+      const g = m.genre_ids || [];
+      if (activeProvider === '8') return 'Best Netflix Movies to Watch';
+      if (currentTab === 'upcoming' || (m.release_date && m.release_date > new Date().toISOString().split('T')[0])) return 'Upcoming Movies & Reviews';
+      if (g.includes(53) || g.includes(27) || g.includes(9648) || g.includes(80)) return 'Top Thriller and Mystery Movies';
+      if (g.includes(878) || g.includes(28) || g.includes(12)) return 'Best Sci-Fi and Action Movies';
+      return 'Best Netflix Movies to Watch';
+    }
+
     function getReleaseCountdown(dateStr) {
       const today = new Date().toISOString().split('T')[0];
       if (!dateStr) return '📅 TBA';
@@ -378,35 +403,40 @@
       const genres = (m.genre_ids || []).map(id => GENRE_MAP[id]).filter(Boolean).slice(0,3).join(', ') || 'Thriller';
       const prov = activeProvider ? ` on ${PROVIDER_NAMES[activeProvider]}` : '';
       const link = getCineScoreMovieLink(m);
-      const poster = m.poster_path ? `https://image.tmdb.org/t/p/w780${m.poster_path}` : '';
+      const board = getSuggestedBoard(m);
       const tag = title.replace(/[^a-zA-Z0-9]/g, '');
       const hashtags = `#WhatToWatch #Movies${year} ${activeProvider ? '#'+PROVIDER_NAMES[activeProvider].replace(/\s+/g,'') : '#MustWatchMovies'} #NewRelease #MovieNight`;
 
-      // কৌতূহল জাগানো ক্যাপশন — যাতে নাম জানতে লিংকে ক্লিক করে!
-      const seoTitle = `STOP SCROLLING! You Need to Watch This ${genres} Movie${prov} (⭐ ${rate}/10)`;
-      const caption = `🤯 Everyone is searching for this ${year} ${genres} movie${prov}!\n\n❓ Movie Name, Release Date (${year}), Official Trailer & Where to Stream Free 👇\n🔗 ${link}\n\n${hashtags} #${tag}`;
-      const pinDesc = `Looking for what to watch tonight? This trending ${genres} movie (⭐ ${rate}/10) is going viral! Tap the link to reveal the movie name, trailer & streaming platforms! ${hashtags}`;
-      return { title, rel, year, rate, genres, prov, link, poster, hashtags, seoTitle, caption, pinDesc };
+      const pinTitle = `STOP SCROLLING! Must-Watch ${year} ${genres} Movie${prov} (IMDb ${rate}/10)`;
+      const pinDesc = `Everyone is talking about this trending ${year} ${genres} movie${prov}! Tap the link to reveal the movie name, exact release date, official trailer, and where to stream online tonight! ${hashtags} #${tag}`;
+      const caption = `🤯 ${pinTitle}\n\n❓ Movie Name, Release Date & Official Stream 👇\n🔗 ${link}\n\n${hashtags}`;
+      return { title, rel, year, rate, genres, prov, link, board, hashtags, pinTitle, pinDesc, caption };
+    }
+
+    function copyPinPart(part) {
+      if (!studioMovieObj) return;
+      const p = buildShareData(studioMovieObj);
+      let txt = '';
+      if (part === 'title') { txt = p.pinTitle; setStatus('📋 ১. Title কপি হয়েছে! Pinterest-এর Title বক্সে Paste করুন।', true); }
+      else if (part === 'desc') { txt = p.pinDesc; setStatus('📋 ২. Description কপি হয়েছে! Description বক্সে Paste করুন।', true); }
+      else { txt = p.link; setStatus('🔗 ৩. CineScore Link কপি হয়েছে! Destination Link বক্সে Paste করুন।', true); }
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(()=>{});
     }
 
     function shareMovieObj(m, platform) {
+      // Pinterest চাপলে সরাসরি Mystery Pin Studio খুলবে যাতে লেখা ছাড়া খালি ছবি না যায়!
+      if (platform === 'pinterest') {
+        openPosterStudioByObj(m);
+        return;
+      }
       const p = buildShareData(m);
       if (p.link === '#') return;
       if (navigator.clipboard) navigator.clipboard.writeText(p.caption).catch(()=>{});
       let url = '';
-      if (platform === 'pinterest') {
-        url = `https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(p.link)}&media=${encodeURIComponent(p.poster)}&description=${encodeURIComponent(p.pinDesc)}`;
-        setStatus(`📌 কৌতূহলী ক্যাপশন ও CineScore লিংক কপি হয়েছে!`, true);
-      } else if (platform === 'fb') {
-        url = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(p.link)}`;
-        setStatus(`📘 CineScore লিংক ও ক্যাপশন কপি হয়েছে! FB-তে Paste করুন।`, true);
-      } else if (platform === 'x') {
-        url = `https://twitter.com/intent/tweet?text=${encodeURIComponent(`🤯 ${p.seoTitle}\n👇 Reveal Movie Name & Watch:`)}&url=${encodeURIComponent(p.link)}`;
-      } else if (platform === 'reddit') {
-        url = `https://www.reddit.com/submit?url=${encodeURIComponent(p.link)}&title=${encodeURIComponent(p.seoTitle)}`;
-      } else if (platform === 'threads') {
-        url = `https://www.threads.net/intent/post?text=${encodeURIComponent(p.caption)}`;
-      }
+      if (platform === 'fb') { url = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(p.link)}`; setStatus('📘 ক্যাপশন ও CineScore লিংক কপি হয়েছে! FB-তে Paste করুন।', true); }
+      else if (platform === 'x') url = `https://twitter.com/intent/tweet?text=${encodeURIComponent(`🤯 ${p.pinTitle}\n👇 Reveal Movie Name & Watch:`)}&url=${encodeURIComponent(p.link)}`;
+      else if (platform === 'reddit') url = `https://www.reddit.com/submit?url=${encodeURIComponent(p.link)}&title=${encodeURIComponent(p.pinTitle)}`;
+      else if (platform === 'threads') url = `https://www.threads.net/intent/post?text=${encodeURIComponent(p.caption)}`;
       if (url) window.open(url, '_blank');
     }
 
@@ -414,14 +444,14 @@
       const p = buildShareData(m);
       if (p.link === '#') return;
       if (navigator.clipboard) navigator.clipboard.writeText(p.caption).catch(()=>{});
-      if (navigator.share) { try { await navigator.share({ title: p.seoTitle, text: p.caption, url: p.link }); return; } catch {} }
+      if (navigator.share) { try { await navigator.share({ title: p.pinTitle, text: p.caption, url: p.link }); return; } catch {} }
       setStatus('✅ ক্যাপশন ও CineScore লিংক কপি হয়েছে!', true);
     }
 
     function copyMovieLink(m) {
       const p = buildShareData(m);
       if (p.link === '#') return;
-      navigator.clipboard.writeText(p.caption).then(() => setStatus(`✅ "${p.title}"-এর সিক্রেট হুক ও লিংক কপি হয়েছে!`, true));
+      navigator.clipboard.writeText(p.caption).then(() => setStatus(`✅ "${p.title}"-এর হুক ও CineScore লিংক কপি হয়েছে!`, true));
     }
 
     function openMovieInCineScore(m) {
@@ -429,9 +459,11 @@
       if (url !== '#') window.open(url, '_blank');
     }
 
-    /* === 🔥 Mystery Curiosity Viral Poster Studio === */
+    /* === Mystery Pinterest & Social Studio === */
     function openPosterStudioByObj(m) {
       studioMovieObj = m;
+      const p = buildShareData(m);
+      document.getElementById('suggestedBoardBox').innerText = `📌 এই বোর্ডে পোস্ট করুন: ${p.board}`;
       document.getElementById('stMode').value = 'mystery';
       applyPosterMode(false);
       document.getElementById('posterModal').style.display = 'flex';
@@ -439,7 +471,6 @@
       studioImgObj.crossOrigin = 'anonymous';
       studioImgObj.onload = () => drawPosterCanvas();
       studioImgObj.onerror = () => { studioImgObj = null; drawPosterCanvas(); };
-      // ব্যাকড্রপ বা পোস্টার (ব্যাকড্রপ দিলে লেখা ছাড়া পরিষ্কার সিনেমার দৃশ্য পাওয়া যায়!)
       const imgPath = m.backdrop_path || m.poster_path;
       studioImgObj.src = imgPath ? `https://image.tmdb.org/t/p/w780${imgPath}` : '';
     }
@@ -457,21 +488,21 @@
       const mode = document.getElementById('stMode').value;
 
       if (mode === 'mystery') {
-        document.getElementById('stBadge').value = activeProvider ? `🚨 TRENDING ON ${PROVIDER_NAMES[activeProvider].toUpperCase()}` : `🚨 VIRAL ${p.genres.toUpperCase()} PICK`;
+        document.getElementById('stBadge').value = activeProvider ? `🚨 TRENDING ON ${PROVIDER_NAMES[activeProvider].toUpperCase()}` : `🚨 VIRAL ${p.genres.split(',')[0].toUpperCase()} PICK`;
         document.getElementById('stTitle').value = VIRAL_HOOKS[hookIdx];
         document.getElementById('stSub').value = `❓ Movie Name, Release Date & Stream Link Inside`;
         document.getElementById('stCta').value = `🔓 TAP LINK TO REVEAL & WATCH ➔`;
         document.getElementById('stHidePosterText').checked = true;
       } else if (mode === 'teaser') {
         document.getElementById('stBadge').value = `⏳ RELEASING SOON • ⭐ ${p.rate}/10`;
-        document.getElementById('stTitle').value = `WAIT UNTIL YOU SEE WHO IS IN THIS ${p.year} ${p.genres.split(',')[0].toUpperCase()} MOVIE! 🔥`;
-        document.getElementById('stSub').value = `📅 Tap to Check Exact Release Date & Trailer`;
+        document.getElementById('stTitle').value = `WAIT UNTIL YOU SEE WHO IS IN THIS ${p.year} MOVIE! 🔥`;
+        document.getElementById('stSub').value = `📅 Tap to Check Release Date & Trailer`;
         document.getElementById('stCta').value = `▶ REVEAL NAME & TRAILER ➔`;
         document.getElementById('stHidePosterText').checked = true;
       } else {
         document.getElementById('stBadge').value = activeProvider ? `🔥 ON ${PROVIDER_NAMES[activeProvider].toUpperCase()}` : `📅 RELEASE: ${p.rel}`;
         document.getElementById('stTitle').value = `${p.title} (${p.year})`;
-        document.getElementById('stSub').value = `⭐ ${p.rate}/10 • ${p.genres} • Full Cast & Stream`;
+        document.getElementById('stSub').value = `⭐ ${p.rate}/10 • ${p.genres}`;
         document.getElementById('stCta').value = `▶ UNLOCK & WATCH NOW ➔`;
         document.getElementById('stHidePosterText').checked = false;
       }
@@ -493,12 +524,10 @@
       const c = document.getElementById('posterCanvas'), ctx = c.getContext('2d');
       const sz = document.getElementById('stSize').value;
       const hideText = document.getElementById('stHidePosterText').checked;
-      const W = sz === 'pin' ? 1000 : 1080;
-      const H = sz === 'pin' ? 1500 : (sz === 'reel' ? 1920 : 1080);
+      const W = sz === 'pin' ? 1000 : 1080, H = sz === 'pin' ? 1500 : 1080;
       c.width = W; c.height = H;
 
       ctx.fillStyle = '#06070a'; ctx.fillRect(0, 0, W, H);
-
       if (studioImgObj) {
         ctx.save();
         try { if (hideText) ctx.filter = 'blur(3px) brightness(0.85)'; } catch {}
@@ -507,90 +536,71 @@
         ctx.restore();
       }
 
-      // শক্তিশালী ডার্ক ওভারলে — যাতে ছবির নিচের আসল নাম ঢাকা পড়ে এবং লেখা জ্বলজ্বল করে
-      const gTop = ctx.createLinearGradient(0,0,0,H*0.28);
-      gTop.addColorStop(0,'rgba(6,7,10,0.95)'); gTop.addColorStop(1,'transparent');
+      const gTop = ctx.createLinearGradient(0,0,0,H*0.28); gTop.addColorStop(0,'rgba(6,7,10,0.95)'); gTop.addColorStop(1,'transparent');
       ctx.fillStyle = gTop; ctx.fillRect(0,0,W,H*0.28);
-
       const gBot = ctx.createLinearGradient(0, H*(hideText?0.35:0.48), 0, H);
-      gBot.addColorStop(0,'transparent');
-      gBot.addColorStop(0.45,'rgba(6,7,10,0.92)');
-      gBot.addColorStop(1,'rgba(6,7,10,0.99)');
+      gBot.addColorStop(0,'transparent'); gBot.addColorStop(0.45,'rgba(6,7,10,0.92)'); gBot.addColorStop(1,'rgba(6,7,10,0.99)');
       ctx.fillStyle = gBot; ctx.fillRect(0, H*0.35, W, H*0.65);
 
-      // Top Red/Gold Hook Badge
       const badge = document.getElementById('stBadge').value.trim();
       if (badge) {
         ctx.font = '900 30px sans-serif';
         const bw = Math.min(ctx.measureText(badge).width + 70, W - 70);
-        ctx.fillStyle = '#e50914';
-        ctx.beginPath(); ctx.roundRect((W-bw)/2, 52, bw, 66, 33); ctx.fill();
-        ctx.fillStyle = '#ffffff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillStyle = '#e50914'; ctx.beginPath(); ctx.roundRect((W-bw)/2, 52, bw, 66, 33); ctx.fill();
+        ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
         ctx.fillText(badge, W/2, 85);
       }
 
-      // Center Play / Mystery Icon (যাতে ভিডিওর মতো মনে হয়ে ক্লিক পড়ে!)
       if (hideText) {
-        ctx.fillStyle = 'rgba(245,197,24,0.92)';
-        ctx.beginPath(); ctx.arc(W/2, H*0.37, 64, 0, Math.PI*2); ctx.fill();
-        ctx.fillStyle = '#000';
-        ctx.beginPath(); ctx.moveTo(W/2-18, H*0.37-28); ctx.lineTo(W/2+32, H*0.37); ctx.lineTo(W/2-18, H*0.37+28); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = 'rgba(245,197,24,0.92)'; ctx.beginPath(); ctx.arc(W/2, H*0.37, 64, 0, Math.PI*2); ctx.fill();
+        ctx.fillStyle = '#000'; ctx.beginPath(); ctx.moveTo(W/2-18, H*0.37-28); ctx.lineTo(W/2+32, H*0.37); ctx.lineTo(W/2-18, H*0.37+28); ctx.closePath(); ctx.fill();
       }
 
-      // Main Curiosity Hook
       const title = document.getElementById('stTitle').value.trim();
-      ctx.fillStyle = '#ffffff'; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+      ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
       ctx.font = `900 ${sz==='sq'?50:58}px sans-serif`;
       const ty = H - (sz==='sq'?330:420);
       const lc = wrapText(ctx, title, W/2, ty, W - 90, sz==='sq'?60:68);
 
-      // Sub Teaser
       ctx.fillStyle = '#f5c518'; ctx.font = '800 28px sans-serif';
       wrapText(ctx, document.getElementById('stSub').value.trim(), W/2, ty + lc*(sz==='sq'?60:68) + 18, W - 90, 36);
 
-      // Big Gold CTA Button
-      ctx.fillStyle = '#f5c518';
-      ctx.beginPath(); ctx.roundRect(65, H - 150, W - 130, 86, 43); ctx.fill();
-      ctx.fillStyle = '#000000'; ctx.textBaseline = 'middle'; ctx.font = '900 31px sans-serif';
+      ctx.fillStyle = '#f5c518'; ctx.beginPath(); ctx.roundRect(65, H - 150, W - 130, 86, 43); ctx.fill();
+      ctx.fillStyle = '#000'; ctx.textBaseline = 'middle'; ctx.font = '900 31px sans-serif';
       ctx.fillText(document.getElementById('stCta').value.trim(), W/2, H - 107);
-
-      ctx.fillStyle = 'rgba(255,255,255,0.55)'; ctx.font = '700 21px sans-serif';
-      ctx.fillText('Tap Pin / Link Above to Reveal Details', W/2, H - 30);
     }
 
     function downloadEditedPoster() {
       const c = document.getElementById('posterCanvas');
-      const a = document.createElement('a');
-      a.download = `Mystery_Movie_Pin_HD.png`;
-      a.href = c.toDataURL('image/png', 1.0);
-      a.click();
-      setStatus('✅ Mystery HD ছবি গ্যালারিতে সেভ হয়েছে!', true);
+      const a = document.createElement('a'); a.download = `Mystery_Pin_HD.png`;
+      a.href = c.toDataURL('image/png', 1.0); a.click();
+      setStatus('✅ লেখা সহ HD ছবি গ্যালারিতে সেভ হয়েছে!', true);
     }
 
-    function openPinBuilder() {
+    function openPinBuilderOnly() {
+      downloadEditedPoster();
       if (studioMovieObj) {
         const p = buildShareData(studioMovieObj);
-        navigator.clipboard.writeText(`${p.seoTitle}\n\n${p.pinDesc}\n\n${p.link}`).catch(()=>{});
+        navigator.clipboard.writeText(p.link).catch(()=>{});
       }
-      downloadEditedPoster();
       window.open('https://www.pinterest.com/pin-builder/', '_blank');
-      setStatus('📌 Mystery ছবি সেভ + কৌতূহলী ক্যাপশন ও লিংক কপি হয়েছে!', true);
+      setStatus('📌 ছবি সেভ ও Link কপি হয়েছে! Pinterest-এ ছবি দিয়ে উপরের ১, ২, ৩ বাটন থেকে Title/Desc দিন।', true);
     }
 
     function shareEditedImageNative() {
       const c = document.getElementById('posterCanvas');
-      const p = studioMovieObj ? buildShareData(studioMovieObj) : { seoTitle:'Movie Update', caption:'' };
+      const p = studioMovieObj ? buildShareData(studioMovieObj) : { pinTitle:'Movie Update', caption:'' };
       if (navigator.clipboard) navigator.clipboard.writeText(p.caption).catch(()=>{});
 
       c.toBlob(async (blob) => {
-        if (!blob) { openPinBuilder(); return; }
-        const file = new File([blob], 'Mystery_Movie_Pin_HD.png', { type:'image/png' });
+        if (!blob) { openPinBuilderOnly(); return; }
+        const file = new File([blob], 'Mystery_Pin_HD.png', { type:'image/png' });
         if (navigator.canShare && navigator.canShare({ files:[file] })) {
           try {
-            await navigator.share({ files:[file], title:p.seoTitle, text:p.caption });
-            setStatus('✅ Mystery HD ছবি সহ শেয়ার সম্পন্ন হয়েছে!', true);
+            await navigator.share({ files:[file], title:p.pinTitle, text:p.caption });
+            setStatus('✅ লেখা সহ HD ছবি শেয়ার হয়েছে!', true);
           } catch {}
-        } else openPinBuilder();
+        } else openPinBuilderOnly();
       }, 'image/png', 1.0);
     }
 
@@ -598,36 +608,16 @@
     let chatReady = false;
     function openChatModal() {
       document.getElementById('chatModal').style.display = 'flex';
-      if (!chatReady) {
-        chatReady = true;
-        appendChatText('bot', 'হ্যালো! আমাকে যেকোনো মুভির নাম বা প্রশ্ন করুন—আমি সরাসরি ক্লিকেবল মুভি কার্ড ও বাটনসহ উত্তর দেবো! 🎬💰');
-      }
+      if (!chatReady) { chatReady = true; appendChatText('bot', 'হ্যালো! যেকোনো মুভির নাম বা প্রশ্ন করুন—আমি সরাসরি মুভির কার্ড ও বাটনসহ উত্তর দেবো! 🎬💰'); }
     }
     function closeChatModal() { document.getElementById('chatModal').style.display = 'none'; }
-    function appendChatText(who, txt) {
-      const box = document.getElementById('chatMessages');
-      const d = document.createElement('div'); d.className = `msg ${who}`; d.innerText = txt;
-      box.appendChild(d); box.scrollTop = box.scrollHeight;
-    }
+    function appendChatText(who, txt) { const box=document.getElementById('chatMessages'), d=document.createElement('div'); d.className=`msg ${who}`; d.innerText=txt; box.appendChild(d); box.scrollTop=box.scrollHeight; }
     function appendChatMovies(introText, list) {
-      const box = document.getElementById('chatMessages');
-      const wrap = document.createElement('div'); wrap.className = 'msg bot';
+      const box = document.getElementById('chatMessages'), wrap = document.createElement('div'); wrap.className = 'msg bot';
       wrap.innerHTML = `<div style="margin-bottom:6px;">${esc(introText)}</div>` + list.map(m => {
         chatMoviesMap[m.id] = m;
         const poster = m.poster_path ? `https://image.tmdb.org/t/p/w92${m.poster_path}` : '';
-        return `
-          <div class="ai-movie-card">
-            <img src="${poster}">
-            <div style="flex:1;min-width:0;">
-              <b style="font-size:12.5px;">${esc(m.title)}</b><br>
-              <small style="color:var(--gold);">${getReleaseCountdown(m.release_date)} • ⭐ ${Number(m.vote_average||7.5).toFixed(1)}</small>
-              <div style="display:flex;gap:4px;margin-top:5px;flex-wrap:wrap;">
-                <button class="act-btn btn-edit" style="padding:4px 8px;font-size:10px;" onclick="closeChatModal();openPosterStudioByObj(chatMoviesMap[${m.id}])">🎨 HD এডিট</button>
-                <button class="act-btn btn-cp" style="padding:4px 8px;font-size:10px;" onclick="copyMovieLink(chatMoviesMap[${m.id}])">🔗 লিংক</button>
-                <button class="act-btn btn-view" style="padding:4px 8px;font-size:10px;" onclick="openMovieInCineScore(chatMoviesMap[${m.id}])">👁️ ওপেন</button>
-              </div>
-            </div>
-          </div>`;
+        return `<div class="ai-movie-card"><img src="${poster}"><div style="flex:1;min-width:0;"><b style="font-size:12.5px;">${esc(m.title)}</b><br><small style="color:var(--gold);">${getReleaseCountdown(m.release_date)} • 📌 ${getSuggestedBoard(m)}</small><div style="display:flex;gap:4px;margin-top:5px;flex-wrap:wrap;"><button class="act-btn btn-edit" style="padding:4px 8px;font-size:10px;" onclick="closeChatModal();openPosterStudioByObj(chatMoviesMap[${m.id}])">📌 পিন বানান</button><button class="act-btn btn-cp" style="padding:4px 8px;font-size:10px;" onclick="copyMovieLink(chatMoviesMap[${m.id}])">🔗 লিংক</button><button class="act-btn btn-view" style="padding:4px 8px;font-size:10px;" onclick="openMovieInCineScore(chatMoviesMap[${m.id}])">👁️ ওপেন</button></div></div></div>`;
       }).join('');
       box.appendChild(wrap); box.scrollTop = box.scrollHeight;
     }
@@ -639,61 +629,50 @@
       const lower = q.toLowerCase(), today = new Date().toISOString().split('T')[0];
 
       if (lower.includes('adsterra') || lower.includes('cpm') || lower.includes('ইনকাম') || lower.includes('টিপস')) {
-        appendChatText('bot', `💰 Adsterra থেকে দ্রুত $50 আয়ের সেরা টিপস:\n১. পোস্টারে কখনো মুভির নাম দেবেন না—Mystery Hook দিয়ে মানুষ ক্লিক করতে বাধ্য করুন!\n২. সবসময় CineScore (?id=...) লিংক শেয়ার করুন।\n৩. রাত ৮টা–১২টার মধ্যে ৩–৫টি পিন ছাড়ুন। নিচে আজকের সেরা মুভিগুলো দিলাম:`);
+        appendChatText('bot', `💰 Adsterra থেকে দ্রুত $50 আয়ের সেরা টিপস:\n১. পোস্টারে কখনো মুভির নাম দেবেন না—Mystery Hook দিয়ে মানুষ ক্লিক করতে বাধ্য করুন!\n২. সবসময় CineScore (?id=...) লিংক শেয়ার করুন।\n৩. সঠিক বোর্ডে প্রতিদিন রাত ৮টা–১২টার মধ্যে ৩–৫টি পিন ছাড়ুন।`);
       }
 
       let apiUrl = '', msgTitle = '';
-      if (lower.includes('netflix') || lower.includes('নেটফ্লিক্স')) {
-        msgTitle = '🔴 Netflix-এর সেরা মুভি:';
-        apiUrl = `https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&watch_region=US&with_watch_providers=8&sort_by=popularity.desc`;
-      } else if (lower.includes('আপকামিং') || lower.includes('upcoming') || lower.includes('সামনে') || lower.includes('রিলিজ হবে')) {
-        msgTitle = '📅 সামনে রিলিজ হতে যাওয়া হট মুভি:';
-        apiUrl = `https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&primary_release_date.gte=${today}&sort_by=popularity.desc`;
-      } else if (lower.includes('আজ') || lower.includes('লাভ') || lower.includes('কোন মুভি') || lower.includes('adsterra')) {
-        msgTitle = '🔥 আজকের ট্রেন্ডিং ও লাভজনক মুভি:';
-        apiUrl = `https://api.themoviedb.org/3/trending/movie/day?api_key=${TMDB_KEY}`;
-      } else {
-        msgTitle = `🔍 "${q}"-এর ফলাফল:`;
-        apiUrl = `https://api.themoviedb.org/3/search/movie?api_key=${TMDB_KEY}&query=${encodeURIComponent(q)}`;
-      }
+      if (lower.includes('netflix') || lower.includes('নেটফ্লিক্স')) { msgTitle='🔴 Netflix-এর সেরা মুভি:'; apiUrl=`https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&watch_region=US&with_watch_providers=8&sort_by=popularity.desc`; }
+      else if (lower.includes('আপকামিং') || lower.includes('upcoming') || lower.includes('সামনে') || lower.includes('রিলিজ হবে')) { msgTitle='📅 সামনে রিলিজ হতে যাওয়া হট মুভি:'; apiUrl=`https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&primary_release_date.gte=${today}&sort_by=popularity.desc`; }
+      else if (lower.includes('আজ') || lower.includes('লাভ') || lower.includes('কোন মুভি') || lower.includes('adsterra')) { msgTitle='🔥 আজকের ট্রেন্ডিং ও লাভজনক মুভি:'; apiUrl=`https://api.themoviedb.org/3/trending/movie/day?api_key=${TMDB_KEY}`; }
+      else { msgTitle=`🔍 "${q}"-এর ফলাফল:`; apiUrl=`https://api.themoviedb.org/3/search/movie?api_key=${TMDB_KEY}&query=${encodeURIComponent(q)}`; }
+
       try {
-        const res = await (await fetch(apiUrl)).json();
-        const list = (res.results || []).filter(m => m.poster_path).slice(0, 4);
+        const res = await (await fetch(apiUrl)).json(), list = (res.results||[]).filter(m=>m.poster_path).slice(0,4);
         if (list.length > 0) appendChatMovies(msgTitle, list);
         else appendChatText('bot', `⚠️ "${q}" নামে কোনো মুভি পাওয়া যায়নি।`);
       } catch { appendChatText('bot', '⚠️ ডাটা আনতে সমস্যা হয়েছে।'); }
     }
 
-    function setProvider(pid, el) { activeProvider = pid; document.querySelectorAll('.prov-pill').forEach(p=>p.classList.remove('active')); if(el)el.classList.add('active'); reloadCurrentTab(); }
-    function switchTab(tab, el) { currentTab = tab; currentPage = 1; currentItems = []; document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active')); if(el)el.classList.add('active'); reloadCurrentTab(); }
-    async function reloadCurrentTab() { currentPage = 1; currentItems = []; await fetchTabPage(1, false); }
+    function setProvider(pid, el) { activeProvider=pid; document.querySelectorAll('.prov-pill').forEach(p=>p.classList.remove('active')); if(el)el.classList.add('active'); reloadCurrentTab(); }
+    function switchTab(tab, el) { currentTab=tab; currentPage=1; currentItems=[]; document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active')); if(el)el.classList.add('active'); reloadCurrentTab(); }
+    async function reloadCurrentTab() { currentPage=1; currentItems=[]; await fetchTabPage(1, false); }
     async function loadMorePage() { currentPage++; await fetchTabPage(currentPage, true); }
 
     async function fetchTabPage(page, append) {
       const loadBtn = document.getElementById('loadMoreBtn');
-      if (currentTab === 'saved') { loadBtn.style.display='none'; currentItems=[...savedMovies]; setStatus(`🔖 সেভ করা ${currentItems.length}টি মুভি`); renderCurrentTab(); return; }
-      setStatus(`${activeProvider ? PROVIDER_NAMES[activeProvider]+' ' : ''}মুভি লোড হচ্ছে... ⏳`);
-      const today = new Date().toISOString().split('T')[0], genre = document.getElementById('genreFilter').value, lang = document.getElementById('langFilter').value;
-      const provP = activeProvider ? `&watch_region=US&with_watch_providers=${activeProvider}` : '';
-      const genP = genre ? `&with_genres=${genre}` : '', langP = lang ? `&with_original_language=${lang}` : '';
+      if (currentTab==='saved') { loadBtn.style.display='none'; currentItems=[...savedMovies]; setStatus(`🔖 সেভ করা ${currentItems.length}টি মুভি`); renderCurrentTab(); return; }
+      setStatus(`${activeProvider?PROVIDER_NAMES[activeProvider]+' ':''}মুভি লোড হচ্ছে... ⏳`);
+      const today = new Date().toISOString().split('T')[0], genre=document.getElementById('genreFilter').value, lang=document.getElementById('langFilter').value;
+      const provP=activeProvider?`&watch_region=US&with_watch_providers=${activeProvider}`:'', genP=genre?`&with_genres=${genre}`:'', langP=lang?`&with_original_language=${lang}`:'';
 
       let url = '';
-      if (currentTab === 'today') url = `https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&primary_release_date.gte=${today}&primary_release_date.lte=${today}&sort_by=popularity.desc${provP}${genP}${langP}&page=${page}`;
-      else if (currentTab === 'upcoming') url = `https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&primary_release_date.gte=${today}&sort_by=popularity.desc${provP}${genP}${langP}&page=${page}`;
-      else if (currentTab === 'free') url = `https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&watch_region=US&with_watch_monetization_types=free|ads&sort_by=popularity.desc${genP}${langP}&page=${page}`;
-      else url = (activeProvider||genre||lang) ? `https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&sort_by=popularity.desc${provP}${genP}${langP}&page=${page}` : `https://api.themoviedb.org/3/trending/movie/day?api_key=${TMDB_KEY}&page=${page}`;
+      if (currentTab==='today') url=`https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&primary_release_date.gte=${today}&primary_release_date.lte=${today}&sort_by=popularity.desc${provP}${genP}${langP}&page=${page}`;
+      else if (currentTab==='upcoming') url=`https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&primary_release_date.gte=${today}&sort_by=popularity.desc${provP}${genP}${langP}&page=${page}`;
+      else if (currentTab==='free') url=`https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&watch_region=US&with_watch_monetization_types=free|ads&sort_by=popularity.desc${genP}${langP}&page=${page}`;
+      else url=(activeProvider||genre||lang)?`https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&sort_by=popularity.desc${provP}${genP}${langP}&page=${page}`:`https://api.themoviedb.org/3/trending/movie/day?api_key=${TMDB_KEY}&page=${page}`;
 
       try {
         let data = await (await fetch(url)).json(), incoming = (data.results||[]).filter(m=>m.poster_path);
-        if (currentTab === 'today' && !append && incoming.length === 0) {
-          const past7 = new Date(Date.now() - 7*86400000).toISOString().split('T')[0];
+        if (currentTab==='today' && !append && incoming.length===0) {
+          const past7 = new Date(Date.now()-7*86400000).toISOString().split('T')[0];
           data = await (await fetch(`https://api.themoviedb.org/3/discover/movie?api_key=${TMDB_KEY}&primary_release_date.gte=${past7}&primary_release_date.lte=${today}&sort_by=popularity.desc${provP}${genP}${langP}&page=${page}`)).json();
           incoming = (data.results||[]).filter(m=>m.poster_path);
         }
         currentItems = append ? currentItems.concat(incoming) : incoming;
-        loadBtn.style.display = (data.total_pages && page < data.total_pages && currentItems.length > 0) ? 'block' : 'none';
-        setStatus(`✅ মোট ${currentItems.length}টি মুভি পাওয়া গেছে`);
-        renderCurrentTab();
+        loadBtn.style.display = (data.total_pages && page<data.total_pages && currentItems.length>0) ? 'block' : 'none';
+        setStatus(`✅ মোট ${currentItems.length}টি মুভি পাওয়া গেছে`); renderCurrentTab();
       } catch { setStatus('⚠️ ডাটা লোড হয়নি!'); }
     }
 
@@ -701,8 +680,7 @@
       const q = document.getElementById('searchQueryInput').value.trim(); if (!q) { reloadCurrentTab(); return; }
       setStatus(`"${q}" খোঁজা হচ্ছে... ⏳`);
       const data = await (await fetch(`https://api.themoviedb.org/3/search/movie?api_key=${TMDB_KEY}&query=${encodeURIComponent(q)}`)).json();
-      currentItems = (data.results||[]).filter(m=>m.poster_path);
-      document.getElementById('loadMoreBtn').style.display = 'none';
+      currentItems = (data.results||[]).filter(m=>m.poster_path); document.getElementById('loadMoreBtn').style.display='none';
       setStatus(`🔍 "${q}"-এর জন্য ${currentItems.length}টি ফলাফল`); renderCurrentTab();
     }
 
@@ -714,33 +692,28 @@
       document.getElementById('trailerFrameWrap').innerHTML = `<iframe width="100%" height="100%" src="https://www.youtube-nocookie.com/embed/${yt.key}?autoplay=1" frameborder="0" allowfullscreen></iframe>`;
       document.getElementById('trailerModal').style.display = 'flex';
     }
-    function closeTrailerModal() { document.getElementById('trailerFrameWrap').innerHTML = ''; document.getElementById('trailerModal').style.display = 'none'; }
+    function closeTrailerModal() { document.getElementById('trailerFrameWrap').innerHTML=''; document.getElementById('trailerModal').style.display='none'; }
 
     function toggleSaveMovie(idx) {
       const m = currentItems[idx]; if (!m) return;
-      const ex = savedMovies.some(s => s.id === m.id);
-      savedMovies = ex ? savedMovies.filter(s => s.id !== m.id) : [m, ...savedMovies];
-      localStorage.setItem('cs_alert_saved', JSON.stringify(savedMovies.slice(0, 60)));
+      const ex = savedMovies.some(s=>s.id===m.id);
+      savedMovies = ex ? savedMovies.filter(s=>s.id!==m.id) : [m,...savedMovies];
+      localStorage.setItem('cs_alert_saved', JSON.stringify(savedMovies.slice(0,60)));
       renderCurrentTab();
     }
 
     function renderCurrentTab() {
       const box = document.getElementById('contentList');
-      if (currentItems.length === 0) { box.innerHTML = `<p style="text-align:center;color:var(--muted);padding:35px;">কোনো মুভি পাওয়া যায়নি।</p>`; return; }
+      if (currentItems.length === 0) { box.innerHTML=`<p style="text-align:center;color:var(--muted);padding:35px;">কোনো মুভি পাওয়া যায়নি।</p>`; return; }
       box.innerHTML = currentItems.map((m, idx) => {
-        const poster = `https://image.tmdb.org/t/p/w200${m.poster_path}`;
-        const rate = m.vote_average ? Number(m.vote_average).toFixed(1) : 'NEW';
-        const relText = getReleaseCountdown(m.release_date);
-        const genres = (m.genre_ids||[]).map(id=>GENRE_MAP[id]).filter(Boolean).slice(0,3).join(', ') || 'Movie';
-        const isSaved = savedMovies.some(s => s.id === m.id);
+        const poster = `https://image.tmdb.org/t/p/w200${m.poster_path}`, rate = m.vote_average ? Number(m.vote_average).toFixed(1) : 'NEW';
+        const relText = getReleaseCountdown(m.release_date), genres = (m.genre_ids||[]).map(id=>GENRE_MAP[id]).filter(Boolean).slice(0,3).join(', ')||'Movie';
+        const isSaved = savedMovies.some(s=>s.id===m.id), board = getSuggestedBoard(m);
 
         return `
           <div class="movie-card">
             <div class="card-top">
-              <div class="poster-col">
-                <img src="${poster}" loading="lazy">
-                <div class="play-chip" onclick="previewTrailer(currentItems[${idx}])">▶ ট্রেইলার</div>
-              </div>
+              <div class="poster-col"><img src="${poster}" loading="lazy"><div class="play-chip" onclick="previewTrailer(currentItems[${idx}])">▶ ট্রেইলার</div></div>
               <div class="item-body">
                 <div>
                   <div class="badges-line">
@@ -749,10 +722,10 @@
                     ${activeProvider ? `<span class="badge b-blue">${PROVIDER_NAMES[activeProvider]}</span>` : ''}
                   </div>
                   <div class="item-title">${esc(m.title)}</div>
-                  <div class="item-meta">🎭 ${esc(genres)} • 🔗 ?id=${m.id}</div>
+                  <div class="item-meta">🎭 ${esc(genres)}<br>📌 বোর্ড: <b style="color:var(--gold);">${board}</b></div>
                 </div>
                 <div class="btn-row">
-                  <button class="act-btn btn-edit" onclick="openPosterStudioByObj(currentItems[${idx}])">🎨 Mystery পিন</button>
+                  <button class="act-btn btn-edit" onclick="openPosterStudioByObj(currentItems[${idx}])">📌 Mystery পিন</button>
                   <button class="act-btn btn-view" onclick="openMovieInCineScore(currentItems[${idx}])">👁️ সাইটে দেখুন</button>
                   <button class="act-btn btn-cp" onclick="copyMovieLink(currentItems[${idx}])">🔗 লিংক</button>
                   <button class="act-btn btn-save" onclick="toggleSaveMovie(${idx})">${isSaved?'★':'☆'}</button>
@@ -760,7 +733,7 @@
               </div>
             </div>
             <div class="social-bar">
-              <button class="soc-btn soc-pin" onclick="shareMovieObj(currentItems[${idx}], 'pinterest')">📌 Pinterest</button>
+              <button class="soc-btn soc-pin" onclick="shareMovieObj(currentItems[${idx}], 'pinterest')">📌 Pinterest (এডিটসহ)</button>
               <button class="soc-btn soc-fb" onclick="shareMovieObj(currentItems[${idx}], 'fb')">📘 FB</button>
               <button class="soc-btn soc-x" onclick="shareMovieObj(currentItems[${idx}], 'x')">𝕏 X</button>
               <button class="soc-btn soc-reddit" onclick="shareMovieObj(currentItems[${idx}], 'reddit')">🤖 Reddit</button>
@@ -771,11 +744,7 @@
       }).join('');
     }
 
-    (async function init() {
-      loadConfig();
-      updateUsaClock();
-      await reloadCurrentTab();
-    })();
+    (async function init() { loadConfig(); updateUsaClock(); await reloadCurrentTab(); })();
   </script>
 </body>
 </html>
