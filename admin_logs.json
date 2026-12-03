@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796318516910,
+    "time": "03/12/2026, 23:21:56",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Move to Trash",
+    "target": "Toofan (2024)",
+    "details": ""
+  },
+  {
     "id": 1796318445841,
     "time": "03/12/2026, 23:20:45",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Update Ads",
     "target": "ads.json",
     "details": "Ads OFF"
-  },
-  {
-    "id": 1795611652184,
-    "time": "25/11/2026, 19:00:52",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Telegram Post",
-    "target": "Bachelor Point (2026) Chapter 17",
-    "details": "@supersp52"
   }
 ]
