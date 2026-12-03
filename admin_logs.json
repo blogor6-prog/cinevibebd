@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796325777623,
+    "time": "04/12/2026, 01:22:57",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Dark (2017)",
+    "details": "Published"
+  },
+  {
     "id": 1796325627271,
     "time": "04/12/2026, 01:20:27",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Update Ads",
     "target": "ads.json",
     "details": "ON (5s)"
-  },
-  {
-    "id": 1795632590233,
-    "time": "26/11/2026, 00:49:50",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Bachelor Point (2018)",
-    "details": "Published"
   }
 ]
