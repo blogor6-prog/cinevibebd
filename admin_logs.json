@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796318211341,
+    "time": "03/12/2026, 23:16:51",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Link Scan",
+    "target": "The Paradise (2026)",
+    "details": "1টি মুভিতে নষ্ট লিংক"
+  },
+  {
     "id": 1796318135336,
     "time": "03/12/2026, 23:15:35",
     "admin": "Main Admin",
@@ -1337,15 +1346,6 @@
     "admin": "Main Admin",
     "role": "Super Admin",
     "action": "Edit Movie",
-    "target": "Stranger Things: VHS Special Edition (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1795608852609,
-    "time": "25/11/2026, 18:14:12",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
     "target": "Stranger Things: VHS Special Edition (2026)",
     "details": "Published"
   }
