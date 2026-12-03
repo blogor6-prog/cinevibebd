@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796319176164,
+    "time": "03/12/2026, 23:32:56",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "Watch Episode Player",
+    "details": "Active"
+  },
+  {
     "id": 1796319146983,
     "time": "03/12/2026, 23:32:26",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Update Ads",
     "target": "ads.json",
     "details": "ON (5s)"
-  },
-  {
-    "id": 1795626376738,
-    "time": "25/11/2026, 23:06:16",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Update Ads",
-    "target": "ads.json",
-    "details": "Ads OFF"
   }
 ]
