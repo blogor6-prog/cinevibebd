@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796320840260,
+    "time": "04/12/2026, 00:00:40",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Dark (2017)",
+    "details": "Published"
+  },
+  {
     "id": 1796320776261,
     "time": "03/12/2026, 23:59:36",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Bachelor Point (2025) S05 [Episode 17-24]",
-    "details": "Published"
-  },
-  {
-    "id": 1795630343577,
-    "time": "26/11/2026, 00:12:23",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Movie",
-    "target": "Bachelor Point (2025) S05 [Episode 09-16]",
     "details": "Published"
   }
 ]
