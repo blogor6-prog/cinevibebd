@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796318290739,
+    "time": "03/12/2026, 23:18:10",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Dark (2017)",
+    "details": "Published"
+  },
+  {
     "id": 1796318211341,
     "time": "03/12/2026, 23:16:51",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Edit Movie",
     "target": "Bachelor Point (2026) Chapter 17",
-    "details": "Published"
-  },
-  {
-    "id": 1795608980859,
-    "time": "25/11/2026, 18:16:20",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Movie",
-    "target": "Stranger Things: VHS Special Edition (2026)",
     "details": "Published"
   }
 ]
