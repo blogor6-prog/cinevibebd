@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796361521872,
+    "time": "04/12/2026, 11:18:41",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Panchayat : Season 1-5 Hindi WEB-DL 480p, 720p & 1080p | [Complete]",
+    "details": "Published"
+  },
+  {
     "id": 1796359271033,
     "time": "04/12/2026, 10:41:11",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Add Movie",
     "target": "Bachelor Point (2026) S05 [Episode 81-88]",
     "details": "Published"
-  },
-  {
-    "id": 1795680600017,
-    "time": "26/11/2026, 14:10:00",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Update Ads",
-    "target": "ads.json",
-    "details": "ON (5s)"
   }
 ]
