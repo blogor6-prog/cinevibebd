@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796394526779,
+    "time": "04/12/2026, 20:28:46",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Dark (2017)",
+    "details": "Published"
+  },
+  {
     "id": 1796389211715,
     "time": "04/12/2026, 19:00:11",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Chandrabindoo (2025)",
-    "details": "Published"
-  },
-  {
-    "id": 1795683630297,
-    "time": "26/11/2026, 15:00:30",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Pother Pechal (2026)",
     "details": "Published"
   }
 ]
