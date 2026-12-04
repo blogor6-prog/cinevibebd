@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796395253445,
+    "time": "04/12/2026, 20:40:53",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Dark (2017)",
+    "details": "Published"
+  },
+  {
     "id": 1796395007745,
     "time": "04/12/2026, 20:36:47",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Telegram Post",
     "target": "Pother Pechal (2026)",
-    "details": "@supersp52"
-  },
-  {
-    "id": 1795683832752,
-    "time": "26/11/2026, 15:03:52",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Telegram Post",
-    "target": "Chandrabindoo (2025)",
     "details": "@supersp52"
   }
 ]
