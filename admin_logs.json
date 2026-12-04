@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796395585739,
+    "time": "04/12/2026, 20:46:25",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Permanent Delete",
+    "target": "Toofan (2024)",
+    "details": ""
+  },
+  {
     "id": 1796395558675,
     "time": "04/12/2026, 20:45:58",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Telegram Post",
     "target": "Dhumketu (2025)",
-    "details": "@supersp52"
-  },
-  {
-    "id": 1795683838314,
-    "time": "26/11/2026, 15:03:58",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Telegram Post",
-    "target": "Proshnouttor (2026)",
     "details": "@supersp52"
   }
 ]
