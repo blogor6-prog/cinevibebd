@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796368283093,
+    "time": "04/12/2026, 13:11:23",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Panchayat : Season 1-5 Hindi WEB-DL 480p, 720p & 1080p | [Complete]",
+    "details": "Published"
+  },
+  {
     "id": 1796368217115,
     "time": "04/12/2026, 13:10:17",
     "admin": "Main Admin",
@@ -1337,15 +1346,6 @@
     "admin": "Main Admin",
     "role": "Super Admin",
     "action": "Edit Movie",
-    "target": "Ghamasaan (2024)",
-    "details": "Published"
-  },
-  {
-    "id": 1795683298760,
-    "time": "26/11/2026, 14:54:58",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
     "target": "Ghamasaan (2024)",
     "details": "Published"
   }
