@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796389211715,
+    "time": "04/12/2026, 19:00:11",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "Phone Back Button Support",
+    "details": "Active"
+  },
+  {
     "id": 1796374044303,
     "time": "04/12/2026, 14:47:24",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Pother Pechal (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1795683533044,
-    "time": "26/11/2026, 14:58:53",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Proshnouttor (2026)",
     "details": "Published"
   }
 ]
