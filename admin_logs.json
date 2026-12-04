@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796366131035,
+    "time": "04/12/2026, 12:35:31",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Dark (2017)",
+    "details": "Published"
+  },
+  {
     "id": 1796365998939,
     "time": "04/12/2026, 12:33:18",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Bachelor Point (2026) S05 [Episode 113-120] Sep. 17, 2026",
-    "details": "Published"
-  },
-  {
-    "id": 1795681623518,
-    "time": "26/11/2026, 14:27:03",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Movie",
-    "target": "Bachelor Point (2026) S05 [Episode 105-112]",
     "details": "Published"
   }
 ]
