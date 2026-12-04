@@ -28,8 +28,14 @@
       "https://image.tmdb.org/t/p/w500/57jxJRWWQVY3J1ZA9m09QfL1Ttt.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": ""
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "EPISODE_PLAYLIST::EP 1|https://f2l3.reaperzclub.dpdns.org/AgAD4ixp1ardz;;EP 2|https://f2l.reaperzclub.dpdns.org/AgADRSxp16j0s;;EP 3|https://f2l.reaperzclub.dpdns.org/AgADRyxp16jzc",
+        "code": "BAD_URL"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1796316727760,
@@ -76,7 +82,7 @@
     "cast": "Jitendra Kumar, Raghubir Yadav, Neena Gupta, Chandan Roy, Faisal Malik, Sanvikaa",
     "trailer": "https://www.youtube.com/watch?v=AHMEtNAZTP4",
     "bgVideo": "",
-    "watchUrl": "EPISODE_PLAYLIST::S0 1 full episode|https://radical-benita-imovies-32fb5cce.koyeb.app/90683/%5B%40ClipmateZone%5D+Panchayat+%282020%29+S01+720p+HEVC+HDRip+AMZ.mkv?hash=AgADzy;;S02  full episode|https://radical-benita-imovies-32fb5cce.koyeb.app/90687/%5B%40ClipmateZone%5D+Panchayat+%282022%29+S02+720p+HEVC+HDRip+AMZ.mkv?hash=AgAD3i;;S0 3full episode|https://radical-benita-imovies-32fb5cce.koyeb.app/90689/%5B%40ClipmateZone%5D+Panchayat+%282024%29+S03+720p+HEVC+HDRip+AMZ.mkv?hash=AgAD4y;;S0 4 full episode|https://radical-benita-imovies-32fb5cce.koyeb.app/90691/%5B%40ClipmateZone%5D+Panchayat+%282025%29+S04+720p+HEVC+HDRip+AMZ.mkv?hash=AgAD8C;;S0 5 full episode|https://radical-benita-imovies-32fb5cce.koyeb.app/90681/%5B%40ClipmateZone%5D+Panchayat+%282026%29+S05+720p+HEVC+HDRip+AMZ.mkv?hash=AgADAi",
+    "watchUrl": "",
     "language": "Hindi",
     "releaseDate": "2020-03-05",
     "genre": "Comedy, Drama",
@@ -90,7 +96,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": ""
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795939029380,
@@ -131,7 +137,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795938840317,
@@ -176,7 +182,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795938713651,
@@ -221,7 +227,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795938573354,
@@ -262,7 +268,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795938444944,
@@ -303,7 +309,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795938324569,
@@ -344,7 +350,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795938220061,
@@ -388,7 +394,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795938124270,
@@ -429,7 +435,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795938010901,
@@ -474,7 +480,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795937905095,
@@ -516,7 +522,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795937654272,
@@ -561,7 +567,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795937217677,
@@ -602,7 +608,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795937116976,
@@ -646,7 +652,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795936871771,
@@ -687,7 +693,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795936771535,
@@ -732,7 +738,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795936033298,
@@ -774,7 +780,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795935861453,
@@ -819,7 +825,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795935743107,
@@ -860,7 +866,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795935570944,
@@ -902,7 +908,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795935479671,
@@ -943,7 +949,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795935346144,
@@ -988,7 +994,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795934916420,
@@ -1033,7 +1039,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795934797042,
@@ -1078,7 +1084,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795934294932,
@@ -1119,7 +1125,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795932074879,
@@ -1160,7 +1166,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795879410134,
@@ -1205,7 +1211,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795879292260,
@@ -1248,7 +1254,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795840053582,
@@ -1293,7 +1299,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795839750659,
@@ -1333,8 +1339,14 @@
       "https://image.tmdb.org/t/p/w500/7TMcc40x7sG7cLd1RZSb9khzfkA.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "HD 720p | Hindi | 1.06GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Jeevan.Ya.Bheema.Con.2026.720p.WEB-DL.HINDI.x264.ESub--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795839475169,
@@ -1376,7 +1388,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795839259352,
@@ -1421,7 +1433,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795787053221,
@@ -1459,8 +1471,29 @@
     "addedDate": "2026-11-27",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Bachelor%20Point%20[S05E135-140]%20Bengali%20ORG%201080p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.54GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Bachelor%20Point%20[S05E135-140]%20Bengali%20ORG%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 3.34GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Bachelor%20Point%20[S05E135-140]%20Bengali%20ORG%201080p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 713MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Bachelor%20Point%20[S05E135-140]%20Bengali%20ORG%20480p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795767701374,
@@ -1500,8 +1533,24 @@
       "https://image.tmdb.org/t/p/w500/g4xIYbElRMJCSY9pdbfWpt9VCXO.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dorothy.2026.720p.NF.WEB-DL.[Hindi%20+%20Tamil].DDP5.1.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 437MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dorothy.2026.480p.NF.WEB-DL.[Hindi%20+%20Tamil].AAC2.0.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.11GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dorothy.2026.720p.NF.WEB-DL.[Hindi%20+%20Tamil].DDP5.1.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795683732574,
@@ -1537,8 +1586,24 @@
       "https://image.tmdb.org/t/p/w500/7ex2DQRiQjTwi7TxQdKgsbyHtii.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Chandrabindoo.2025.720p.AMZN.WEB-DL.Bengali.AAC2.0.H.264-.cam-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.39GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Chandrabindoo.2025.720p.AMZN.WEB-DL.Bengali.AAC2.0.H.264-.cam-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 546MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Chandrabindoo.2025.480p.AMZN.WEB-DL.Bengali.AAC2.0.H.264-.cam-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795683627614,
@@ -1574,8 +1639,24 @@
       "https://image.tmdb.org/t/p/w500/egStghj20H8qlnpDUIRb47gi9m7.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Pother.Pechal.2026.1080p.Bangla.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 333MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Pother.Pechal.2026.720p.Bangla.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 675MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Pother.Pechal.2026.1080p.Bangla.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795683530730,
@@ -1611,8 +1692,24 @@
       "https://image.tmdb.org/t/p/w500/jme6DmOFGI1ANV9tRgxdAFrhlSr.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Proshnouttor.Ziaul.Faruq.Apurba.Tasnia.Farin.Solaiman.Khoka.Dilara.Zaman.720p.Bangla.AAC.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 813MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Proshnouttor.Ziaul.Faruq.Apurba.Tasnia.Farin.Solaiman.Khoka.Dilara.Zaman.720p.Bangla.AAC.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.48GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Proshnouttor.Ziaul.Faruq.Apurba.Tasnia.Farin.Solaiman.Khoka.Dilara.Zaman.1080p.Bangla.AAC.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795683429810,
@@ -1649,8 +1746,24 @@
       "https://image.tmdb.org/t/p/w500/x2xEFL8GX1dtc6oQQvjqdlBgQRg.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dhumketu.2025.720p.Bangla.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 782MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dhumketu.2025.720p.Bangla.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.75GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Dhumketu.2025.1080p.Bangla.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795683293761,
@@ -1686,8 +1799,24 @@
       "https://image.tmdb.org/t/p/w500/87HrTwoaRMgNUIbIKIABd2L8cu5.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Ghamasaan.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.23GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Ghamasaan.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.88GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Ghamasaan.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795682577084,
@@ -1724,8 +1853,24 @@
       "https://image.tmdb.org/t/p/w500/pzC0B3d7i4LrIb9kxhZmTjcq15I.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Bhai%20Tera%20Star%20Hai%202026%20Hindi%20(ORG%205.1)%201080p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 924MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Bhai%20Tera%20Star%20Hai%202026%20Hindi%20(ORG%205.1)%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.05GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Bhai%20Tera%20Star%20Hai%202026%20Hindi%20(ORG%205.1)%201080p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795681982416,
@@ -1759,8 +1904,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E121-128]%20Bengali%20ORG%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 1.37GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E121-128]%20Bengali%20ORG%20480p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 2.17GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E121-128]%20Bengali%20ORG%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795681759088,
@@ -1794,8 +1955,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E113-120]%20Bengali%20ORG%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 834MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E113-120]%20Bengali%20ORG%20480p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 2.07GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E113-120]%20Bengali%20ORG%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795681601660,
@@ -1829,8 +2006,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Bachelor%20Point%20[S05E105-112]%20Bengali%20(ORG)%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 1.02GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Bachelor%20Point%20[S05E105-112]%20Bengali%20(ORG)%20480p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 2.11GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Bachelor%20Point%20[S05E105-112]%20Bengali%20(ORG)%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795681426498,
@@ -1864,8 +2057,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E101-104]%20Bengali%20ORG%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 608MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E101-104]%20Bengali%20ORG%20480p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.17GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E101-104]%20Bengali%20ORG%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795680937588,
@@ -1899,8 +2108,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E81-88]%20Bengali%20ORG%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 1.03GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E81-88]%20Bengali%20ORG%20480p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 2.06 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E81-88]%20Bengali%20ORG%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795632587932,
@@ -1936,8 +2161,24 @@
       "https://image.tmdb.org/t/p/w500/DP6SaLjxCfwLY04C9oVh6R7Aja.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E101-104]%20Bengali%20ORG%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 520MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E97-100]%20WEB-DL%20[Bengali]%20BONGO%20480p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.02GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E97-100]%20WEB-DL%20[Bengali]%20BONGO%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795632407476,
@@ -1971,8 +2212,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E89-96]%20WEB-DL%20[Bengali]%20BONGO%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 1.54GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E89-96]%20WEB-DL%20[Bengali]%20BONGO%20480p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 2.10GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E89-96]%20WEB-DL%20[Bengali]%20BONGO%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795632205308,
@@ -2006,8 +2263,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor.Point.S05.Ep73-80.720p.Bangla.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 1.02GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor.Point.S05.Ep73-80.480p.Bangla.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 2.07GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor.Point.S05.Ep73-80.720p.Bangla.AAC.WEB-DL.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795632033811,
@@ -2037,8 +2310,19 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor.Ramadan.Vibes.1080p.Bangla.AAC.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 264MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor.Ramadan.Vibes.1080p.Bangla.AAC.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795631778733,
@@ -2072,8 +2356,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E65-72%20Bengali%20BongoBD%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 658MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E65-72%20Bengali%20BongoBD%20WEB-DL%20H264%20AAC%20480p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.41GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E65-72%20Bengali%20BongoBD%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795631637539,
@@ -2107,8 +2407,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E57-64%20Bengali%20BongoBD%20WEB-DL%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 817MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E57-64%20Bengali%20BongoBD%20WEB-DL%20480p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.72GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E57-64%20Bengali%20BongoBD%20WEB-DL%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795631450137,
@@ -2142,8 +2458,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E49-56%20Bengali%20BongoBD%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p -815MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E49-56%20Bengali%20BongoBD%20WEB-DL%20H264%20AAC%20480p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.71GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E49-56%20Bengali%20BongoBD%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795631287720,
@@ -2177,8 +2509,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E41-48%20Bengali%20BongoBD%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 965MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E41-48%20Bengali%20BongoBD%20480p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.72GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E41-48%20Bengali%20BongoBD%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795630910098,
@@ -2212,8 +2560,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E33-40%20Bengali%20BongoBD%20WEB-DL%20H264%20AAC%20720p.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 1000MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E33-40%20Bengali%20BongoBD%20WEB-DL%20H264%20AAC%20480p.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 2.11GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E33-40%20Bengali%20BongoBD%20WEB-DL%20H264%20AAC%20720p.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795630744313,
@@ -2247,8 +2611,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E25-32]%20WEB-DL%20[Bengali]%20BONGOBD%20720p.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 1.35GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E25-32]%20WEB-DL%20[Bengali]%20BONGOBD%20480p.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 2.12GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20[S05E25-32]%20WEB-DL%20[Bengali]%20BONGOBD%20720p.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795630530537,
@@ -2282,8 +2662,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%202025%20S05%20(Ep%2017-24)%20BongoBD%20WEB-DL%20720p.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 725MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%202025%20S05%20(Ep%2017-24)%20BongoBD%20WEB-DL%20480p.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.55GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%202025%20S05%20(Ep%2017-24)%20BongoBD%20WEB-DL%20720p.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795630328137,
@@ -2317,8 +2713,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20S05E09-16%20BongoBD%20WEB-DL%20720P.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 1.17GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20S05E09-16%20BongoBD%20WEB-DL%20480P.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.69GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20S05E09-16%20BongoBD%20WEB-DL%20720P.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795630121868,
@@ -2352,8 +2764,24 @@
     "addedDate": "2026-11-26",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E01-08%20Bengali%20BongoBD%20WEB-DL%20720p.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 718MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E01-08%20Bengali%20BongoBD%20WEB-DL%20480p.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.60GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bachelor%20Point%20(2025)%20S05E01-08%20Bengali%20BongoBD%20WEB-DL%20720p.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795608849379,
@@ -2411,8 +2839,54 @@
     "addedDate": "2026-11-25",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Stranger.Things.S01.720p.Hindi.Eng.Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Stranger.Things.S01.720p.Hindi.Eng.Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S02 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Stranger.Things.S02.720p.Hindi.Eng.Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p -  S03 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Stranger.Things.S03.720p.Hindi.Eng.Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S04 part 1",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Stranger.Things.S04.Part-1.720p.10Bit.Hindi.English.Esubs.Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - SO4 part 2",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Stranger.Things.S04-Part-2.720p.WEB-DL.Hindi.5.1-English.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - SO5 part 1",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Stranger%20Things%20(2025)%20S05%20Part-1%20Dual%20Audio%20[Hindi%20ORG-English]%20Netflix%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - SO5 part 2",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Stranger%20Things%20(2025)%20S05%20Part-2%20Dual%20Audio%20[Hindi%20ORG-English]%20Netflix%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - SO5 part 3",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Stranger%20Things%20(2025)%20S05%20Part-3%20Dual%20Audio%20[Hindi%20ORG-English]%20Netflix%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795608081137,
@@ -2452,8 +2926,24 @@
       "https://image.tmdb.org/t/p/w500/ac9qFnVrUzhzMjEW2sAiyPDce8w.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/One.Piece.S01.720p.x264.Hindi.Japanese.English.Esubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/One.Piece.S01.720p.x264.Hindi.Japanese.English.Esubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/ONE.PIECE.S02.720p.WEB-DL.HIN-ENG.x264.ESub--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795607932369,
@@ -2487,8 +2977,19 @@
       "https://image.tmdb.org/t/p/w500/e0EW6nMba4C67rzFukAQ0TCWpld.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Glory%202026%20S01%20Complete%20Hindi%20(ORG)%20720p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Glory%202026%20S01%20Complete%20Hindi%20(ORG)%20720p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795607833189,
@@ -2532,8 +3033,29 @@
       "https://image.tmdb.org/t/p/w500/9lcGnCxpg6wzrFzPzglEXVBBeNI.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Citadel.S01.Secrets.In.Night.Need.Early.Rains.720p.10bit.AMZN.WEB-DL.Hindi-English.H.265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Citadel.S01.Secrets.In.Night.Need.Early.Rains.720p.10bit.AMZN.WEB-DL.Hindi-English.H.265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p -  S02 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Citadel.S02.1080p.10Bit.WEB-DL.Hindi.5.1-English.5.1.HEVC.x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S02 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Citadel.S02.720p.10Bit.WEB-DL.Hindi.5.1-English.HEVC.x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795607224704,
@@ -2570,8 +3092,24 @@
       "https://image.tmdb.org/t/p/w500/38i6r52GHOvQsB4kgOwdHcq0L3U.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Inspector%20Avinash%202023%20S01%20Complete%20Hindi%20ORG%20720p%20WEB-DL%20x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p -  S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Inspector%20Avinash%202023%20S01%20Complete%20Hindi%20ORG%20720p%20WEB-DL%20x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p -  S02 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Inspector.Avinash.S02.720p.HEVC.Hindi.DS4K.WEB-DL.5.1.ESub.x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795606995807,
@@ -2607,8 +3145,19 @@
       "https://image.tmdb.org/t/p/w500/7I5o1pauNbi9fpp6Bq4OzRjaQfC.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Teach.You.a.Lesson.S01.720p.NF.WEB-DL.HIN-KOR.x264.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Teach.You.a.Lesson.S01.720p.NF.WEB-DL.HIN-KOR.x264.-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795600722836,
@@ -2652,8 +3201,29 @@
       "https://image.tmdb.org/t/p/w500/imlTCObfzISogbvcwB1dokoXAIc.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Avatar.The.Last.Airbender.S02.1080p.NF.WEB-DL.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Avatar%20The%20Last%20Airbender%20(2024)-S01%20Dual%20Audio%20Hindi%20ORG%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - S02 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Avatar.The.Last.Airbender.S02.1080p.NF.WEB-DL.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S02 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Avatar.The.Last.Airbender.S02.720p.WEB-DL.HIN-ENG.x264.ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795600441147,
@@ -2697,8 +3267,29 @@
       "https://image.tmdb.org/t/p/w500/cAZOtLjBmDv614zgqv3g9opr2JG.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/House.Of.The.Dragon.S01.720p.10Bit.WEB-DL.Hindi.ORG.2.0-English.HEVC.x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/House.Of.The.Dragon.S01.720p.10Bit.WEB-DL.Hindi.ORG.2.0-English.HEVC.x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S02 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/House.of.the.Dragon.S02.720p.10Bit.WEB-DL.Hindi.ORG-English.HEVC.x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S03 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/House.of.the.Dragon.S03.1080p.10Bit.WEB-DL.Hindi.2.0-English.5.1.HEVC.x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795600204592,
@@ -2736,8 +3327,24 @@
       "https://image.tmdb.org/t/p/w500/n92uTWZr3K31xEE4gB4aK1XiAUS.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Domm%20(2026)%20WEB-DL%20[Bengali]%20Chorki%20720p%20ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.16GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Domm%20(2026)%20WEB-DL%20[Bengali]%20Chorki%20720p%20ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 467MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Domm%20(2026)%20WEB-DL%20[Bengali]%20Chorki%20480p%20ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795600064526,
@@ -2771,8 +3378,24 @@
     "addedDate": "2026-11-25",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Prince%20Once%20Upon%20a%20Time%20in%20Dhaka%20(2026)%20WEB-DL%20[Bengali]%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.52GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Prince%20Once%20Upon%20a%20Time%20in%20Dhaka%20(2026)%20WEB-DL%20[Bengali]%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.95GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Prince%20Once%20Upon%20a%20Time%20in%20Dhaka%20(2026)%20WEB-DL%20[Bengali]%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795599467458,
@@ -2812,8 +3435,24 @@
       "https://image.tmdb.org/t/p/w500/g6yeKA8rV79XJP0Mn1Xjngom29C.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Rakkhosh%20(2026)%20WEB-DL%20[Bengali]%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 436MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Rakkhosh.2026.480p.Bangla.AAC.h264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.27GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Rakkhosh%20(2026)%20WEB-DL%20[Bengali]%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795599197585,
@@ -2852,8 +3491,24 @@
       "https://image.tmdb.org/t/p/w500/a18knYJxzte8Izxz9N5XhOkFYoE.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bonolota%20Express%20(2026)%20WEB-DL%20[Bengali]%20HoiChoi%201080p%20ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 852MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bonolota%20Express%20(2026)%20WEB-DL%20[Bengali]%20HoiChoi%20720p%20ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.92GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Bonolota%20Express%20(2026)%20WEB-DL%20[Bengali]%20HoiChoi%201080p%20ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795599013543,
@@ -2887,8 +3542,24 @@
     "addedDate": "2026-11-25",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Nari.Choritro.Bejay.Jotil.2026.720p.ZEE5.WEB-DL.AAC2.0.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 495MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Nari.Choritro.Bejay.Jotil.2026.480p.ZEE5.WEB-DL.AAC2.0.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1009MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Nari.Choritro.Bejay.Jotil.2026.720p.ZEE5.WEB-DL.AAC2.0.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795598891797,
@@ -2922,8 +3593,24 @@
     "addedDate": "2026-11-25",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abhhiman.2026.720p.HDTC.Bengali.ORG.2.0.HSubs.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 682MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abhhiman.2026.480p.HDTC.Bengali.ORG.2.0.HSubs.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.19GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abhhiman.2026.720p.HDTC.Bengali.ORG.2.0.HSubs.H.264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795598723251,
@@ -2957,8 +3644,24 @@
     "addedDate": "2026-11-25",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abar.Hawa.Bodol.2026.720p.AMZN.WEB-DL.Bangla.AAC2.0.H.264--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.10GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abar.Hawa.Bodol.2026.720p.AMZN.WEB-DL.Bangla.AAC2.0.H.264--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p -3.06GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Abar.Hawa.Bodol.2026.1080p.HEVC.AMZN.WEB-DL.Bangla.DDP5.1.H.265--Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795598623673,
@@ -2995,8 +3698,24 @@
       "https://image.tmdb.org/t/p/w500/4J1hwZRFiu2aYOFkPwt0B1gwsO3.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Politricks%202026%20S01%20Complete%20Bengali%20ORG%201080p%20WEB-DL%20x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Politricks%202026%20S01%20Complete%20Bengali%20ORG%20720p%20WEB-DL%20x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Politricks%202026%20S01%20Complete%20Bengali%20ORG%201080p%20WEB-DL%20x265-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795598426070,
@@ -3032,8 +3751,24 @@
       "https://image.tmdb.org/t/p/w500/2hvoxSr7ljxUQmnsO24RlP9UWGx.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Saptadingar%20Guptodhon%202026%20Bengali%20(ORG%205.1)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.20GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Saptadingar%20Guptodhon%202026%20Bengali%20(ORG%205.1)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.57GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Saptadingar%20Guptodhon%202026%20Bengali%20(ORG%205.1)%201080p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795534396818,
@@ -3067,8 +3802,24 @@
     "addedDate": "2026-11-24",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Purono%20Din%20er%20Prem%20(2026)%20Bengali%20Bongo%20WEB-DL%20H264%20AAC%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 573MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Purono%20Din%20er%20Prem%20(2026)%20Bengali%20Bongo%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 1.13GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Purono%20Din%20er%20Prem%20(2026)%20Bengali%20Bongo%20WEB-DL%20H264%20AAC%201080p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795533962155,
@@ -3104,12 +3855,22 @@
     "draft": false,
     "expiredLinks": [
       {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Padatik%202024%20Bengali%20(ORG)%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 768MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Padatik%202024%20Bengali%20(ORG)%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
         "source": "1080p - 1.44GB",
         "url": "1.44GB",
         "code": "BAD_URL"
       }
     ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795533757075,
@@ -3145,8 +3906,24 @@
       "https://image.tmdb.org/t/p/w500/3AgNLub3g9S0u4ozmXNtMwqx0Y9.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Katukutu%20Buro%202026%20Bengali%20(ORG)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.02GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Katukutu%20Buro%202026%20Bengali%20(ORG)%20720p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "480p - 533MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/-%20Katukutu%20Buro%202026%20Bengali%20(ORG)%20480p%20WEB-DL%20x264%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795447444723,
@@ -3185,8 +3962,19 @@
       "https://i.postimg.cc/V6rgSHLf/kat-2026-11-13-07h04m11s374.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Labas%20Pasok%20(2026)%20Tagalong%20Vivamax%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p- 751 MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Labas%20Pasok%20(2026)%20Tagalong%20Vivamax%20720p-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795428139919,
@@ -3242,8 +4030,44 @@
       "https://image.tmdb.org/t/p/w500/AfX3K8oGdRl4nyGxtonwNIkRDuf.jpg"
     ],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S01%20Dual%20Audio%20Hindi-English%20720p%20HEVC-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S01 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S01%20Dual%20Audio%20Hindi-English%20720p%20HEVC-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S02 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S02%20Dual%20Audio%20Hindi-English%20720p%20HEVC%20WEB-DL%20ESub%20-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S03 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S03%20Dual%20Audio%20Hindi-English%20720p%20HEVC%20WEB-DL%20ESub%20-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S04 Completed",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S04%20Dual%20Audio%20Hindi-English%20720p%20HEVC%20WEB-DL%20ESub-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S05 Part-1",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money%20Heist%20S05%20-%20VOL-1%20Dual%20Audio%20Hindi-English%20720p%20WEB-DL%20ESub%20-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - S05 Part-2",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Money.Heist.S05-VOL.2.720p.WEB-DL.Hindi.5.1-English.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795425877429,
@@ -3277,8 +4101,24 @@
     "addedDate": "2026-11-23",
     "screenshots": [],
     "draft": false,
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "Watch Online",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Son.Of.2026.UNCUT.720p.WEB-DL.Hindi.2.0-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "720p - 1.16 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Son.Of.2026.UNCUT.720p.WEB-DL.Hindi.2.0-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "1080p - 2.52 GB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Son.Of.2026.UNCUT.1080p.WEB-DL.Hindi.2.0-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795425343113,
@@ -3321,7 +4161,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795358646007,
@@ -3357,7 +4197,7 @@
       "https://image.tmdb.org/t/p/w500/37qRC4lWLlMOmTfBUItWss84Fjn.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795358381582,
@@ -3396,7 +4236,7 @@
       "https://image.tmdb.org/t/p/w500/uRV6vqXNqWnRTNvDRc9xSM4Vwzh.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795358272597,
@@ -3430,7 +4270,7 @@
     "addedDate": "2026-11-22",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795357957147,
@@ -3466,7 +4306,7 @@
       "https://image.tmdb.org/t/p/w500/4mipJjMRu6bf4vPmiHN3eo5RINr.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795357760196,
@@ -3502,7 +4342,7 @@
       "https://image.tmdb.org/t/p/w500/cKh6CWjtaSEqaHvPOjmkdxPBFFN.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795357410536,
@@ -3542,7 +4382,7 @@
       "https://image.tmdb.org/t/p/w500/6jCGEsQICi9pUBrUJX1dTxwwTR.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795356967136,
@@ -3579,7 +4419,7 @@
       "https://image.tmdb.org/t/p/w500/1suDabDxE8O4PBVF1UK0b4dOrSw.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795356779179,
@@ -3619,7 +4459,7 @@
       "https://image.tmdb.org/t/p/w500/o1UvmHqE2fh0Z62wls5bdrNtBN2.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795356531061,
@@ -3659,7 +4499,7 @@
       "https://image.tmdb.org/t/p/w500/cdQTVv2bFCVVIZZEbojanigUQMS.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795356357099,
@@ -3699,7 +4539,7 @@
       "https://i.postimg.cc/kXhZBXzW/vlcsnap-2026-11-10-23h37m42s446.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795355996880,
@@ -3739,7 +4579,7 @@
       "https://image.tmdb.org/t/p/w500/idWYM68ru3F43zCR8nLksJSyG8V.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795355744461,
@@ -3779,7 +4619,7 @@
       "https://image.tmdb.org/t/p/w500/zZxtUAwWTa9gvkIK79hkh1zl9WH.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795355587466,
@@ -3819,7 +4659,7 @@
       "https://image.tmdb.org/t/p/w500/nbzTcx2gdAY4ujUNwU2opc8ampg.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795355444706,
@@ -3858,7 +4698,7 @@
       "https://image.tmdb.org/t/p/w500/q0vtZicuxRIzVSFDZU6WBrzT2Cw.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795355030222,
@@ -3897,7 +4737,7 @@
       "https://image.tmdb.org/t/p/w500/zsNcBCNQDrfiYwWNYWBfksMyKEF.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795354851702,
@@ -3933,7 +4773,7 @@
       "https://image.tmdb.org/t/p/w500/xM8N87uAydIe9CelsN1TMDgPJfM.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795353088214,
@@ -3974,7 +4814,7 @@
       "https://image.tmdb.org/t/p/w500/lFMXsHxOCZehCgRA5EFYpf3giXU.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795352453723,
@@ -4010,7 +4850,7 @@
       "https://image.tmdb.org/t/p/w500/3NhCEkpe83axEQSSCrrSwTjkKF0.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795337483496,
@@ -4059,7 +4899,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795337033279,
@@ -4095,7 +4935,7 @@
       "https://image.tmdb.org/t/p/w500/uHSlzN0WbaNMgmmgkpQlod9hWje.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795336800020,
@@ -4128,7 +4968,7 @@
       "https://image.tmdb.org/t/p/w500/lFD4A4HKW2XWnZ0w97P0uQvmVHD.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795336315921,
@@ -4168,7 +5008,7 @@
       "https://image.tmdb.org/t/p/w500/rXDnVaAKGE93yktDvWo67WGZiKZ.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795336103708,
@@ -4202,7 +5042,7 @@
     "addedDate": "2026-11-22",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795333658023,
@@ -4243,7 +5083,7 @@
       "https://image.tmdb.org/t/p/w500/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795333366953,
@@ -4283,7 +5123,7 @@
       "https://image.tmdb.org/t/p/w500/40bzHa8LA48yUbXeh6TACnUcOu3.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795260874407,
@@ -4319,7 +5159,7 @@
       "https://image.tmdb.org/t/p/w500/7bIrEDdkZCMjLf2pz9YS8t8r2D2.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795003174520,
@@ -4380,7 +5220,7 @@
         "code": "VIDEO_ERR"
       }
     ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795002696555,
@@ -4438,7 +5278,7 @@
         "code": "VIDEO_ERR"
       }
     ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1795002509425,
@@ -4492,7 +5332,7 @@
         "code": "VIDEO_ERR"
       }
     ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794993694434,
@@ -4542,7 +5382,7 @@
         "code": "VIDEO_ERR"
       }
     ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794990639419,
@@ -4596,7 +5436,7 @@
         "code": "VIDEO_ERR"
       }
     ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794989785684,
@@ -4646,7 +5486,7 @@
         "code": "VIDEO_ERR"
       }
     ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794835309876,
@@ -4680,7 +5520,7 @@
     "addedDate": "2026-11-16",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794760935486,
@@ -4718,7 +5558,7 @@
     "releaseDate": "Sep. 25, 2026",
     "genre": "Adventure, Science Fiction, Action",
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794760294594,
@@ -4748,7 +5588,7 @@
     "releaseDate": "Nov. 10, 2026  70 Min.",
     "genre": "Documentary",
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794757718192,
@@ -4778,7 +5618,7 @@
     "releaseDate": "Nov. 06, 2026  70 Min.",
     "genre": "Drama",
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794757212872,
@@ -4822,7 +5662,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794745637003,
@@ -4852,7 +5692,7 @@
     "releaseDate": "Oct. 23, 2026",
     "genre": "Drama",
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794735100691,
@@ -4886,7 +5726,7 @@
     "addedDate": "2026-11-15",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794735100690,
@@ -4918,7 +5758,7 @@
       "https://i.postimg.cc/RV57ZrVD/089e9c7e7335.webp"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794735100689,
@@ -4955,7 +5795,7 @@
       "https://image.tmdb.org/t/p/w500/vSCltVcBSmckausl25hCnNcZXer.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794735100687,
@@ -4984,8 +5824,14 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "720p - 1.34 MIB",
+        "url": "https://streamtape.com/v/J0BpMejjAOSZQX/cinevibebd.pages_Desu7.2026.720p.HDTS.Bengali.Clean.AAC.H.264-OTTFA.mkv.mp4",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350469,
@@ -5026,7 +5872,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350468,
@@ -5066,7 +5912,7 @@
       "https://image.tmdb.org/t/p/w500/tez7bvfUwniF07SQm1W3ivtWbxa.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350467,
@@ -5101,7 +5947,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350466,
@@ -5141,7 +5987,7 @@
       "https://image.tmdb.org/t/p/w500/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350465,
@@ -5171,7 +6017,7 @@
     "releaseDate": "",
     "genre": "",
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350464,
@@ -5205,7 +6051,7 @@
     "addedDate": "2026-11-15",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350463,
@@ -5241,7 +6087,7 @@
       "https://image.tmdb.org/t/p/w500/vPxXeItKe1wclbyu20ChZWCHhB0.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350462,
@@ -5277,7 +6123,7 @@
       "https://image.tmdb.org/t/p/w500/nHBH1teCtID7F8QjttwVWIMM4Gb.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350461,
@@ -5313,7 +6159,7 @@
       "https://image.tmdb.org/t/p/w500/mbraBcg791ojY1NlB0UUri4yTLA.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350460,
@@ -5349,7 +6195,7 @@
       "https://i.postimg.cc/PJ4VMdS2/nc33wl-V-md.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350459,
@@ -5385,7 +6231,7 @@
       "https://image.tmdb.org/t/p/w500/tK6zJqW1MZ3ASoHnuX6gH1tRFtE.jpg"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350458,
@@ -5421,14 +6267,8 @@
       "https://image.tmdb.org/t/p/w500/8ezOKsAqO3mADPnY6xygQX9L2hc.jpg",
       "https://i.postimg.cc/5Nbmmdd5/eaf9bb543032.jpg"
     ],
-    "expiredLinks": [
-      {
-        "source": "2.51 GB",
-        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Rabindra%20Kabya%20Rahasya%20(2025)%20Bengali%20Amazon%20WEB-DL%20H265%201080p%2010bit-Fmxbd.com.mkv",
-        "code": "VIDEO_ERR"
-      }
-    ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350457,
@@ -5457,7 +6297,7 @@
     "addedDate": "2026-11-15",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350456,
@@ -5502,7 +6342,7 @@
         "code": "VIDEO_ERR"
       }
     ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350455,
@@ -5540,7 +6380,7 @@
     "addedDate": "2026-11-15",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350454,
@@ -5581,7 +6421,7 @@
     ],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350452,
@@ -5616,7 +6456,7 @@
     "screenshots": [],
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350451,
@@ -5649,7 +6489,7 @@
     "addedDate": "2026-11-15",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350450,
@@ -5681,8 +6521,14 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "720p -  801.47 MIB",
+        "url": "https://premiumfiletolink0-f6ae40dffe19.herokuapp.com/476696/Kahan+Shuru+Kahan+Khatam+2024+Hindi+HDTS+720p+x264+AAC+C.mkv?hash=AgAD8h",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350449,
@@ -5715,7 +6561,7 @@
     "addedDate": "2026-11-15",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350448,
@@ -5753,7 +6599,7 @@
     "addedDate": "2026-11-15",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350447,
@@ -5786,8 +6632,14 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "BG Video",
+        "url": "https://huggingface.co/datasets/sp5249/trailers/resolve/main/Immortal%20(Hindi)%20-%20Teaser%20_%20GV%20Prakash%20Kumar%20_%20Kayadu%20Lohar%20_%20Sam%20CS%20_%20Mariyappan%20Chinna(720P_HD).mp4",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350446,
@@ -5820,7 +6672,7 @@
     "addedDate": "2026-11-15",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350445,
@@ -5873,7 +6725,7 @@
         "code": "BAD_URL"
       }
     ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350444,
@@ -5903,7 +6755,7 @@
     "releaseDate": "",
     "genre": "",
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350443,
@@ -5953,7 +6805,7 @@
         "code": "VIDEO_ERR"
       }
     ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350442,
@@ -6005,7 +6857,7 @@
         "code": "VIDEO_ERR"
       }
     ],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350441,
@@ -6048,7 +6900,7 @@
       "https://i.postimg.cc/fR7rrGs8/Screenshot-20261119-201849-Chrome.png"
     ],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350440,
@@ -6082,7 +6934,7 @@
     "addedDate": "2026-11-15",
     "screenshots": [],
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350438,
@@ -6112,7 +6964,7 @@
     "releaseDate": "",
     "genre": "",
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350437,
@@ -6142,7 +6994,7 @@
     "releaseDate": "",
     "genre": "",
     "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350436,
@@ -6179,8 +7031,24 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "SD 480p | (Hindi-Telugu) | 648MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Paradise.2026.480p.DS4K.WEB-DL.Hindi-Telugu.ESub.x264-Fmxbd.com.mkv&title=The.Paradise.2026.480p.DS4K.WEB-DL.Hindi-Telugu.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p | (Hindi-Telugu) | 1.64GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Paradise.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv&title=The.Paradise.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 1080p | (Hindi-Telugu) | 3.70GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FThe.Paradise.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv&title=The.Paradise.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350435,
@@ -6219,8 +7087,24 @@
     "screenshots": [
       "https://t.me/FilesHubZone_bot/?start=mwno0yo7"
     ],
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "SD 480p | (Hindi-Tamil) | 578MB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FJailer%202%202026%20AMZN%20%5BHindi%202.0-Tamil%202.0%5D%20480p%20WEB-DL%20x264-Fmxbd.com.mkv&title=Jailer%202%202026%20AMZN%20%5BHindi%202.0-Tamil%202.0%5D%20480p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p | (Hindi-Tamil) | 1.56GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FJailer%202%202026%20AMZN%20%5BHindi%205.1-Tamil%205.1%5D%20720p%20WEB-DL%20x264-Fmxbd.com.mkv&title=Jailer%202%202026%20AMZN%20%5BHindi%205.1-Tamil%205.1%5D%20720p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 1080p | (Hindi-Tamil) | 3.35GB",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2FJailer%202%202026%20AMZN%20%5BHindi%205.1-Tamil%205.1%5D%201080p%20WEB-DL%20x264-Fmxbd.com.mkv&title=Jailer%202%202026%20AMZN%20%5BHindi%205.1-Tamil%205.1%5D%201080p%20WEB-DL%20x264-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   },
   {
     "id": 1794743350434,
@@ -6257,7 +7141,23 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "04/12/2026, 10:42:02"
+    "expiredLinks": [
+      {
+        "source": "SD 480p | Hindi | S01 Completed",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2F-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%20480p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv&title=-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%20480p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 720p | Hindi | S01 Completed",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2F-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%20720p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv&title=-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%20720p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "HD 1080p | Hindi | S01 Completed",
+        "url": "https://flinkbd.shop/direct-download.php?url=https%3A%2F%2Fpub-fa1f2e87270742b197806a624ee9e6d3.r2.dev%2F-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%201080p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv&title=-%20Akka%202026%20S01%20%5BEP01-05%5D%20Complete%20Hindi%20ORG%201080p%20WEB-DL%20x265%20ESubs-Fmxbd.com.mkv",
+        "code": "VIDEO_ERR"
+      }
+    ],
+    "lastLinkCheck": "04/12/2026, 12:45:52"
   }
 ]
