@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796395007745,
+    "time": "04/12/2026, 20:36:47",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Link Scan",
+    "target": "সব 159টি মুভি",
+    "details": "81টি মুভিতে নষ্ট লিংক"
+  },
+  {
     "id": 1796394526779,
     "time": "04/12/2026, 20:28:46",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Telegram Post",
     "target": "Chandrabindoo (2025)",
     "details": "@supersp52"
-  },
-  {
-    "id": 1795683734710,
-    "time": "26/11/2026, 15:02:14",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Chandrabindoo (2025)",
-    "details": "Published"
   }
 ]
