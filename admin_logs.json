@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796396272151,
+    "time": "04/12/2026, 20:57:52",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Panchayat : Season 1-5 Hindi WEB-DL 480p, 720p & 1080p | [Complete]",
+    "details": "Published"
+  },
+  {
     "id": 1796395585739,
     "time": "04/12/2026, 20:46:25",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Google Sheet Import",
     "target": "4টি নতুন মুভি",
     "details": ""
-  },
-  {
-    "id": 1795683839057,
-    "time": "26/11/2026, 15:03:59",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Telegram Post",
-    "target": "Dhumketu (2025)",
-    "details": "@supersp52"
   }
 ]
