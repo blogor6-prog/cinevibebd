@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796454404726,
+    "time": "05/12/2026, 13:06:44",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Eetha (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796453603749,
     "time": "05/12/2026, 12:53:23",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Move to Trash",
     "target": "DC",
-    "details": ""
-  },
-  {
-    "id": 1795766239916,
-    "time": "27/11/2026, 13:57:19",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Google Sheet Import",
-    "target": "0টি নতুন মুভি",
     "details": ""
   }
 ]
