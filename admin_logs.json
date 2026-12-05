@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796478305762,
+    "time": "05/12/2026, 19:45:05",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Movie",
+    "target": "Dark (2017)",
+    "details": "Published"
+  },
+  {
     "id": 1796476996221,
     "time": "05/12/2026, 19:23:16",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Permanent Delete",
     "target": "DC",
-    "details": ""
-  },
-  {
-    "id": 1795766269770,
-    "time": "27/11/2026, 13:57:49",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Move to Trash",
-    "target": "Lust Stories 3 Hindi",
     "details": ""
   }
 ]
