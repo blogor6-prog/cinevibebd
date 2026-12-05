@@ -130,13 +130,13 @@
 
   <div class="clock-bar">
     <span id="usaClockPill">🇺🇸 NY: লোড হচ্ছে...</span>
-    <span id="activeSiteDisplay" style="color:var(--green);">CineScore কানেক্টেড</span>
+    <span id="activeSiteDisplay" style="color:var(--green);">✅ cinevibe-us.netlify.app কানেক্টেড</span>
   </div>
 
   <div class="settings-panel" id="settingsPanel">
-    <label>🌐 আপনার CineScore সাইট URL (যেমন: https://yourname.github.io/cinescore/index.html):</label>
-    <input type="text" id="enSiteUrlInput" placeholder="আপনার CineScore সাইটের লিংক দিন">
-    <label>🔗 Custom Override লিংক (খালি রাখলে অটো CineScore মুভির পেজ ?id=... যাবে):</label>
+    <label>🌐 আপনার CineScore সাইট URL (ডিফল্ট: https://cinevibe-us.netlify.app/):</label>
+    <input type="text" id="enSiteUrlInput" placeholder="https://cinevibe-us.netlify.app/">
+    <label>🔗 Custom Override লিংক (খালি রাখলে অটো আপনার ডোমেইনের ?id=... লিংক যাবে):</label>
     <input type="text" id="customLinkInput" placeholder="ঐচ্ছিক">
     <button class="save-btn" onclick="saveConfig()">💾 সেটিংস সেভ করুন</button>
   </div>
@@ -292,6 +292,7 @@
   </div>
 
   <script>
+    const DEFAULT_CINESCORE_URL = 'https://cinevibe-us.netlify.app/';
     const TMDB_KEY = '8265bd1679663a7ea12ac168da84d2e8';
     const PROVIDER_NAMES = { '8':'Netflix', '9':'Prime Video', '337':'Disney+', '350':'Apple TV+', '1899':'HBO Max', '15':'Hulu' };
     const GENRE_MAP = { 28:'Action',12:'Adventure',16:'Animation',35:'Comedy',80:'Crime',18:'Drama',14:'Fantasy',27:'Horror',9648:'Mystery',10749:'Romance',878:'Sci-Fi',53:'Thriller' };
@@ -339,19 +340,21 @@
     setInterval(updateUsaClock, 30000);
 
     function getDefaultCineScoreUrl() {
-      if (location.hostname.includes('github.io') || location.hostname.includes('pages.dev')) {
-        return location.origin + location.pathname.replace(/[^/]*$/, '') + 'index.html';
-      }
-      return '';
+      return DEFAULT_CINESCORE_URL;
     }
 
     function toggleSettings() { document.getElementById('settingsPanel').classList.toggle('open'); }
     function loadConfig() {
       localStorage.removeItem('cs_en_only_url');
-      const savedUrl = localStorage.getItem('cinescore_site_url') || getDefaultCineScoreUrl();
+      let savedUrl = localStorage.getItem('cinescore_site_url');
+      if (!savedUrl || savedUrl.includes('blogor6-prog.github.io') || savedUrl.includes('Cine-Vibe-BD')) {
+        savedUrl = getDefaultCineScoreUrl();
+        localStorage.setItem('cinescore_site_url', savedUrl);
+      }
       document.getElementById('enSiteUrlInput').value = savedUrl;
       document.getElementById('customLinkInput').value = localStorage.getItem('cinescore_custom_link') || '';
-      document.getElementById('activeSiteDisplay').innerText = savedUrl ? '✅ CineScore কানেক্টেড' : '⚠️ সেটিংসে CineScore লিংক দিন';
+      const cleanHost = savedUrl.replace(/^https?:\/\//, '').split('/')[0];
+      document.getElementById('activeSiteDisplay').innerText = savedUrl ? `✅ ${cleanHost} কানেক্টেড` : '⚠️ সেটিংসে CineScore লিংক দিন';
     }
     function saveConfig() {
       const url = document.getElementById('enSiteUrlInput').value.trim();
@@ -368,11 +371,10 @@
       if (custom) return custom;
       let base = (document.getElementById('enSiteUrlInput')?.value || localStorage.getItem('cinescore_site_url') || getDefaultCineScoreUrl()).trim();
       if (!base) {
-        toggleSettings();
-        alert('প্রথমে ⚙️ সেটিংসে গিয়ে আপনার CineScore ওয়েবসাইটের লিংক সেভ করুন!');
-        return '#';
+        base = DEFAULT_CINESCORE_URL;
       }
       base = base.split('?')[0];
+      if (!base.endsWith('/') && !base.endsWith('.html')) base += '/';
       return `${base}?id=${m.id}`;
     }
 
@@ -424,7 +426,6 @@
     }
 
     function shareMovieObj(m, platform) {
-      // Pinterest চাপলে সরাসরি Mystery Pin Studio খুলবে যাতে লেখা ছাড়া খালি ছবি না যায়!
       if (platform === 'pinterest') {
         openPosterStudioByObj(m);
         return;
