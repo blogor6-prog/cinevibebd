@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#07080d" />
   <title>CinePulse — Stream Movies & Series</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script>
@@ -14,11 +15,7 @@
       theme: {
         extend: {
           fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
-          colors: {
-            bg: '#07080d',
-            card: '#11131d',
-            accent: '#e11d48',
-          }
+          colors: { bg: '#07080d', card: '#11131d', accent: '#e11d48' }
         }
       }
     }
@@ -27,15 +24,20 @@
     body { background-color: #07080d; color: #f8fafc; overflow-x: hidden; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    .glass { background: rgba(7, 8, 13, 0.78); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
-    .hero-gradient { background: linear-gradient(180deg, rgba(7,8,13,0.2) 0%, rgba(7,8,13,0.75) 65%, #07080d 100%); }
+    .glass { background: rgba(7, 8, 13, 0.82); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+    .hero-gradient { background: linear-gradient(180deg, rgba(7,8,13,0.15) 0%, rgba(7,8,13,0.75) 65%, #07080d 100%); }
     .hero-side-gradient { background: linear-gradient(90deg, #07080d 0%, rgba(7,8,13,0.7) 45%, transparent 100%); }
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-rose-600 selection:text-white pb-20 md:pb-10">
 
+  <!-- Local file warning -->
+  <div id="fileWarn" class="hidden bg-amber-500/15 border-b border-amber-500/30 text-amber-200 text-xs text-center py-2 px-4">
+    টিপস: আপনি ফাইলটি সরাসরি <code class="font-mono">file://</code> দিয়ে ওপেন করেছেন। ভালো পারফরম্যান্সের জন্য VS Code Live Server বা localhost ব্যবহার করুন।
+  </div>
+
   <!-- Navbar -->
-  <header class="fixed top-0 inset-x-0 z-40 glass border-b border-white/5">
+  <header class="sticky top-0 inset-x-0 z-40 glass border-b border-white/5">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
       <div class="flex items-center gap-6">
         <button onclick="switchTab('home')" class="flex items-center gap-2 text-xl font-extrabold tracking-tight">
@@ -50,8 +52,8 @@
         </nav>
       </div>
 
-      <!-- Search Box with Live Autocomplete -->
-      <div class="relative flex-1 max-w-md">
+      <!-- Search Box -->
+      <div class="relative flex-1 max-w-md" id="searchWrap">
         <div class="flex items-center bg-white/5 border border-white/10 rounded-full px-3.5 py-1.5 focus-within:border-rose-500/70 transition">
           <svg class="w-4 h-4 text-slate-400 mr-2 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
           <input id="searchInput" type="text" placeholder="Search movies, series, anime..." class="bg-transparent w-full text-sm text-white placeholder-slate-400 focus:outline-none" autocomplete="off" />
@@ -63,25 +65,23 @@
   </header>
 
   <!-- Main Content -->
-  <main id="appContent" class="pt-16 min-h-screen">
-    <!-- Hero Section (Home Tab) -->
-    <section id="heroSection" class="relative w-full h-[65vh] min-h-[440px] max-h-[650px] overflow-hidden hidden">
-      <img id="heroImg" src="" alt="" class="w-full h-full object-cover object-center scale-105 transition-transform duration-700" />
+  <main id="appContent" class="min-h-screen">
+    <!-- Hero Section -->
+    <section id="heroSection" class="relative w-full h-[62vh] min-h-[400px] max-h-[620px] overflow-hidden hidden">
+      <img id="heroImg" src="" alt="" class="w-full h-full object-cover object-center" />
       <div class="absolute inset-0 hero-gradient"></div>
       <div class="absolute inset-0 hero-side-gradient"></div>
       <div class="absolute bottom-10 inset-x-0 max-w-7xl mx-auto px-4 sm:px-6 flex flex-col items-start gap-3">
         <span class="px-2.5 py-1 rounded-full bg-rose-600/20 border border-rose-500/40 text-rose-400 text-xs font-semibold uppercase tracking-wider">Featured Stream</span>
         <h1 id="heroTitle" class="text-3xl sm:text-5xl font-extrabold max-w-2xl leading-tight"></h1>
         <p id="heroMeta" class="text-sm text-slate-300 flex items-center gap-3"></p>
-        <div class="flex flex-wrap items-center gap-3 mt-2">
-          <button id="heroPlayBtn" class="px-6 py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm flex items-center gap-2 shadow-lg shadow-rose-600/30 transition active:scale-95">
-            <span>▶</span> Watch Now
-          </button>
-        </div>
+        <button id="heroPlayBtn" class="mt-2 px-6 py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm flex items-center gap-2 shadow-lg shadow-rose-600/30 transition active:scale-95">
+          <span>▶</span> Watch Now
+        </button>
       </div>
     </section>
 
-    <!-- Filter Bar (Catalog Tabs) -->
+    <!-- Filter Bar -->
     <section id="filterBar" class="hidden max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-2 flex flex-wrap items-center justify-between gap-3">
       <h2 id="catalogHeading" class="text-2xl font-bold"></h2>
       <div class="flex flex-wrap items-center gap-2">
@@ -104,7 +104,6 @@
       </div>
     </section>
 
-    <!-- Dynamic Container -->
     <div id="dynamicView" class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-10"></div>
   </main>
 
@@ -117,46 +116,52 @@
   </nav>
 
   <!-- Detail & Stream Player Modal -->
-  <div id="detailModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md overflow-y-auto p-3 sm:p-6">
-    <div class="max-w-5xl mx-auto bg-[#0e1019] border border-white/10 rounded-2xl overflow-hidden shadow-2xl my-4">
-      <!-- Top Bar -->
-      <div class="flex items-center justify-between px-5 py-3.5 border-b border-white/10 bg-[#131624]">
+  <div id="detailModal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-md overflow-y-auto p-2 sm:p-6">
+    <div class="max-w-5xl mx-auto bg-[#0e1019] border border-white/10 rounded-2xl overflow-hidden shadow-2xl my-2 sm:my-4">
+      <div class="flex items-center justify-between px-4 sm:px-5 py-3.5 border-b border-white/10 bg-[#131624]">
         <h3 id="modalTitle" class="font-bold text-base sm:text-lg truncate pr-4">Loading...</h3>
         <button onclick="closeModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-rose-600 text-white flex items-center justify-center transition">✕</button>
       </div>
 
-      <!-- Video Player Area -->
+      <!-- Video Player -->
       <div class="relative bg-black aspect-video w-full flex items-center justify-center">
-        <video id="videoPlayer" class="w-full h-full" controls playsinline crossorigin="anonymous"></video>
-        <div id="playerOverlay" class="hidden absolute inset-0 bg-black/80 flex flex-col items-center justify-center text-center p-6">
-          <p id="playerStatus" class="text-sm text-slate-300"></p>
+        <video id="videoPlayer" class="w-full h-full" controls playsinline preload="metadata"></video>
+        <div id="playerOverlay" class="hidden absolute inset-0 bg-black/80 flex flex-col items-center justify-center text-center p-6 gap-3 pointer-events-none">
+          <p id="playerStatus" class="text-sm text-slate-200 max-w-md"></p>
         </div>
       </div>
 
-      <!-- Player Controls: Dubs, Resolution, Captions -->
+      <!-- Controls Bar -->
       <div class="p-4 sm:p-6 space-y-5">
         <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10">
           <div class="flex flex-wrap items-center gap-2">
-            <label class="text-xs text-slate-400">Audio / Dub:</label>
-            <select id="dubSelect" onchange="onDubChange()" class="bg-[#181b2c] border border-white/10 rounded-lg px-3 py-1.5 text-xs text-white"></select>
+            <label class="text-xs text-slate-400">Audio:</label>
+            <select id="dubSelect" onchange="onDubChange()" class="bg-[#181b2c] border border-white/10 rounded-lg px-2.5 py-1.5 text-xs text-white"></select>
 
-            <label class="text-xs text-slate-400 ml-2">Quality:</label>
-            <select id="resSelect" onchange="onResolutionChange()" class="bg-[#181b2c] border border-white/10 rounded-lg px-3 py-1.5 text-xs text-white"></select>
+            <label class="text-xs text-slate-400 ml-1">Quality:</label>
+            <select id="resSelect" onchange="onResolutionChange()" class="bg-[#181b2c] border border-white/10 rounded-lg px-2.5 py-1.5 text-xs text-white"></select>
+
+            <button onclick="manualNextSource()" class="px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-rose-600 text-xs font-medium text-white transition">
+              ↻ Switch Source
+            </button>
           </div>
 
-          <div class="flex items-center gap-2">
+          <div class="flex flex-wrap items-center gap-2">
             <label class="text-xs text-slate-400">Subtitles:</label>
-            <select id="captionSelect" onchange="onCaptionChange()" class="bg-[#181b2c] border border-white/10 rounded-lg px-3 py-1.5 text-xs text-white">
+            <select id="captionSelect" onchange="onCaptionChange()" class="bg-[#181b2c] border border-white/10 rounded-lg px-2.5 py-1.5 text-xs text-white">
               <option value="">Off</option>
             </select>
+            <a id="directDownloadBtn" href="#" target="_blank" rel="noopener" class="hidden px-2.5 py-1.5 rounded-lg bg-emerald-600/20 border border-emerald-500/40 text-emerald-300 text-xs font-medium hover:bg-emerald-600/30">
+              ⬇ Direct Link
+            </a>
           </div>
         </div>
 
-        <!-- Seasons & Episodes (for TV Series) -->
+        <!-- Seasons & Episodes -->
         <div id="episodeBox" class="hidden space-y-3">
           <div class="flex items-center gap-3">
             <span class="text-sm font-semibold text-white">Episodes</span>
-            <select id="seasonSelect" onchange="renderEpisodes()" class="bg-[#181b2c] border border-white/10 rounded-lg px-3 py-1 text-xs text-white"></select>
+            <select id="seasonSelect" onchange="onSeasonChange()" class="bg-[#181b2c] border border-white/10 rounded-lg px-3 py-1 text-xs text-white"></select>
           </div>
           <div id="episodeGrid" class="flex flex-wrap gap-2 max-h-36 overflow-y-auto pr-1"></div>
         </div>
@@ -177,18 +182,33 @@
   </div>
 
   <script>
-    const API_BASE = 'https://cpapi.devzar.dpdns.org/api/public/v1';
+    const API_ORIGIN = 'https://cpapi.devzar.dpdns.org';
+    const API_BASE = `${API_ORIGIN}/api/public/v1`;
+
+    if (location.protocol === 'file:') {
+      document.getElementById('fileWarn').classList.remove('hidden');
+    }
+
     let currentTab = 'home';
     let catalogPage = 1;
-    let activeDetail = null; // { slug, subject_id, se, ep, sources }
+    let activeDetail = null;
+    let fallbackUrls = [];
+    let fallbackIndex = 0;
+    let hlsInstance = null;
+    let activeVttBlobUrl = null;
     let searchTimer = null;
 
     const esc = (str) => String(str ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    const getSlug = (item) => item?.slug || item?.detail_path || item?.detailPath || '';
+    const getSid = (item) => item?.subject_id || item?.subjectId || '';
+    const getPoster = (item) => item?.poster_url || item?.cover?.url || item?.poster || '';
+    const getTitle = (item) => item?.name || item?.title || item?.base_title || 'Untitled';
 
     async function apiFetch(path) {
       const res = await fetch(`${API_BASE}${path}`);
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return res.json();
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(json.error || `HTTP ${res.status}`);
+      return json;
     }
 
     function skeletonGrid(count = 12) {
@@ -198,12 +218,12 @@
     }
 
     function cardHTML(item) {
-      const title = esc(item.name || item.title || 'Untitled');
-      const poster = esc(item.poster_url || item.cover?.url || '');
+      const title = esc(getTitle(item));
+      const poster = esc(getPoster(item));
       const rating = item.rating ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/90 text-black font-bold text-[10px]">★ ${esc(item.rating)}</span>` : '';
       const year = item.year ? `<span>${esc(item.year)}</span>` : '';
-      const slug = esc(item.slug || '');
-      const sid = esc(item.subject_id || '');
+      const slug = esc(getSlug(item));
+      const sid = esc(getSid(item));
       return `
         <div onclick="openDetail('${slug}', '${sid}')" class="group cursor-pointer flex flex-col gap-2 shrink-0">
           <div class="relative aspect-[2/3] rounded-xl overflow-hidden bg-card border border-white/5 shadow-lg">
@@ -244,17 +264,18 @@
           const data = await apiFetch('/home');
           const sections = data.sections || [];
           const bannerSec = sections.find(s => /banner/i.test(s.section)) || sections[0];
-          const featured = bannerSec?.items?.[0];
-          if (featured) {
+          const featured = bannerSec?.items?.find(i => getSlug(i)) || bannerSec?.items?.[0];
+
+          if (featured && getSlug(featured)) {
             hero.classList.remove('hidden');
-            document.getElementById('heroImg').src = featured.poster_url || featured.cover?.url || '';
-            document.getElementById('heroTitle').textContent = featured.name || featured.title || 'Featured';
+            document.getElementById('heroImg').src = getPoster(featured);
+            document.getElementById('heroTitle').textContent = getTitle(featured);
             document.getElementById('heroMeta').innerHTML = `
               ${featured.rating ? `<span class="text-amber-400 font-semibold">★ ${esc(featured.rating)}</span>` : ''}
               ${featured.year ? `<span>${esc(featured.year)}</span>` : ''}
               ${featured.genre ? `<span>${esc(featured.genre)}</span>` : ''}
             `;
-            document.getElementById('heroPlayBtn').onclick = () => openDetail(featured.slug, featured.subject_id);
+            document.getElementById('heroPlayBtn').onclick = () => openDetail(getSlug(featured), getSid(featured));
           } else {
             hero.classList.add('hidden');
           }
@@ -263,16 +284,14 @@
             .filter(s => s.items?.length)
             .map(sec => `
               <section class="space-y-3">
-                <div class="flex items-center justify-between">
-                  <h2 class="text-lg sm:text-xl font-bold tracking-tight">${esc(sec.section)}</h2>
-                </div>
+                <h2 class="text-lg sm:text-xl font-bold tracking-tight">${esc(sec.section)}</h2>
                 <div class="flex gap-3.5 overflow-x-auto no-scrollbar pb-2">
                   ${sec.items.map(i => `<div class="w-36 sm:w-44 shrink-0">${cardHTML(i)}</div>`).join('')}
                 </div>
               </section>
             `).join('');
         } catch (err) {
-          view.innerHTML = `<p class="text-rose-400 text-center py-10">Failed to load home feed (${esc(err.message)}).</p>`;
+          view.innerHTML = `<p class="text-rose-400 text-center py-10">Home feed লোড হয়নি (${esc(err.message)})</p>`;
         }
       } else {
         hero.classList.add('hidden');
@@ -313,13 +332,19 @@
           ? `<button onclick="catalogPage++; loadCatalog(true)" class="px-6 py-2.5 rounded-xl bg-white/10 hover:bg-rose-600 text-sm font-semibold transition">Load More</button>`
           : '';
       } catch (err) {
-        view.innerHTML = `<p class="text-rose-400 text-center py-10">Error loading catalog: ${esc(err.message)}</p>`;
+        view.innerHTML = `<p class="text-rose-400 text-center py-10">Error: ${esc(err.message)}</p>`;
       }
     }
 
     // Live Search & Autocomplete
     const searchInput = document.getElementById('searchInput');
     const suggestBox = document.getElementById('suggestDropdown');
+
+    document.addEventListener('click', (e) => {
+      if (!document.getElementById('searchWrap').contains(e.target)) {
+        suggestBox.classList.add('hidden');
+      }
+    });
 
     searchInput.addEventListener('input', (e) => {
       const q = e.target.value.trim();
@@ -369,28 +394,40 @@
         view.innerHTML = `
           <h2 class="text-xl font-bold">Search results for "<span class="text-rose-400">${esc(query)}</span>" (${data.total ?? items.length})</h2>
           ${items.length ? `<div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-4">${items.map(cardHTML).join('')}</div>`
-                         : `<p class="text-slate-400 py-10">No titles found.</p>`}
+                         : `<p class="text-slate-400 py-10">কোনো রেজাল্ট পাওয়া যায়নি।</p>`}
         `;
       } catch (err) {
         view.innerHTML = `<p class="text-rose-400 py-10">Search error: ${esc(err.message)}</p>`;
       }
     }
 
-    // Detail + Player Modal
+    function resetPlayer() {
+      const video = document.getElementById('videoPlayer');
+      if (hlsInstance) { hlsInstance.destroy(); hlsInstance = null; }
+      video.onerror = null;
+      video.oncanplay = null;
+      video.pause();
+      video.removeAttribute('src');
+      video.querySelectorAll('track').forEach(t => t.remove());
+      video.load();
+      if (activeVttBlobUrl) { URL.revokeObjectURL(activeVttBlobUrl); activeVttBlobUrl = null; }
+      document.getElementById('directDownloadBtn').classList.add('hidden');
+    }
+
     async function openDetail(slug, fallbackId = '') {
       if (!slug) return;
-      const modal = document.getElementById('detailModal');
-      modal.classList.remove('hidden');
+      document.getElementById('detailModal').classList.remove('hidden');
       document.body.style.overflow = 'hidden';
+      resetPlayer();
       setPlayerStatus('Loading title details...');
 
       try {
         const res = await apiFetch(`/detail/${encodeURIComponent(slug)}`);
         const data = res.data || res;
         const subject = data.subject || {};
-        const sid = subject.subjectId || fallbackId;
+        const sid = subject.subjectId || subject.subject_id || fallbackId;
 
-        document.getElementById('modalTitle').textContent = subject.title || 'Title Details';
+        document.getElementById('modalTitle').textContent = subject.title || subject.name || 'Title Details';
         document.getElementById('modalDesc').textContent = subject.description || subject.intro || 'No description available.';
         document.getElementById('modalMeta').innerHTML = [
           subject.imdbRatingValue ? `<span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-400 font-semibold">IMDb ${esc(subject.imdbRatingValue)}</span>` : '',
@@ -403,14 +440,13 @@
           ? stars.slice(0, 8).map(st => `<span class="px-2 py-1 rounded-md bg-white/5">${esc(st.name || st)}</span>`).join('')
           : '<span class="text-slate-500">N/A</span>';
 
-        // Audio Dubs
         const dubs = data.dubs?.length ? data.dubs : [{ title: 'Original Audio', subject_id: sid, slug }];
         const dubSelect = document.getElementById('dubSelect');
-        dubSelect.innerHTML = dubs.map(d => `<option value="${esc(d.subject_id)}|${esc(d.slug)}">${esc(d.title)}</option>`).join('');
+        dubSelect.innerHTML = dubs.map(d => `<option value="${esc(d.subject_id || sid)}|${esc(d.slug || slug)}">${esc(d.title || 'Audio')}</option>`).join('');
 
-        // Seasons & Episodes
         const seasons = data.resource?.seasons || [];
-        activeDetail = { slug, subject_id: sid, se: 0, ep: 0, seasons, sources: [] };
+        activeDetail = { slug, subject_id: sid, se: 0, ep: 0, seasons, sources: [], direct_play_url: '' };
+
         const epBox = document.getElementById('episodeBox');
         if (seasons.length > 0) {
           epBox.classList.remove('hidden');
@@ -428,15 +464,21 @@
 
         await loadStream();
       } catch (err) {
-        setPlayerStatus(`Could not load details: ${err.message}`);
+        setPlayerStatus(`Details লোড করা যায়নি: ${err.message}`);
       }
     }
 
+    function onSeasonChange() {
+      activeDetail.se = Number(document.getElementById('seasonSelect').value) || 1;
+      activeDetail.ep = 1;
+      renderEpisodes();
+      loadStream();
+    }
+
     function renderEpisodes() {
-      const sNum = Number(document.getElementById('seasonSelect').value);
-      activeDetail.se = sNum;
+      const sNum = activeDetail.se;
       const seasonObj = activeDetail.seasons.find((s, i) => (s.se ?? s.season ?? (i + 1)) === sNum) || {};
-      const maxEp = seasonObj.maxEp || seasonObj.episodes?.length || seasonObj.epCount || 12;
+      const maxEp = Number(seasonObj.maxEp || seasonObj.epCount || seasonObj.episodes?.length || 12);
       const grid = document.getElementById('episodeGrid');
       grid.innerHTML = Array.from({ length: maxEp }, (_, i) => i + 1).map(ep => `
         <button onclick="selectEpisode(${ep})" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition ${activeDetail.ep === ep ? 'bg-rose-600 text-white' : 'bg-white/10 hover:bg-white/20 text-slate-200'}">
@@ -461,45 +503,114 @@
     async function loadStream() {
       if (!activeDetail) return;
       const { subject_id, slug, se, ep } = activeDetail;
-      const video = document.getElementById('videoPlayer');
-      video.pause();
-      video.removeAttribute('src');
+      resetPlayer();
       setPlayerStatus('Fetching stream sources...');
 
       try {
         const qs = `detail_path=${encodeURIComponent(slug)}&se=${se}&ep=${ep}`;
         const data = await apiFetch(`/stream/${encodeURIComponent(subject_id)}?${qs}`);
 
-        if (!data.has_resource && !data.sources?.length) {
-          setPlayerStatus('No stream available for this title (has_resource: false).');
+        if (data.has_resource === false && (!data.sources || !data.sources.length)) {
+          setPlayerStatus('দুঃখিত, এই টাইটেলটির কোনো স্ট্রিম API-তে পাওয়া যায়নি (has_resource: false)। অন্য মুভি বা Audio Dub চেষ্টা করুন।');
           return;
         }
 
         activeDetail.sources = data.sources || [];
+        activeDetail.direct_play_url = data.direct_play_url || '';
+
         const resSelect = document.getElementById('resSelect');
-        const resolutions = activeDetail.sources.length
-          ? activeDetail.sources.map(s => s.resolution || '480p')
-          : ['480p', '360p'];
-        resSelect.innerHTML = [...new Set(resolutions)].map(r => `<option value="${esc(r)}">${esc(r)}</option>`).join('');
+        if (activeDetail.sources.length) {
+          resSelect.innerHTML = activeDetail.sources
+            .map((s, idx) => `<option value="${idx}">${esc(s.resolution || 'Auto')} (${esc(s.format || 'MP4')})</option>`)
+            .join('');
+        } else {
+          resSelect.innerHTML = `<option value="proxy">480p (Proxy)</option>`;
+        }
 
         playSelectedResolution();
         loadCaptions();
       } catch (err) {
-        setPlayerStatus(`Stream failed: ${err.message}`);
+        setPlayerStatus(`Stream API Error: ${err.message}`);
       }
     }
 
     function onResolutionChange() { playSelectedResolution(); }
 
     function playSelectedResolution() {
-      const { subject_id, slug, se, ep } = activeDetail;
-      const res = document.getElementById('resSelect').value || '480p';
-      const proxyUrl = `${API_BASE}/stream/${encodeURIComponent(subject_id)}/play?detail_path=${encodeURIComponent(slug)}&se=${se}&ep=${ep}&res=${encodeURIComponent(res)}`;
+      if (!activeDetail) return;
+      const { subject_id, slug, se, ep, sources, direct_play_url } = activeDetail;
+      const val = document.getElementById('resSelect').value;
+      const chosen = sources[val];
+      const resLabel = chosen?.resolution || '480p';
+      const qs = `detail_path=${encodeURIComponent(slug)}&se=${se}&ep=${ep}`;
 
+      const candidates = [];
+      // ১. প্রথমে প্রক্সি (কারণ এতে CORS ব্লক নেই ও Byte-Range সাপোর্ট আছে)
+      candidates.push(`${API_BASE}/stream/${encodeURIComponent(subject_id)}/play?${qs}&res=${encodeURIComponent(resLabel)}`);
+      // ২. API দেওয়া direct_play_url
+      if (direct_play_url) {
+        const fullDirect = direct_play_url.startsWith('http') ? direct_play_url : `${API_ORIGIN}${direct_play_url}`;
+        candidates.push(fullDirect);
+      }
+      // ৩. সরাসরি CDN সোর্স লিংক
+      if (chosen?.url) candidates.push(chosen.url);
+      // ৪. অন্যান্য সোর্স লিংক
+      sources.forEach(s => { if (s.url) candidates.push(s.url); });
+
+      fallbackUrls = [...new Set(candidates)];
+      fallbackIndex = 0;
+      tryNextVideoSource();
+    }
+
+    function manualNextSource() {
+      if (!fallbackUrls.length) return;
+      fallbackIndex = (fallbackIndex + 1) % fallbackUrls.length;
+      tryNextVideoSource();
+    }
+
+    function tryNextVideoSource() {
       const video = document.getElementById('videoPlayer');
-      setPlayerStatus('');
-      video.src = proxyUrl;
-      video.play().catch(() => {});
+      if (hlsInstance) { hlsInstance.destroy(); hlsInstance = null; }
+
+      if (fallbackIndex >= fallbackUrls.length) {
+        setPlayerStatus('ভিডিও চালানো যায়নি (সার্ভার বা সোর্স সাময়িকভাবে ডাউন)। "↻ Switch Source" বা অন্য Audio/Movie চেষ্টা করুন।');
+        return;
+      }
+
+      const url = fallbackUrls[fallbackIndex];
+      const dlBtn = document.getElementById('directDownloadBtn');
+      dlBtn.href = url;
+      dlBtn.classList.remove('hidden');
+
+      setPlayerStatus(`Loading video (Source ${fallbackIndex + 1}/${fallbackUrls.length})...`);
+
+      const handleFail = () => {
+        fallbackIndex++;
+        tryNextVideoSource();
+      };
+
+      if (url.includes('.m3u8') && window.Hls && Hls.isSupported()) {
+        hlsInstance = new Hls();
+        hlsInstance.loadSource(url);
+        hlsInstance.attachMedia(video);
+        hlsInstance.on(Hls.Events.MANIFEST_PARSED, () => {
+          setPlayerStatus('');
+          video.play().catch(() => setPlayerStatus(''));
+        });
+        hlsInstance.on(Hls.Events.ERROR, (_, data) => {
+          if (data.fatal) handleFail();
+        });
+      } else {
+        video.onerror = handleFail;
+        video.oncanplay = () => setPlayerStatus('');
+        video.onplaying = () => setPlayerStatus('');
+        video.src = url;
+        video.load();
+        video.play().catch(() => {
+          // অটোপ্লে ব্লক হলে ইউজার প্লে বাটনে ক্লিক করতে পারবে
+          setPlayerStatus('');
+        });
+      }
     }
 
     async function loadCaptions() {
@@ -521,21 +632,22 @@
       const url = document.getElementById('captionSelect').value;
       const video = document.getElementById('videoPlayer');
       video.querySelectorAll('track').forEach(t => t.remove());
+      if (activeVttBlobUrl) { URL.revokeObjectURL(activeVttBlobUrl); activeVttBlobUrl = null; }
       if (!url) return;
 
       try {
         const srtText = await fetch(url).then(r => r.text());
         const vttText = 'WEBVTT\n\n' + srtText.replace(/\r+/g, '').replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2');
-        const blobUrl = URL.createObjectURL(new Blob([vttText], { type: 'text/vtt' }));
+        activeVttBlobUrl = URL.createObjectURL(new Blob([vttText], { type: 'text/vtt' }));
         const track = document.createElement('track');
         track.kind = 'subtitles';
         track.label = 'Subtitles';
         track.default = true;
-        track.src = blobUrl;
+        track.src = activeVttBlobUrl;
         video.appendChild(track);
-        video.textTracks[0].mode = 'showing';
+        if (video.textTracks[0]) video.textTracks[0].mode = 'showing';
       } catch {
-        alert('Could not load subtitle directly due to CORS.');
+        alert('সাবটাইটেল লোড করা যায়নি (সার্ভার CORS সীমাবদ্ধতা)।');
       }
     }
 
@@ -546,9 +658,7 @@
     }
 
     function closeModal() {
-      const video = document.getElementById('videoPlayer');
-      video.pause();
-      video.removeAttribute('src');
+      resetPlayer();
       document.getElementById('detailModal').classList.add('hidden');
       document.body.style.overflow = '';
     }
