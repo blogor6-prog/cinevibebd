@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796561390980,
+    "time": "06/12/2026, 18:49:50",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Update Ads",
+    "target": "ads.json",
+    "details": "Ads OFF"
+  },
+  {
     "id": 1796478305762,
     "time": "05/12/2026, 19:45:05",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Permanent Delete",
     "target": "Lust Stories 3 Hindi",
-    "details": ""
-  },
-  {
-    "id": 1795766279655,
-    "time": "27/11/2026, 13:57:59",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Permanent Delete",
-    "target": "DC",
     "details": ""
   }
 ]
