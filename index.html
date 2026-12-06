@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="referrer" content="no-referrer" />
   <meta name="theme-color" content="#000000" />
-  <title>CinePulse — Fast Stream</title>
+  <title>CinePulse — Stream Movies & Series</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,15 +13,25 @@
   <script>
     tailwind.config = {
       darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] } } }
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] }
+        }
+      }
     }
   </script>
   <style>
     body { background-color: #000000; color: #ffffff; overflow-x: hidden; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    .dock-glass { background: rgba(20, 20, 24, 0.85); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px); }
-    .detail-fade { background: linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.65) 45%, #000000 100%); }
+    .dock-glass {
+      background: rgba(20, 20, 24, 0.85);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+    }
+    .detail-fade {
+      background: linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.65) 45%, #000000 100%);
+    }
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-white selection:text-black pb-28">
@@ -33,6 +44,7 @@
         <span class="text-lg font-extrabold tracking-tight">CinePulse</span>
       </button>
 
+      <!-- Search Box -->
       <div class="relative flex-1 max-w-sm" id="searchWrap">
         <div class="flex items-center bg-zinc-900/90 border border-white/10 rounded-full px-3.5 py-2 focus-within:border-white/30 transition">
           <svg class="w-4 h-4 text-zinc-400 mr-2 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
@@ -46,6 +58,7 @@
 
   <!-- Browse View -->
   <main id="browseView" class="min-h-screen">
+    <!-- Hero Banner -->
     <section id="heroSection" class="relative w-full h-[55vh] min-h-[380px] max-h-[560px] overflow-hidden hidden">
       <img id="heroImg" src="" alt="" class="w-full h-full object-cover object-center" />
       <div class="absolute inset-0 detail-fade"></div>
@@ -58,6 +71,7 @@
       </div>
     </section>
 
+    <!-- Catalog Filter Bar -->
     <section id="filterBar" class="hidden max-w-6xl mx-auto px-4 pt-6 pb-2 flex flex-wrap items-center justify-between gap-3">
       <h2 id="catalogHeading" class="text-2xl font-bold"></h2>
       <div class="flex items-center gap-2">
@@ -83,8 +97,9 @@
     <div id="dynamicView" class="max-w-6xl mx-auto px-4 py-6 space-y-9"></div>
   </main>
 
-  <!-- Detail Page -->
+  <!-- Full-Page Detail View -->
   <section id="detailPage" class="hidden min-h-screen bg-black pb-32">
+    <!-- Top Floating Back & Search Buttons -->
     <div class="fixed top-0 inset-x-0 z-40 px-4 pt-3 pb-2 flex items-center justify-between pointer-events-none max-w-4xl mx-auto">
       <button onclick="closeDetailPage()" class="pointer-events-auto w-10 h-10 rounded-full bg-black/60 backdrop-blur-md border border-white/15 flex items-center justify-center text-white hover:bg-white hover:text-black transition">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
@@ -94,12 +109,13 @@
       </button>
     </div>
 
+    <!-- Backdrop Poster -->
     <div id="detailHeroWrap" class="relative w-full h-[54vh] min-h-[360px] max-h-[520px] overflow-hidden">
       <img id="detailBackdrop" src="" alt="" class="w-full h-full object-cover object-center opacity-75" />
       <div class="absolute inset-0 detail-fade"></div>
     </div>
 
-    <!-- Fast Video Player -->
+    <!-- Video Player Box -->
     <div id="playerContainer" class="hidden max-w-4xl mx-auto pt-16 px-0 sm:px-4">
       <div class="relative bg-black aspect-video w-full sm:rounded-2xl overflow-hidden border-y sm:border border-white/15 shadow-2xl">
         <video id="videoPlayer" class="w-full h-full" controls playsinline autoplay preload="auto"></video>
@@ -109,6 +125,7 @@
         </div>
       </div>
 
+      <!-- Audio, Quality, Switch Source, Subtitles -->
       <div class="px-4 py-3 flex flex-wrap items-center justify-between gap-2 bg-zinc-950 border-b border-white/10">
         <div class="flex flex-wrap items-center gap-2">
           <select id="dubSelect" onchange="onDubChange()" class="bg-zinc-900 border border-white/15 rounded-full px-3 py-1.5 text-xs text-white"></select>
@@ -121,7 +138,7 @@
       </div>
     </div>
 
-    <!-- Centered Info & Action Buttons -->
+    <!-- Centered Title, Meta & Action Pill Buttons -->
     <div class="max-w-xl mx-auto px-5 -mt-20 relative z-10 text-center space-y-4" id="detailInfoBlock">
       <h1 id="detailTitle" class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">Loading...</h1>
       <div id="detailMeta" class="flex flex-wrap items-center justify-center gap-2.5 text-xs sm:text-sm text-zinc-300"></div>
@@ -150,7 +167,7 @@
       </div>
     </div>
 
-    <!-- Episodes -->
+    <!-- Episodes Section -->
     <div id="episodeSection" class="hidden max-w-2xl mx-auto px-4 mt-10 space-y-5">
       <h2 class="text-xl font-bold text-center">Episodes</h2>
       <div class="flex justify-center">
@@ -159,7 +176,7 @@
       <div id="episodeGrid" class="grid grid-cols-2 gap-3"></div>
     </div>
 
-    <!-- Top Cast -->
+    <!-- Top Cast Section (Photo + Name) -->
     <div id="castSection" class="hidden max-w-4xl mx-auto px-4 mt-12 space-y-5">
       <h2 class="text-xl font-bold text-center">Top Cast</h2>
       <div id="castGrid" class="flex gap-4 overflow-x-auto no-scrollbar pb-2 justify-start sm:justify-center"></div>
@@ -197,7 +214,7 @@
     let currentTab = 'home';
     let catalogPage = 1;
     let activeDetail = null;
-    let prefetchedStream = null; // Background prefetched stream JSON
+    let prefetchedStream = null;
     let fallbackUrls = [];
     let fallbackIndex = 0;
     let hlsInstance = null;
@@ -350,7 +367,7 @@
       }
     }
 
-    // Search
+    // Search & Autocomplete
     const searchInput = document.getElementById('searchInput');
     const suggestBox = document.getElementById('suggestDropdown');
 
@@ -420,6 +437,7 @@
       document.getElementById('detailHeroWrap').classList.remove('hidden');
       document.getElementById('playerContainer').classList.add('hidden');
       document.getElementById('detailInfoBlock').classList.add('-mt-20');
+      document.getElementById('detailInfoBlock').classList.remove('mt-5');
       window.scrollTo({ top: 0, behavior: 'instant' });
       resetPlayer();
       prefetchedStream = null;
@@ -504,7 +522,6 @@
           }).join('');
         }
 
-        // ব্যাকগ্রাউন্ডে স্ট্রিম লিংক আগেই রেডি করে রাখা (যাতে Play চাপলেই দ্রুত শুরু হয়)
         const qs = `detail_path=${encodeURIComponent(slug)}&se=${activeDetail.se}&ep=${activeDetail.ep}`;
         apiFetch(`/stream/${encodeURIComponent(sid)}?${qs}`)
           .then(sData => { prefetchedStream = { key: `${sid}|${activeDetail.se}|${activeDetail.ep}`, data: sData }; })
@@ -607,10 +624,9 @@
 
         const resSelect = document.getElementById('resSelect');
         if (activeDetail.sources.length) {
-          // ফাস্ট স্টার্ট: প্রথমে 480p বা 360p (সবচেয়ে দ্রুত লোড হয়)
           let defIdx = activeDetail.sources.findIndex(s => /480p/i.test(s.resolution));
           if (defIdx === -1) defIdx = activeDetail.sources.findIndex(s => /360p/i.test(s.resolution));
-          if (defIdx === -1) defIdx = activeDetail.sources.length - 1;
+          if (defIdx === -1) defIdx = 0;
           resSelect.innerHTML = activeDetail.sources
             .map((s, idx) => `<option value="${idx}" ${idx === defIdx ? 'selected' : ''}>${esc(s.resolution || 'Auto')}</option>`)
             .join('');
@@ -634,16 +650,17 @@
       const chosen = sources[val];
       const resLabel = chosen?.resolution || '480p';
       const qs = `detail_path=${encodeURIComponent(slug)}&se=${se}&ep=${ep}`;
+      const rawUrl = chosen?.url || direct_play_url || '';
 
       const candidates = [];
-      // ১. API-এর direct_play_url (ডক্স অনুযায়ী সবচেয়ে নির্ভরযোগ্য)
-      if (direct_play_url) {
-        candidates.push(direct_play_url.startsWith('http') ? direct_play_url : `${API_ORIGIN}${direct_play_url}`);
+      // ১. নিজস্ব Cloudflare Pages প্রক্সি (Referer হেডারসহ সবচেয়ে ফাস্ট)
+      if (rawUrl && location.protocol !== 'file:') {
+        candidates.push(`/video-proxy?url=${encodeURIComponent(rawUrl)}`);
       }
-      // ২. নির্দিষ্ট রেজোলিউশন প্রক্সি
+      // ২. API /play প্রক্সি (res প্যারামিটার ছাড়া)
+      candidates.push(`${API_BASE}/stream/${encodeURIComponent(subject_id)}/play?${qs}`);
+      // ৩. API /play প্রক্সি (রেজোলিউশনসহ)
       candidates.push(`${API_BASE}/stream/${encodeURIComponent(subject_id)}/play?${qs}&res=${encodeURIComponent(resLabel)}`);
-      // ৩. ডাইরেক্ট CDN সোর্স (শুধু প্রয়োজন হলে)
-      if (chosen?.url) candidates.push(chosen.url);
 
       fallbackUrls = [...new Set(candidates)];
       fallbackIndex = 0;
@@ -661,7 +678,7 @@
       if (hlsInstance) { hlsInstance.destroy(); hlsInstance = null; }
 
       if (fallbackIndex >= fallbackUrls.length) {
-        setPlayerStatus('ভিডিও CDN সার্ভার থেকে 429 (Too Many Requests) রেট-লিমিট আসছে। নিচের Retry চাপুন অথবা কিছুক্ষণ পর চেষ্টা করুন।', true);
+        setPlayerStatus('ভিডিও চালানো যায়নি (CDN সার্ভার রেট-লিমিট/429)। নিচের Retry চাপুন অথবা কিছুক্ষণ পর চেষ্টা করুন।', true);
         return;
       }
 
@@ -693,7 +710,7 @@
 
     function downloadSpecificEpisode(season, episode) {
       if (!activeDetail) return;
-      const url = `${API_BASE}/stream/${encodeURIComponent(activeDetail.subject_id)}/play?detail_path=${encodeURIComponent(activeDetail.slug)}&se=${season}&ep=${episode}&res=480p`;
+      const url = `${API_BASE}/stream/${encodeURIComponent(activeDetail.subject_id)}/play?detail_path=${encodeURIComponent(activeDetail.slug)}&se=${season}&ep=${episode}`;
       window.open(url, '_blank');
     }
 
