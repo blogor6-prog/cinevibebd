@@ -119,17 +119,21 @@
     <div id="playerContainer" class="hidden max-w-4xl mx-auto pt-16 px-0 sm:px-4">
       <div class="relative bg-black aspect-video w-full sm:rounded-2xl overflow-hidden border-y sm:border border-white/15 shadow-2xl">
         <video id="videoPlayer" class="w-full h-full" controls playsinline autoplay preload="auto"></video>
-        <div id="playerOverlay" class="hidden absolute inset-0 bg-black/80 flex flex-col items-center justify-center text-center p-6 gap-3">
-          <p id="playerStatus" class="text-sm text-zinc-200 max-w-md"></p>
-          <button id="retryStreamBtn" onclick="retryStreamNow()" class="hidden px-4 py-2 rounded-full bg-white text-black text-xs font-bold hover:bg-zinc-200 transition">↻ Retry Stream</button>
+        <div id="playerOverlay" class="hidden absolute inset-0 bg-black/85 flex flex-col items-center justify-center text-center p-6 gap-3">
+          <p id="playerStatus" class="text-sm text-zinc-200 max-w-md leading-relaxed"></p>
+          <button id="retryStreamBtn" onclick="retryStreamNow()" class="hidden px-5 py-2 rounded-full bg-white text-black text-xs font-bold hover:bg-zinc-200 transition">↻ Retry Stream</button>
         </div>
       </div>
 
       <!-- Audio, Quality, Switch Source, Subtitles -->
       <div class="px-4 py-3 flex flex-wrap items-center justify-between gap-2 bg-zinc-950 border-b border-white/10">
         <div class="flex flex-wrap items-center gap-2">
-          <select id="dubSelect" onchange="onDubChange()" class="bg-zinc-900 border border-white/15 rounded-full px-3 py-1.5 text-xs text-white"></select>
-          <select id="resSelect" onchange="onResolutionChange()" class="bg-zinc-900 border border-white/15 rounded-full px-3 py-1.5 text-xs text-white"></select>
+          <select id="dubSelect" onchange="onDubChange()" class="bg-zinc-900 border border-white/15 rounded-full px-3 py-1.5 text-xs text-white">
+            <option value="">Original Audio</option>
+          </select>
+          <select id="resSelect" onchange="onResolutionChange()" class="bg-zinc-900 border border-white/15 rounded-full px-3 py-1.5 text-xs text-white">
+            <option value="proxy">Auto</option>
+          </select>
           <button onclick="manualNextSource()" class="px-3 py-1.5 rounded-full bg-zinc-900 border border-white/15 hover:bg-white hover:text-black text-xs font-medium transition">↻ Switch Source</button>
         </div>
         <select id="captionSelect" onchange="onCaptionChange()" class="bg-zinc-900 border border-white/15 rounded-full px-3 py-1.5 text-xs text-white">
@@ -247,6 +251,7 @@
       const title = esc(getTitle(item));
       const poster = esc(getPoster(item));
       const rating = item.rating ? `<span class="px-1.5 py-0.5 rounded-md bg-black/75 border border-white/15 text-amber-400 font-bold text-[10px]">★ ${esc(item.rating)}</span>` : '';
+      const noStreamBadge = item.has_resource === false ? `<span class="px-1.5 py-0.5 rounded-md bg-rose-600/90 text-white font-semibold text-[9px]">No Stream</span>` : '';
       const year = item.year ? `<span>${esc(item.year)}</span>` : '';
       const slug = esc(getSlug(item));
       const sid = esc(getSid(item));
@@ -255,7 +260,7 @@
           <div class="relative aspect-[2/3] rounded-2xl overflow-hidden bg-zinc-900 border border-white/10">
             ${poster ? `<img src="${poster}" alt="${title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />`
                      : `<div class="w-full h-full flex items-center justify-center text-xs text-zinc-600">No Poster</div>`}
-            <div class="absolute top-2 left-2">${rating}</div>
+            <div class="absolute top-2 left-2 flex flex-col gap-1">${rating}${noStreamBadge}</div>
           </div>
           <div>
             <h4 class="text-xs sm:text-sm font-semibold text-white truncate">${title}</h4>
@@ -299,7 +304,9 @@
           const data = await apiFetch('/home');
           const sections = data.sections || [];
           const bannerSec = sections.find(s => /banner/i.test(s.section)) || sections[0];
-          const featured = bannerSec?.items?.find(i => getSlug(i)) || bannerSec?.items?.[0];
+          const featured = bannerSec?.items?.find(i => getSlug(i) && i.has_resource !== false)
+                        || bannerSec?.items?.find(i => getSlug(i))
+                        || bannerSec?.items?.[0];
 
           if (featured && getSlug(featured)) {
             hero.classList.remove('hidden');
@@ -428,7 +435,7 @@
       }
     }
 
-    // Detail Page + Background Stream Prefetch
+    // Detail Page + Smart Stream Prefetch
     async function openDetail(slug, fallbackId = '') {
       if (!slug) return;
       document.getElementById('mainHeader').classList.add('hidden');
@@ -447,6 +454,7 @@
       document.getElementById('detailDesc').textContent = '';
       document.getElementById('episodeSection').classList.add('hidden');
       document.getElementById('castSection').classList.add('hidden');
+      document.getElementById('resSelect').innerHTML = '<option value="proxy">Auto</option>';
 
       try {
         const res = await apiFetch(`/detail/${encodeURIComponent(slug)}`);
@@ -454,7 +462,7 @@
         const subject = data.subject || {};
         const sid = subject.subjectId || subject.subject_id || fallbackId;
         const poster = subject.cover?.url || subject.poster_url || '';
-        const seasons = data.resource?.seasons || [];
+        const seasons = data.resource?.seasons || data.seasons || [];
         const isSeries = seasons.length > 0 || subject.subjectType === 2;
 
         document.getElementById('detailBackdrop').src = poster;
@@ -472,6 +480,9 @@
           country ? `<span>${esc(country)}</span>` : '',
         ].filter(Boolean).join('');
 
+        const initSe = seasons.length > 0 ? (seasons[0]?.se ?? seasons[0]?.season ?? 1) : 0;
+        const initEp = seasons.length > 0 ? 1 : 0;
+
         activeDetail = {
           slug,
           subject_id: sid,
@@ -480,10 +491,12 @@
           rating: subject.imdbRatingValue || '',
           year,
           genre: subject.genre || '',
-          se: isSeries ? (seasons[0]?.se ?? seasons[0]?.season ?? 1) : 0,
-          ep: isSeries ? 1 : 0,
+          se: initSe,
+          ep: initEp,
           seasons,
+          isSeries,
           sources: [],
+          hls: [],
           direct_play_url: ''
         };
 
@@ -500,7 +513,7 @@
           renderEpisodes();
         }
 
-        const stars = data.stars || [];
+        const stars = data.stars || subject.stars || [];
         if (stars.length > 0) {
           document.getElementById('castSection').classList.remove('hidden');
           document.getElementById('castGrid').innerHTML = stars.slice(0, 15).map(st => {
@@ -522,14 +535,38 @@
           }).join('');
         }
 
-        const qs = `detail_path=${encodeURIComponent(slug)}&se=${activeDetail.se}&ep=${activeDetail.ep}`;
-        apiFetch(`/stream/${encodeURIComponent(sid)}?${qs}`)
-          .then(sData => { prefetchedStream = { key: `${sid}|${activeDetail.se}|${activeDetail.ep}`, data: sData }; })
+        // Background prefetch
+        fetchStreamSmart(sid, slug, initSe, initEp, isSeries)
+          .then(sData => { prefetchedStream = { key: `${sid}|${initSe}|${initEp}`, data: sData }; })
           .catch(() => {});
       } catch (err) {
         document.getElementById('detailTitle').textContent = 'Error loading title';
         document.getElementById('detailDesc').textContent = err.message;
       }
+    }
+
+    // Smart Fetch: যদি se/ep-তে না পাওয়া যায় তবে বিকল্প (0,0 বা 1,1) চেক করে
+    async function fetchStreamSmart(sid, slug, se, ep, isSeries) {
+      const qs1 = `detail_path=${encodeURIComponent(slug)}&se=${se}&ep=${ep}`;
+      let data = await apiFetch(`/stream/${encodeURIComponent(sid)}?${qs1}`);
+      const hasAny = (d) => d && (d.has_resource !== false || d.sources?.length || d.hls?.length || d.direct_play_url);
+
+      if (!hasAny(data)) {
+        const altSe = se === 0 ? 1 : 0;
+        const altEp = ep === 0 ? 1 : 0;
+        if (isSeries || se !== altSe) {
+          const qs2 = `detail_path=${encodeURIComponent(slug)}&se=${altSe}&ep=${altEp}`;
+          const altData = await apiFetch(`/stream/${encodeURIComponent(sid)}?${qs2}`).catch(() => null);
+          if (hasAny(altData)) {
+            if (activeDetail && activeDetail.subject_id === sid) {
+              activeDetail.se = altSe;
+              activeDetail.ep = altEp;
+            }
+            return altData;
+          }
+        }
+      }
+      return data;
     }
 
     function renderSeasonPills() {
@@ -600,7 +637,7 @@
 
     async function loadStream() {
       if (!activeDetail) return;
-      const { subject_id, slug, se, ep } = activeDetail;
+      const { subject_id, slug, se, ep, isSeries } = activeDetail;
       resetPlayer();
       setPlayerStatus('Starting fast stream...');
 
@@ -610,19 +647,22 @@
         if (prefetchedStream && prefetchedStream.key === key) {
           data = prefetchedStream.data;
         } else {
-          const qs = `detail_path=${encodeURIComponent(slug)}&se=${se}&ep=${ep}`;
-          data = await apiFetch(`/stream/${encodeURIComponent(subject_id)}?${qs}`);
+          data = await fetchStreamSmart(subject_id, slug, se, ep, isSeries);
         }
 
-        if (data.has_resource === false && (!data.sources || !data.sources.length)) {
-          setPlayerStatus('এই টাইটেলের কোনো স্ট্রিম API-তে পাওয়া যায়নি (has_resource: false)।', true);
+        const hasSources = (data.sources && data.sources.length > 0) || (data.hls && data.hls.length > 0) || !!data.direct_play_url;
+        const resSelect = document.getElementById('resSelect');
+
+        if (data.has_resource === false && !hasSources) {
+          resSelect.innerHTML = '<option value="none">No Stream</option>';
+          setPlayerStatus('এই টাইটেলটি এখনো স্ট্রিমিংয়ের জন্য API-তে আসেনি (has_resource: false)। অনুগ্রহ করে অন্য মুভি/সিরিজ চালিয়ে দেখুন (যেমন: Avatar, Inception বা Panchayat)।', true);
           return;
         }
 
         activeDetail.sources = data.sources || [];
+        activeDetail.hls = data.hls || [];
         activeDetail.direct_play_url = data.direct_play_url || '';
 
-        const resSelect = document.getElementById('resSelect');
         if (activeDetail.sources.length) {
           let defIdx = activeDetail.sources.findIndex(s => /480p/i.test(s.resolution));
           if (defIdx === -1) defIdx = activeDetail.sources.findIndex(s => /360p/i.test(s.resolution));
@@ -637,6 +677,7 @@
         playSelectedResolution();
         loadCaptions();
       } catch (err) {
+        document.getElementById('resSelect').innerHTML = '<option value="proxy">Auto</option>';
         setPlayerStatus(`Stream Error: ${err.message}`, true);
       }
     }
@@ -645,21 +686,18 @@
 
     function playSelectedResolution() {
       if (!activeDetail) return;
-      const { subject_id, slug, se, ep, sources, direct_play_url } = activeDetail;
+      const { subject_id, slug, se, ep, sources, hls, direct_play_url } = activeDetail;
       const val = document.getElementById('resSelect').value;
       const chosen = sources[val];
       const resLabel = chosen?.resolution || '480p';
       const qs = `detail_path=${encodeURIComponent(slug)}&se=${se}&ep=${ep}`;
-      const rawUrl = chosen?.url || direct_play_url || '';
+      const rawUrl = chosen?.url || direct_play_url || hls[0]?.url || '';
 
       const candidates = [];
-      // ১. নিজস্ব Cloudflare Pages প্রক্সি (Referer হেডারসহ সবচেয়ে ফাস্ট)
       if (rawUrl && location.protocol !== 'file:') {
         candidates.push(`/video-proxy?url=${encodeURIComponent(rawUrl)}`);
       }
-      // ২. API /play প্রক্সি (res প্যারামিটার ছাড়া)
       candidates.push(`${API_BASE}/stream/${encodeURIComponent(subject_id)}/play?${qs}`);
-      // ৩. API /play প্রক্সি (রেজোলিউশনসহ)
       candidates.push(`${API_BASE}/stream/${encodeURIComponent(subject_id)}/play?${qs}&res=${encodeURIComponent(resLabel)}`);
 
       fallbackUrls = [...new Set(candidates)];
@@ -678,7 +716,7 @@
       if (hlsInstance) { hlsInstance.destroy(); hlsInstance = null; }
 
       if (fallbackIndex >= fallbackUrls.length) {
-        setPlayerStatus('ভিডিও চালানো যায়নি (CDN সার্ভার রেট-লিমিট/429)। নিচের Retry চাপুন অথবা কিছুক্ষণ পর চেষ্টা করুন।', true);
+        setPlayerStatus('ভিডিও CDN সার্ভার থেকে রেট-লিমিট/429 আসছে। নিচের Retry চাপুন অথবা অন্য মুভি চেষ্টা করুন।', true);
         return;
       }
 
