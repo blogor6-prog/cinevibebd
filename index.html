@@ -3,11 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="referrer" content="no-referrer" />
   <meta name="theme-color" content="#000000" />
   <title>CinePulse — Stream Movies & Series</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script>
@@ -30,7 +28,7 @@
       -webkit-backdrop-filter: blur(22px);
     }
     .detail-fade {
-      background: linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.65) 45%, #000000 100%);
+      background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 50%, #000000 100%);
     }
   </style>
 </head>
@@ -44,11 +42,11 @@
         <span class="text-lg font-extrabold tracking-tight">CinePulse</span>
       </button>
 
-      <!-- Search Box -->
+      <!-- Live Search -->
       <div class="relative flex-1 max-w-sm" id="searchWrap">
         <div class="flex items-center bg-zinc-900/90 border border-white/10 rounded-full px-3.5 py-2 focus-within:border-white/30 transition">
           <svg class="w-4 h-4 text-zinc-400 mr-2 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-          <input id="searchInput" type="text" placeholder="Search movies, series..." class="bg-transparent w-full text-sm text-white placeholder-zinc-500 focus:outline-none" autocomplete="off" />
+          <input id="searchInput" type="text" placeholder="Search movies, series, anime..." class="bg-transparent w-full text-sm text-white placeholder-zinc-500 focus:outline-none" autocomplete="off" />
           <button id="clearSearchBtn" onclick="clearSearch()" class="hidden text-xs text-zinc-400 hover:text-white ml-1">✕</button>
         </div>
         <div id="suggestDropdown" class="hidden absolute top-12 inset-x-0 bg-zinc-900 border border-white/15 rounded-2xl shadow-2xl overflow-hidden z-50"></div>
@@ -58,7 +56,8 @@
 
   <!-- Browse View -->
   <main id="browseView" class="min-h-screen">
-    <section id="heroSection" class="relative w-full h-[55vh] min-h-[380px] max-h-[560px] overflow-hidden hidden">
+    <!-- Hero Banner -->
+    <section id="heroSection" class="relative w-full h-[56vh] min-h-[380px] max-h-[560px] overflow-hidden hidden">
       <img id="heroImg" src="" alt="" class="w-full h-full object-cover object-center" />
       <div class="absolute inset-0 detail-fade"></div>
       <div class="absolute bottom-8 inset-x-0 max-w-6xl mx-auto px-5 flex flex-col items-center text-center gap-2.5">
@@ -70,33 +69,25 @@
       </div>
     </section>
 
+    <!-- Catalog Filter Bar -->
     <section id="filterBar" class="hidden max-w-6xl mx-auto px-4 pt-6 pb-2 flex flex-wrap items-center justify-between gap-3">
       <h2 id="catalogHeading" class="text-2xl font-bold"></h2>
       <div class="flex items-center gap-2">
         <select id="sortSelect" onchange="reloadCatalog()" class="bg-zinc-900 border border-white/15 rounded-full px-4 py-2 text-xs text-white focus:outline-none">
-          <option value="foryou">For You</option>
-          <option value="hottest">Hottest</option>
-          <option value="latest">Latest</option>
-          <option value="rating">Top Rated</option>
+          <option value="popularity.desc">Popular</option>
+          <option value="vote_average.desc">Top Rated</option>
+          <option value="primary_release_date.desc">Latest</option>
         </select>
-        <select id="genreSelect" onchange="reloadCatalog()" class="bg-zinc-900 border border-white/15 rounded-full px-4 py-2 text-xs text-white focus:outline-none">
-          <option value="">All Genres</option>
-          <option value="Action">Action</option>
-          <option value="Drama">Drama</option>
-          <option value="Comedy">Comedy</option>
-          <option value="Sci-Fi">Sci-Fi</option>
-          <option value="Thriller">Thriller</option>
-          <option value="Horror">Horror</option>
-          <option value="Romance">Romance</option>
-        </select>
+        <select id="genreSelect" onchange="reloadCatalog()" class="bg-zinc-900 border border-white/15 rounded-full px-4 py-2 text-xs text-white focus:outline-none"></select>
       </div>
     </section>
 
     <div id="dynamicView" class="max-w-6xl mx-auto px-4 py-6 space-y-9"></div>
   </main>
 
-  <!-- Full-Page Detail View -->
+  <!-- Full-Page Movie / Series Detail View -->
   <section id="detailPage" class="hidden min-h-screen bg-black pb-32">
+    <!-- Top Floating Back & Search Buttons -->
     <div class="fixed top-0 inset-x-0 z-40 px-4 pt-3 pb-2 flex items-center justify-between pointer-events-none max-w-4xl mx-auto">
       <button onclick="closeDetailPage()" class="pointer-events-auto w-10 h-10 rounded-full bg-black/60 backdrop-blur-md border border-white/15 flex items-center justify-center text-white hover:bg-white hover:text-black transition">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
@@ -106,36 +97,36 @@
       </button>
     </div>
 
+    <!-- Backdrop Poster -->
     <div id="detailHeroWrap" class="relative w-full h-[54vh] min-h-[360px] max-h-[520px] overflow-hidden">
-      <img id="detailBackdrop" src="" alt="" class="w-full h-full object-cover object-center opacity-75" />
+      <img id="detailBackdrop" src="" alt="" class="w-full h-full object-cover object-center opacity-80" />
       <div class="absolute inset-0 detail-fade"></div>
     </div>
 
+    <!-- Multi-Server Embed Video Player -->
     <div id="playerContainer" class="hidden max-w-4xl mx-auto pt-16 px-0 sm:px-4">
       <div class="relative bg-black aspect-video w-full sm:rounded-2xl overflow-hidden border-y sm:border border-white/15 shadow-2xl">
-        <video id="videoPlayer" class="w-full h-full" controls playsinline autoplay preload="auto"></video>
-        <div id="playerOverlay" class="hidden absolute inset-0 bg-black/85 flex flex-col items-center justify-center text-center p-6 gap-3">
-          <p id="playerStatus" class="text-sm text-zinc-200 max-w-md leading-relaxed"></p>
-          <button id="retryStreamBtn" onclick="retryStreamNow()" class="hidden px-5 py-2 rounded-full bg-white text-black text-xs font-bold hover:bg-zinc-200 transition">↻ Retry Stream</button>
-        </div>
+        <iframe
+          id="embedPlayer"
+          class="w-full h-full border-0"
+          src=""
+          allowfullscreen
+          allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+          referrerpolicy="origin"
+        ></iframe>
       </div>
 
-      <div class="px-4 py-3 flex flex-wrap items-center justify-between gap-2 bg-zinc-950 border-b border-white/10">
-        <div class="flex flex-wrap items-center gap-2">
-          <select id="dubSelect" onchange="onDubChange()" class="bg-zinc-900 border border-white/15 rounded-full px-3 py-1.5 text-xs text-white">
-            <option value="">Original Audio</option>
-          </select>
-          <select id="resSelect" onchange="onResolutionChange()" class="bg-zinc-900 border border-white/15 rounded-full px-3 py-1.5 text-xs text-white">
-            <option value="0">Auto</option>
-          </select>
-          <button onclick="manualNextSource()" class="px-3 py-1.5 rounded-full bg-zinc-900 border border-white/15 hover:bg-white hover:text-black text-xs font-medium transition">↻ Switch Source</button>
+      <!-- Server Switcher Bar -->
+      <div class="px-4 py-3 bg-zinc-950 border-b border-white/10 space-y-2">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[11px] text-zinc-400 font-medium">কোনো সার্ভার না চললে অন্য সার্ভার সিলেক্ট করুন:</span>
+          <span id="nowPlayingLabel" class="text-[11px] text-zinc-300 font-semibold truncate"></span>
         </div>
-        <select id="captionSelect" onchange="onCaptionChange()" class="bg-zinc-900 border border-white/15 rounded-full px-3 py-1.5 text-xs text-white">
-          <option value="">Subtitles: Off</option>
-        </select>
+        <div id="serverButtons" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
       </div>
     </div>
 
+    <!-- Centered Info & Action Pill Buttons -->
     <div class="max-w-xl mx-auto px-5 -mt-20 relative z-10 text-center space-y-4" id="detailInfoBlock">
       <h1 id="detailTitle" class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">Loading...</h1>
       <div id="detailMeta" class="flex flex-wrap items-center justify-center gap-2.5 text-xs sm:text-sm text-zinc-300"></div>
@@ -147,9 +138,9 @@
           <span>Play</span>
         </button>
 
-        <button onclick="downloadCurrentStream()" class="w-full py-3.5 rounded-full bg-zinc-900/90 border border-white/15 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:bg-zinc-800 transition active:scale-[0.98]">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
-          <span>Download</span>
+        <button id="trailerBtn" onclick="playTrailer()" class="hidden w-full py-3.5 rounded-full bg-zinc-900/90 border border-white/15 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:bg-zinc-800 transition active:scale-[0.98]">
+          <span>🎬</span>
+          <span>Watch Trailer</span>
         </button>
 
         <button id="watchlistBtn" onclick="toggleWatchlist()" class="w-full py-3.5 rounded-full bg-zinc-900/90 border border-white/15 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:bg-zinc-800 transition active:scale-[0.98]">
@@ -164,6 +155,7 @@
       </div>
     </div>
 
+    <!-- Episodes Section -->
     <div id="episodeSection" class="hidden max-w-2xl mx-auto px-4 mt-10 space-y-5">
       <h2 class="text-xl font-bold text-center">Episodes</h2>
       <div class="flex justify-center">
@@ -172,6 +164,7 @@
       <div id="episodeGrid" class="grid grid-cols-2 gap-3"></div>
     </div>
 
+    <!-- Top Cast Section (Real Actor Photo + Name) -->
     <div id="castSection" class="hidden max-w-4xl mx-auto px-4 mt-12 space-y-5">
       <h2 class="text-xl font-bold text-center">Top Cast</h2>
       <div id="castGrid" class="flex gap-4 overflow-x-auto no-scrollbar pb-2 justify-start sm:justify-center"></div>
@@ -203,43 +196,89 @@
   </nav>
 
   <script>
-    const API_ORIGIN = 'https://cpapi.devzar.dpdns.org';
-    const API_BASE = `${API_ORIGIN}/api/public/v1`;
-    const EXTERNAL_VIDEO_PROXY = 'https://cinevibebd-proxy.onrender.com/video-proxy?url=';
+    const TMDB_KEY = '29927e665cf4417568b505535dadb67b';
+    const TMDB_BASE = 'https://api.themoviedb.org/3';
+    const IMG_SM = 'https://image.tmdb.org/t/p/w342';
+    const IMG_LG = 'https://image.tmdb.org/t/p/w1280';
+    const IMG_CAST = 'https://image.tmdb.org/t/p/w185';
+
+    const MOVIE_GENRES = [
+      { id: '', name: 'All Genres' },
+      { id: '28', name: 'Action' },
+      { id: '35', name: 'Comedy' },
+      { id: '18', name: 'Drama' },
+      { id: '27', name: 'Horror' },
+      { id: '878', name: 'Sci-Fi' },
+      { id: '53', name: 'Thriller' },
+      { id: '10749', name: 'Romance' },
+      { id: '16', name: 'Animation' },
+    ];
+
+    const TV_GENRES = [
+      { id: '', name: 'All Genres' },
+      { id: '10759', name: 'Action & Adventure' },
+      { id: '35', name: 'Comedy' },
+      { id: '18', name: 'Drama' },
+      { id: '10765', name: 'Sci-Fi & Fantasy' },
+      { id: '80', name: 'Crime' },
+      { id: '9648', name: 'Mystery' },
+      { id: '16', name: 'Animation' },
+    ];
+
+    // ৫টি ফ্রি ভিডিও সার্ভার
+    const SERVERS = [
+      {
+        name: 'Server 1 (VidSrc)',
+        url: (type, id, se, ep) => type === 'tv'
+          ? `https://vidsrc.cc/v2/embed/tv/${id}/${se}/${ep}`
+          : `https://vidsrc.cc/v2/embed/movie/${id}`
+      },
+      {
+        name: 'Server 2 (VidLink)',
+        url: (type, id, se, ep) => type === 'tv'
+          ? `https://vidlink.pro/tv/${id}/${se}/${ep}`
+          : `https://vidlink.pro/movie/${id}`
+      },
+      {
+        name: 'Server 3 (VidSrc XYZ)',
+        url: (type, id, se, ep) => type === 'tv'
+          ? `https://vidsrc.xyz/embed/tv?tmdb=${id}&season=${se}&episode=${ep}`
+          : `https://vidsrc.xyz/embed/movie?tmdb=${id}`
+      },
+      {
+        name: 'Server 4 (2Embed)',
+        url: (type, id, se, ep) => type === 'tv'
+          ? `https://www.2embed.cc/embedtv/${id}&s=${se}&e=${ep}`
+          : `https://www.2embed.cc/embed/${id}`
+      },
+      {
+        name: 'Server 5 (MoviesAPI)',
+        url: (type, id, se, ep) => type === 'tv'
+          ? `https://moviesapi.club/tv/${id}-${se}-${ep}`
+          : `https://moviesapi.club/movie/${id}`
+      }
+    ];
 
     let currentTab = 'home';
     let catalogPage = 1;
     let activeDetail = null;
-    let prefetchedStream = null;
-    let fallbackUrls = [];
-    let fallbackIndex = 0;
-    let diagErrors = [];
-    let hlsInstance = null;
-    let activeVttBlobUrl = null;
+    let activeServerIndex = 0;
     let searchTimer = null;
 
     const esc = (str) => String(str ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-    const getSlug = (i) => i?.slug || i?.detail_path || i?.detailPath || '';
-    const getSid = (i) => i?.subject_id || i?.subjectId || '';
-    const getPoster = (i) => i?.poster_url || i?.cover?.url || i?.poster || '';
-    const getTitle = (i) => i?.name || i?.title || i?.base_title || 'Untitled';
 
-    function buildProxyUrl(proxyBase, rawUrl) {
-      if (!proxyBase) return '';
-      if (proxyBase.includes('url=')) return `${proxyBase}${encodeURIComponent(rawUrl)}`;
-      const sep = proxyBase.includes('?') ? '&' : '?';
-      return `${proxyBase}${sep}url=${encodeURIComponent(rawUrl)}`;
+    async function tmdbFetch(path, params = {}) {
+      const url = new URL(`${TMDB_BASE}${path}`);
+      url.searchParams.set('api_key', TMDB_KEY);
+      url.searchParams.set('language', 'en-US');
+      Object.entries(params).forEach(([k, v]) => { if (v !== '' && v !== undefined) url.searchParams.set(k, v); });
+      const res = await fetch(url.toString());
+      if (!res.ok) throw new Error(`TMDB HTTP ${res.status}`);
+      return res.json();
     }
 
-    function getWatchlist() { try { return JSON.parse(localStorage.getItem('cp_watchlist') || '[]'); } catch { return []; } }
-    function saveWatchlist(list) { localStorage.setItem('cp_watchlist', JSON.stringify(list)); }
-
-    async function apiFetch(path) {
-      const res = await fetch(`${API_BASE}${path}`);
-      const json = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(json.error || `HTTP ${res.status}`);
-      return json;
-    }
+    function getWatchlist() { try { return JSON.parse(localStorage.getItem('cp_tmdb_watchlist') || '[]'); } catch { return []; } }
+    function saveWatchlist(list) { localStorage.setItem('cp_tmdb_watchlist', JSON.stringify(list)); }
 
     function skeletonGrid(count = 12) {
       return `<div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-3.5">
@@ -247,24 +286,27 @@
       </div>`;
     }
 
+    function normalizeType(item) {
+      if (item.media_type === 'tv' || item.media_type === 'movie') return item.media_type;
+      return item.first_air_date ? 'tv' : 'movie';
+    }
+
     function cardHTML(item) {
-      const title = esc(getTitle(item));
-      const poster = esc(getPoster(item));
-      const rating = item.rating ? `<span class="px-1.5 py-0.5 rounded-md bg-black/75 border border-white/15 text-amber-400 font-bold text-[10px]">★ ${esc(item.rating)}</span>` : '';
-      const noStreamBadge = item.has_resource === false ? `<span class="px-1.5 py-0.5 rounded-md bg-rose-600/90 text-white font-semibold text-[9px]">No Stream</span>` : '';
-      const year = item.year ? `<span>${esc(item.year)}</span>` : '';
-      const slug = esc(getSlug(item));
-      const sid = esc(getSid(item));
+      const type = normalizeType(item);
+      const title = esc(item.title || item.name || 'Untitled');
+      const poster = item.poster_path ? `${IMG_SM}${item.poster_path}` : '';
+      const rating = item.vote_average ? `<span class="px-1.5 py-0.5 rounded-md bg-black/75 border border-white/15 text-amber-400 font-bold text-[10px]">★ ${Number(item.vote_average).toFixed(1)}</span>` : '';
+      const year = (item.release_date || item.first_air_date || '').slice(0, 4);
       return `
-        <div onclick="openDetail('${slug}', '${sid}')" class="group cursor-pointer flex flex-col gap-2 shrink-0">
+        <div onclick="openDetail('${type}', ${item.id})" class="group cursor-pointer flex flex-col gap-2 shrink-0">
           <div class="relative aspect-[2/3] rounded-2xl overflow-hidden bg-zinc-900 border border-white/10">
             ${poster ? `<img src="${poster}" alt="${title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />`
                      : `<div class="w-full h-full flex items-center justify-center text-xs text-zinc-600">No Poster</div>`}
-            <div class="absolute top-2 left-2 flex flex-col gap-1">${rating}${noStreamBadge}</div>
+            <div class="absolute top-2 left-2">${rating}</div>
           </div>
           <div>
             <h4 class="text-xs sm:text-sm font-semibold text-white truncate">${title}</h4>
-            <p class="text-[11px] text-zinc-400 flex items-center gap-1.5">${year} ${item.genre ? `<span class="truncate">· ${esc(item.genre.split(',')[0])}</span>` : ''}</p>
+            <p class="text-[11px] text-zinc-400">${year || ''} · ${type === 'tv' ? 'Series' : 'Movie'}</p>
           </div>
         </div>
       `;
@@ -292,7 +334,7 @@
         view.innerHTML = `
           <h2 class="text-2xl font-bold">My Watchlist (${list.length})</h2>
           ${list.length ? `<div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-4">${list.map(cardHTML).join('')}</div>`
-                        : `<div class="text-center py-20 text-zinc-500 text-sm">আপনার Watchlist ফাঁকা।</div>`}
+                        : `<div class="text-center py-20 text-zinc-500 text-sm">আপনার Watchlist ফাঁকা। যেকোনো মুভি/সিরিজে "+ Add to Watchlist" চাপুন।</div>`}
         `;
         return;
       }
@@ -301,46 +343,63 @@
         filterBar.classList.add('hidden');
         view.innerHTML = skeletonGrid(12);
         try {
-          const data = await apiFetch('/home');
-          const sections = data.sections || [];
-          const bannerSec = sections.find(s => /banner/i.test(s.section)) || sections[0];
-          const featured = bannerSec?.items?.find(i => getSlug(i) && i.has_resource !== false)
-                        || bannerSec?.items?.find(i => getSlug(i))
-                        || bannerSec?.items?.[0];
+          const [trending, popMovies, topSeries, anime, hindi] = await Promise.all([
+            tmdbFetch('/trending/all/day'),
+            tmdbFetch('/movie/popular'),
+            tmdbFetch('/tv/top_rated'),
+            tmdbFetch('/discover/tv', { with_genres: '16', with_original_language: 'ja', sort_by: 'popularity.desc' }),
+            tmdbFetch('/discover/movie', { with_original_language: 'hi', sort_by: 'popularity.desc' }),
+          ]);
 
-          if (featured && getSlug(featured)) {
+          const featured = (trending.results || []).find(i => i.backdrop_path && (i.media_type === 'movie' || i.media_type === 'tv'));
+          if (featured) {
             hero.classList.remove('hidden');
-            document.getElementById('heroImg').src = getPoster(featured);
-            document.getElementById('heroTitle').textContent = getTitle(featured);
+            document.getElementById('heroImg').src = `${IMG_LG}${featured.backdrop_path}`;
+            document.getElementById('heroTitle').textContent = featured.title || featured.name;
+            const fYear = (featured.release_date || featured.first_air_date || '').slice(0, 4);
             document.getElementById('heroMeta').innerHTML = `
-              ${featured.rating ? `<span class="px-2 py-0.5 rounded-full bg-white/10 border border-white/15">★ ${esc(featured.rating)}</span>` : ''}
-              ${featured.year ? `<span>${esc(featured.year)}</span>` : ''}
-              ${featured.genre ? `<span>${esc(featured.genre)}</span>` : ''}
+              <span class="px-2.5 py-0.5 rounded-full bg-white/10 border border-white/15">★ ${Number(featured.vote_average || 0).toFixed(1)}</span>
+              ${fYear ? `<span>${fYear}</span>` : ''}
+              <span>${featured.media_type === 'tv' ? 'Series' : 'Movie'}</span>
             `;
-            document.getElementById('heroPlayBtn').onclick = () => openDetail(getSlug(featured), getSid(featured));
+            document.getElementById('heroPlayBtn').onclick = () => openDetail(featured.media_type, featured.id);
           } else {
             hero.classList.add('hidden');
           }
 
-          view.innerHTML = sections
-            .filter(s => s.items?.length)
-            .map(sec => `
-              <section class="space-y-3">
-                <h2 class="text-lg sm:text-xl font-bold tracking-tight">${esc(sec.section)}</h2>
-                <div class="flex gap-3.5 overflow-x-auto no-scrollbar pb-2">
-                  ${sec.items.map(i => `<div class="w-32 sm:w-40 shrink-0">${cardHTML(i)}</div>`).join('')}
-                </div>
-              </section>
-            `).join('');
+          const rows = [
+            { title: 'Trending Today', items: (trending.results || []).filter(i => i.media_type !== 'person') },
+            { title: 'Popular Movies', items: (popMovies.results || []).map(i => ({ ...i, media_type: 'movie' })) },
+            { title: 'Top Rated Series', items: (topSeries.results || []).map(i => ({ ...i, media_type: 'tv' })) },
+            { title: 'Popular Anime', items: (anime.results || []).map(i => ({ ...i, media_type: 'tv' })) },
+            { title: 'Bollywood & Hindi Hits', items: (hindi.results || []).map(i => ({ ...i, media_type: 'movie' })) },
+          ];
+
+          view.innerHTML = rows.map(r => `
+            <section class="space-y-3">
+              <h2 class="text-lg sm:text-xl font-bold tracking-tight">${esc(r.title)}</h2>
+              <div class="flex gap-3.5 overflow-x-auto no-scrollbar pb-2">
+                ${r.items.map(i => `<div class="w-32 sm:w-40 shrink-0">${cardHTML(i)}</div>`).join('')}
+              </div>
+            </section>
+          `).join('');
         } catch (err) {
-          view.innerHTML = `<p class="text-rose-400 text-center py-10">Home লোড হয়নি (${esc(err.message)})</p>`;
+          view.innerHTML = `<p class="text-rose-400 text-center py-10">TMDB Error: ${esc(err.message)}</p>`;
         }
       } else {
         hero.classList.add('hidden');
         filterBar.classList.remove('hidden');
         document.getElementById('catalogHeading').textContent =
-          tab === 'movies' ? 'Movies' : tab === 'tv-series' ? 'TV Series' : 'Animation & Anime';
-        document.getElementById('genreSelect').classList.toggle('hidden', tab === 'animation');
+          tab === 'movies' ? 'Movies' : tab === 'tv-series' ? 'TV Series' : 'Anime';
+
+        const genreSel = document.getElementById('genreSelect');
+        if (tab === 'animation') {
+          genreSel.classList.add('hidden');
+        } else {
+          genreSel.classList.remove('hidden');
+          const gList = tab === 'movies' ? MOVIE_GENRES : TV_GENRES;
+          genreSel.innerHTML = gList.map(g => `<option value="${g.id}">${esc(g.name)}</option>`).join('');
+        }
         await loadCatalog(false);
       }
     }
@@ -350,14 +409,29 @@
     async function loadCatalog(append = false) {
       const view = document.getElementById('dynamicView');
       if (!append) view.innerHTML = skeletonGrid(18);
-      const sort = document.getElementById('sortSelect').value;
+      let sort = document.getElementById('sortSelect').value;
       const genre = currentTab !== 'animation' ? document.getElementById('genreSelect').value : '';
-      const params = new URLSearchParams({ page: catalogPage, sort });
-      if (genre) params.set('genre', genre);
+
+      let endpoint = '/discover/movie';
+      const params = { page: catalogPage, sort_by: sort, 'vote_count.gte': sort === 'vote_average.desc' ? 100 : 10 };
+
+      if (currentTab === 'tv-series') {
+        endpoint = '/discover/tv';
+        if (sort === 'primary_release_date.desc') params.sort_by = 'first_air_date.desc';
+        if (genre) params.with_genres = genre;
+      } else if (currentTab === 'animation') {
+        endpoint = '/discover/tv';
+        params.with_genres = '16';
+        params.with_original_language = 'ja';
+        if (sort === 'primary_release_date.desc') params.sort_by = 'first_air_date.desc';
+      } else {
+        if (genre) params.with_genres = genre;
+      }
 
       try {
-        const data = await apiFetch(`/${currentTab}?${params.toString()}`);
-        const gridHTML = (data.items || []).map(cardHTML).join('');
+        const data = await tmdbFetch(endpoint, params);
+        const type = currentTab === 'movies' ? 'movie' : 'tv';
+        const gridHTML = (data.results || []).map(i => cardHTML({ ...i, media_type: type })).join('');
         if (!append) {
           view.innerHTML = `
             <div id="catalogGrid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-4">${gridHTML}</div>
@@ -366,7 +440,7 @@
         } else {
           document.getElementById('catalogGrid').insertAdjacentHTML('beforeend', gridHTML);
         }
-        document.getElementById('loadMoreWrap').innerHTML = data.has_more
+        document.getElementById('loadMoreWrap').innerHTML = data.page < data.total_pages
           ? `<button onclick="catalogPage++; loadCatalog(true)" class="px-6 py-2.5 rounded-full bg-zinc-900 border border-white/15 hover:bg-white hover:text-black text-sm font-semibold transition">Load More</button>`
           : '';
       } catch (err) {
@@ -374,6 +448,7 @@
       }
     }
 
+    // Live Search
     const searchInput = document.getElementById('searchInput');
     const suggestBox = document.getElementById('suggestDropdown');
 
@@ -388,12 +463,19 @@
       if (!q) { suggestBox.classList.add('hidden'); return; }
       searchTimer = setTimeout(async () => {
         try {
-          const res = await apiFetch(`/search/suggest?q=${encodeURIComponent(q)}`);
-          const list = res.suggestions || [];
+          const res = await tmdbFetch('/search/multi', { query: q });
+          const list = (res.results || []).filter(i => i.media_type === 'movie' || i.media_type === 'tv').slice(0, 7);
           if (!list.length) { suggestBox.classList.add('hidden'); return; }
-          suggestBox.innerHTML = list.map(s => `
-            <button onclick="executeSearch('${esc(s.title)}')" class="w-full text-left px-4 py-2.5 text-sm hover:bg-white/10 border-b border-white/5 last:border-0">${esc(s.title)}</button>
-          `).join('');
+          suggestBox.innerHTML = list.map(s => {
+            const title = esc(s.title || s.name);
+            const yr = (s.release_date || s.first_air_date || '').slice(0, 4);
+            return `
+              <button onclick="suggestBox.classList.add('hidden'); openDetail('${s.media_type}', ${s.id})" class="w-full text-left px-4 py-2.5 text-sm hover:bg-white/10 border-b border-white/5 last:border-0 flex items-center justify-between gap-2">
+                <span class="truncate">${title}</span>
+                <span class="text-xs text-zinc-400 shrink-0">${yr} · ${s.media_type === 'tv' ? 'Series' : 'Movie'}</span>
+              </button>
+            `;
+          }).join('');
           suggestBox.classList.remove('hidden');
         } catch {}
       }, 250);
@@ -422,10 +504,10 @@
       const view = document.getElementById('dynamicView');
       view.innerHTML = skeletonGrid(12);
       try {
-        const data = await apiFetch(`/search?q=${encodeURIComponent(query)}&per_page=28`);
-        const items = data.items || [];
+        const data = await tmdbFetch('/search/multi', { query });
+        const items = (data.results || []).filter(i => i.media_type === 'movie' || i.media_type === 'tv');
         view.innerHTML = `
-          <h2 class="text-xl font-bold">Results for "${esc(query)}" (${data.total ?? items.length})</h2>
+          <h2 class="text-xl font-bold">Results for "${esc(query)}" (${items.length})</h2>
           ${items.length ? `<div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-4">${items.map(cardHTML).join('')}</div>`
                          : `<p class="text-zinc-500 py-10">কোনো রেজাল্ট পাওয়া যায়নি।</p>`}
         `;
@@ -434,367 +516,198 @@
       }
     }
 
-    async function openDetail(slug, fallbackId = '') {
-      if (!slug) return;
+    // Detail Page
+    async function openDetail(type, id) {
       document.getElementById('mainHeader').classList.add('hidden');
       document.getElementById('browseView').classList.add('hidden');
       document.getElementById('detailPage').classList.remove('hidden');
       document.getElementById('detailHeroWrap').classList.remove('hidden');
       document.getElementById('playerContainer').classList.add('hidden');
+      document.getElementById('embedPlayer').src = '';
       document.getElementById('detailInfoBlock').classList.add('-mt-20');
       document.getElementById('detailInfoBlock').classList.remove('mt-5');
       window.scrollTo({ top: 0, behavior: 'instant' });
-      resetPlayer();
-      prefetchedStream = null;
 
       document.getElementById('detailTitle').textContent = 'Loading...';
       document.getElementById('detailMeta').innerHTML = '';
       document.getElementById('detailDesc').textContent = '';
       document.getElementById('episodeSection').classList.add('hidden');
       document.getElementById('castSection').classList.add('hidden');
-      document.getElementById('resSelect').innerHTML = '<option value="0">Auto</option>';
+      document.getElementById('trailerBtn').classList.add('hidden');
 
       try {
-        const res = await apiFetch(`/detail/${encodeURIComponent(slug)}`);
-        const data = res.data || res;
-        const subject = data.subject || {};
-        const sid = subject.subjectId || subject.subject_id || fallbackId;
-        const poster = subject.cover?.url || subject.poster_url || '';
-        const seasons = data.resource?.seasons || data.seasons || [];
-        const isSeries = seasons.length > 0 || subject.subjectType === 2;
+        const data = await tmdbFetch(`/${type}/${id}`, { append_to_response: 'credits,videos' });
+        const title = data.title || data.name || 'Untitled';
+        const backdrop = data.backdrop_path ? `${IMG_LG}${data.backdrop_path}` : (data.poster_path ? `${IMG_LG}${data.poster_path}` : '');
+        const year = (data.release_date || data.first_air_date || '').slice(0, 4);
+        const genres = (data.genres || []).slice(0, 2).map(g => g.name).join(' · ');
+        const country = (data.production_countries || [])[0]?.iso_3166_1 || (data.origin_country || [])[0] || '';
+        const seasons = (data.seasons || []).filter(s => s.season_number > 0);
+        const trailer = (data.videos?.results || []).find(v => v.site === 'YouTube' && (v.type === 'Trailer' || v.type === 'Teaser'));
 
-        document.getElementById('detailBackdrop').src = poster;
-        document.getElementById('detailTitle').textContent = subject.title || subject.name || 'Untitled';
-        document.getElementById('detailDesc').textContent = subject.description || subject.intro || '';
-
-        const year = (subject.releaseDate || '').slice(0, 4);
-        const genres = (subject.genre || '').split(',').filter(Boolean).slice(0, 2).join(' · ');
-        const country = subject.countryName || subject.country || '';
+        document.getElementById('detailBackdrop').src = backdrop;
+        document.getElementById('detailTitle').textContent = title;
+        document.getElementById('detailDesc').textContent = data.overview || '';
         document.getElementById('detailMeta').innerHTML = [
-          subject.imdbRatingValue ? `<span class="px-2.5 py-0.5 rounded-full bg-white/10 border border-white/15 font-semibold text-white">★ ${esc(subject.imdbRatingValue)}</span>` : '',
+          data.vote_average ? `<span class="px-2.5 py-0.5 rounded-full bg-white/10 border border-white/15 font-semibold text-white">★ ${Number(data.vote_average).toFixed(1)}</span>` : '',
           year ? `<span>${esc(year)}</span>` : '',
-          `<span>${isSeries ? 'Series' : 'Movie'}</span>`,
+          `<span>${type === 'tv' ? 'Series' : 'Movie'}</span>`,
           genres ? `<span>${esc(genres)}</span>` : '',
           country ? `<span>${esc(country)}</span>` : '',
         ].filter(Boolean).join('');
 
-        const initSe = seasons.length > 0 ? (seasons[0]?.se ?? seasons[0]?.season ?? 1) : 0;
-        const initEp = seasons.length > 0 ? 1 : 0;
-
         activeDetail = {
-          slug,
-          subject_id: sid,
-          title: subject.title || subject.name || 'Untitled',
-          poster_url: poster,
-          rating: subject.imdbRatingValue || '',
-          year,
-          genre: subject.genre || '',
-          se: initSe,
-          ep: initEp,
+          id,
+          type,
+          title,
+          poster_path: data.poster_path || '',
+          vote_average: data.vote_average || 0,
+          release_date: data.release_date || data.first_air_date || '',
           seasons,
-          isSeries,
-          sources: [],
-          hls: [],
-          direct_play_url: ''
+          se: seasons.length ? seasons[0].season_number : 1,
+          ep: 1,
+          trailerKey: trailer?.key || '',
         };
+
+        if (activeDetail.trailerKey) {
+          document.getElementById('trailerBtn').classList.remove('hidden');
+        }
 
         updateWatchlistButton();
 
-        const dubs = data.dubs?.length ? data.dubs : [{ title: 'Original Audio', subject_id: sid, slug }];
-        document.getElementById('dubSelect').innerHTML = dubs
-          .map(d => `<option value="${esc(d.subject_id || sid)}|${esc(d.slug || slug)}">${esc(d.title || 'Audio')}</option>`)
-          .join('');
-
-        if (seasons.length > 0) {
+        if (type === 'tv' && seasons.length > 0) {
           document.getElementById('episodeSection').classList.remove('hidden');
           renderSeasonPills();
-          renderEpisodes();
+          await loadSeasonEpisodes(activeDetail.se);
         }
 
-        const stars = data.stars || subject.stars || [];
-        if (stars.length > 0) {
+        const cast = data.credits?.cast || [];
+        if (cast.length > 0) {
           document.getElementById('castSection').classList.remove('hidden');
-          document.getElementById('castGrid').innerHTML = stars.slice(0, 15).map(st => {
-            const actorName = st.name || st.staffName || 'Actor';
-            const roleName = st.character || st.role || '';
-            const photo = st.avatarUrl || st.avatar_url || st.avatar || st.headUrl || st.img || st.photo || '';
-            const fallbackAvatar = `https://ui-avatars.com/api/?name=${encodeURIComponent(actorName)}&background=18181b&color=ffffff&size=160`;
+          document.getElementById('castGrid').innerHTML = cast.slice(0, 15).map(c => {
+            const photo = c.profile_path
+              ? `${IMG_CAST}${c.profile_path}`
+              : `https://ui-avatars.com/api/?name=${encodeURIComponent(c.name)}&background=18181b&color=ffffff&size=160`;
             return `
               <div class="w-20 sm:w-24 shrink-0 flex flex-col items-center text-center gap-2">
                 <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden bg-zinc-900 border border-white/15">
-                  <img src="${esc(photo || fallbackAvatar)}" alt="${esc(actorName)}" onerror="this.src='${fallbackAvatar}'" class="w-full h-full object-cover" loading="lazy" />
+                  <img src="${photo}" alt="${esc(c.name)}" class="w-full h-full object-cover" loading="lazy" />
                 </div>
                 <div class="w-full">
-                  <p class="text-xs font-semibold text-white truncate">${esc(actorName)}</p>
-                  ${roleName ? `<p class="text-[10px] text-zinc-400 truncate">${esc(roleName)}</p>` : ''}
+                  <p class="text-xs font-semibold text-white truncate">${esc(c.name)}</p>
+                  ${c.character ? `<p class="text-[10px] text-zinc-400 truncate">${esc(c.character)}</p>` : ''}
                 </div>
               </div>
             `;
           }).join('');
         }
-
-        fetchStreamSmart(sid, slug, initSe, initEp, isSeries)
-          .then(sData => { prefetchedStream = { key: `${sid}|${initSe}|${initEp}`, data: sData }; })
-          .catch(() => {});
       } catch (err) {
         document.getElementById('detailTitle').textContent = 'Error loading title';
         document.getElementById('detailDesc').textContent = err.message;
       }
     }
 
-    async function fetchStreamSmart(sid, slug, se, ep, isSeries) {
-      const qs1 = `detail_path=${encodeURIComponent(slug)}&se=${se}&ep=${ep}`;
-      const data = await apiFetch(`/stream/${encodeURIComponent(sid)}?${qs1}`);
-      const hasAny = (d) => d && (d.has_resource !== false || d.sources?.length || d.hls?.length || d.direct_play_url);
-
-      if (!hasAny(data)) {
-        const altSe = se === 0 ? 1 : 0;
-        const altEp = ep === 0 ? 1 : 0;
-        if (isSeries || se !== altSe) {
-          const qs2 = `detail_path=${encodeURIComponent(slug)}&se=${altSe}&ep=${altEp}`;
-          const altData = await apiFetch(`/stream/${encodeURIComponent(sid)}?${qs2}`).catch(() => null);
-          if (hasAny(altData)) {
-            if (activeDetail && activeDetail.subject_id === sid) {
-              activeDetail.se = altSe;
-              activeDetail.ep = altEp;
-            }
-            return altData;
-          }
-        }
-      }
-      return data;
-    }
-
     function renderSeasonPills() {
-      const box = document.getElementById('seasonPills');
-      box.innerHTML = activeDetail.seasons.map((s, idx) => {
-        const sNum = s.se ?? s.season ?? (idx + 1);
-        const active = activeDetail.se === sNum;
-        return `<button onclick="selectSeason(${sNum})" class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition ${active ? 'bg-white text-black' : 'text-zinc-400 hover:text-white'}">Season ${sNum}</button>`;
+      document.getElementById('seasonPills').innerHTML = activeDetail.seasons.map(s => {
+        const active = activeDetail.se === s.season_number;
+        return `<button onclick="selectSeason(${s.season_number})" class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition ${active ? 'bg-white text-black' : 'text-zinc-400 hover:text-white'}">Season ${s.season_number}</button>`;
       }).join('');
     }
 
-    function selectSeason(sNum) {
+    async function selectSeason(sNum) {
       activeDetail.se = sNum;
       activeDetail.ep = 1;
       renderSeasonPills();
-      renderEpisodes();
+      await loadSeasonEpisodes(sNum);
+    }
+
+    async function loadSeasonEpisodes(sNum) {
+      const grid = document.getElementById('episodeGrid');
+      grid.innerHTML = `<div class="col-span-2 text-center text-xs text-zinc-500 py-4">Loading episodes...</div>`;
+      try {
+        const data = await tmdbFetch(`/tv/${activeDetail.id}/season/${sNum}`);
+        const eps = data.episodes || [];
+        activeDetail.currentEpisodes = eps;
+        renderEpisodes();
+      } catch {
+        const sObj = activeDetail.seasons.find(s => s.season_number === sNum);
+        const count = sObj?.episode_count || 10;
+        activeDetail.currentEpisodes = Array.from({ length: count }, (_, i) => ({ episode_number: i + 1, name: `Season ${sNum}` }));
+        renderEpisodes();
+      }
     }
 
     function renderEpisodes() {
-      const sNum = activeDetail.se;
-      const seasonObj = activeDetail.seasons.find((s, i) => (s.se ?? s.season ?? (i + 1)) === sNum) || {};
-      const maxEp = Number(seasonObj.maxEp || seasonObj.epCount || seasonObj.episodes?.length || 10);
-      const grid = document.getElementById('episodeGrid');
-      grid.innerHTML = Array.from({ length: maxEp }, (_, i) => i + 1).map(ep => {
-        const isPlaying = activeDetail.ep === ep && !document.getElementById('playerContainer').classList.contains('hidden');
+      const eps = activeDetail.currentEpisodes || [];
+      const playerVisible = !document.getElementById('playerContainer').classList.contains('hidden');
+      document.getElementById('episodeGrid').innerHTML = eps.map(ep => {
+        const isPlaying = playerVisible && activeDetail.ep === ep.episode_number;
         return `
-          <div class="bg-zinc-900/75 border ${isPlaying ? 'border-white' : 'border-white/10'} rounded-2xl flex items-center justify-between overflow-hidden">
-            <button onclick="playEpisode(${ep})" class="flex-1 text-left px-4 py-3 hover:bg-white/5 transition">
-              <p class="text-sm font-bold text-white">Episode ${ep}</p>
-              <p class="text-[11px] text-zinc-400">Season ${sNum}</p>
-            </button>
-            <button onclick="downloadSpecificEpisode(${sNum}, ${ep})" title="Download Episode ${ep}" class="px-3.5 py-4 border-l border-white/10 text-zinc-300 hover:bg-white hover:text-black transition">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
-            </button>
-          </div>
+          <button onclick="playEpisode(${ep.episode_number})" class="bg-zinc-900/75 border ${isPlaying ? 'border-white' : 'border-white/10'} rounded-2xl px-4 py-3 text-left hover:bg-white/10 transition flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <p class="text-sm font-bold text-white">Episode ${ep.episode_number}</p>
+              <p class="text-[11px] text-zinc-400 truncate">${esc(ep.name || `Season ${activeDetail.se}`)}</p>
+            </div>
+            <span class="text-xs text-zinc-300 shrink-0">▶</span>
+          </button>
         `;
       }).join('');
     }
 
-    async function startPlayback() {
+    function renderServerButtons() {
+      document.getElementById('serverButtons').innerHTML = SERVERS.map((srv, idx) => {
+        const active = activeServerIndex === idx;
+        return `<button onclick="selectServer(${idx})" class="px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition ${active ? 'bg-white text-black' : 'bg-zinc-900 border border-white/15 text-zinc-300 hover:text-white'}">${esc(srv.name)}</button>`;
+      }).join('');
+    }
+
+    function selectServer(idx) {
+      activeServerIndex = idx;
+      renderServerButtons();
+      loadEmbedPlayer();
+    }
+
+    function startPlayback() {
       if (!activeDetail) return;
       document.getElementById('detailHeroWrap').classList.add('hidden');
       document.getElementById('playerContainer').classList.remove('hidden');
       document.getElementById('detailInfoBlock').classList.remove('-mt-20');
       document.getElementById('detailInfoBlock').classList.add('mt-5');
       window.scrollTo({ top: 0, behavior: 'smooth' });
-      if (activeDetail.seasons.length) renderEpisodes();
-      await loadStream();
+      renderServerButtons();
+      loadEmbedPlayer();
+      if (activeDetail.type === 'tv' && activeDetail.seasons.length) renderEpisodes();
     }
 
-    async function playEpisode(epNum) {
+    function playEpisode(epNum) {
       activeDetail.ep = epNum;
-      await startPlayback();
+      startPlayback();
     }
 
-    async function onDubChange() {
-      const [sid, slug] = document.getElementById('dubSelect').value.split('|');
-      activeDetail.subject_id = sid;
-      activeDetail.slug = slug;
-      prefetchedStream = null;
-      await loadStream();
-    }
-
-    function retryStreamNow() {
-      prefetchedStream = null;
-      loadStream();
-    }
-
-    async function loadStream() {
+    function loadEmbedPlayer() {
       if (!activeDetail) return;
-      const { subject_id, slug, se, ep, isSeries } = activeDetail;
-      resetPlayer();
-      setPlayerStatus('Starting stream...');
-
-      try {
-        const key = `${subject_id}|${se}|${ep}`;
-        let data;
-        if (prefetchedStream && prefetchedStream.key === key) {
-          data = prefetchedStream.data;
-        } else {
-          data = await fetchStreamSmart(subject_id, slug, se, ep, isSeries);
-        }
-
-        const hasSources = (data.sources && data.sources.length > 0) || (data.hls && data.hls.length > 0) || !!data.direct_play_url;
-        const resSelect = document.getElementById('resSelect');
-
-        if (data.has_resource === false && !hasSources) {
-          resSelect.innerHTML = '<option value="none">No Stream</option>';
-          setPlayerStatus('এই টাইটেলটি এখনো স্ট্রিমিংয়ের জন্য API-তে আসেনি (has_resource: false)।', true);
-          return;
-        }
-
-        activeDetail.sources = data.sources || [];
-        activeDetail.hls = data.hls || [];
-        activeDetail.direct_play_url = data.direct_play_url || '';
-
-        if (activeDetail.sources.length) {
-          let defIdx = activeDetail.sources.findIndex(s => /480p/i.test(s.resolution));
-          if (defIdx === -1) defIdx = activeDetail.sources.findIndex(s => /360p/i.test(s.resolution));
-          if (defIdx === -1) defIdx = 0;
-          resSelect.innerHTML = activeDetail.sources
-            .map((s, idx) => `<option value="${idx}" ${idx === defIdx ? 'selected' : ''}>${esc(s.resolution || 'Auto')}</option>`)
-            .join('');
-        } else {
-          resSelect.innerHTML = `<option value="0">Auto</option>`;
-        }
-
-        await playSelectedResolution();
-        loadCaptions();
-      } catch (err) {
-        document.getElementById('resSelect').innerHTML = '<option value="0">Auto</option>';
-        setPlayerStatus(`Stream Error: ${err.message}`, true);
-      }
+      const { type, id, se, ep, title } = activeDetail;
+      const srv = SERVERS[activeServerIndex] || SERVERS[0];
+      document.getElementById('embedPlayer').src = srv.url(type, id, se, ep);
+      document.getElementById('nowPlayingLabel').textContent =
+        type === 'tv' ? `${title} · S${se} E${ep}` : title;
     }
 
-    function onResolutionChange() { playSelectedResolution(); }
-
-    async function playSelectedResolution() {
-      if (!activeDetail) return;
-      const { sources, hls, direct_play_url } = activeDetail;
-      const val = document.getElementById('resSelect').value;
-      const chosen = sources[val] || sources[0];
-      const rawUrl = chosen?.url || direct_play_url || hls[0]?.url || '';
-
-      if (!rawUrl) {
-        setPlayerStatus('কোনো স্ট্রিম URL পাওয়া যায়নি।', true);
-        return;
-      }
-
-      const candidates = [];
-      if (EXTERNAL_VIDEO_PROXY) {
-        candidates.push({ label: 'Render Proxy', url: buildProxyUrl(EXTERNAL_VIDEO_PROXY, rawUrl), isHls: rawUrl.includes('.m3u8') });
-      }
-      if (location.protocol !== 'file:') {
-        candidates.push({ label: 'Cloudflare Proxy', url: `/video-proxy?url=${encodeURIComponent(rawUrl)}`, isHls: rawUrl.includes('.m3u8') });
-      }
-
-      fallbackUrls = candidates;
-      fallbackIndex = 0;
-      diagErrors = [];
-      await tryNextVideoSource();
-    }
-
-    function manualNextSource() {
-      if (!fallbackUrls.length) return;
-      fallbackIndex = (fallbackIndex + 1) % fallbackUrls.length;
-      diagErrors = [];
-      tryNextVideoSource();
-    }
-
-    async function probeProxyStatus(url, isHls) {
-      const ctrl = new AbortController();
-      try {
-        const headers = isHls ? {} : { Range: 'bytes=0-1' };
-        const res = await fetch(url, { headers, signal: ctrl.signal });
-        const status = res.status;
-        const ctype = res.headers.get('content-type') || '';
-        ctrl.abort();
-        return { ok: res.ok && !ctype.includes('text/html'), status, ctype };
-      } catch (e) {
-        return { ok: false, status: 0, error: e.message };
-      }
-    }
-
-    async function tryNextVideoSource() {
-      const video = document.getElementById('videoPlayer');
-      if (hlsInstance) { hlsInstance.destroy(); hlsInstance = null; }
-
-      if (fallbackIndex >= fallbackUrls.length) {
-        setPlayerStatus(`CDN ব্লক (${diagErrors.join(' | ')})।`, true);
-        return;
-      }
-
-      const item = fallbackUrls[fallbackIndex];
-      setPlayerStatus(`Checking ${item.label} (${fallbackIndex + 1}/${fallbackUrls.length})...`);
-
-      const probe = await probeProxyStatus(item.url, item.isHls);
-      if (!probe.ok) {
-        diagErrors.push(`${item.label}: HTTP ${probe.status || 'Network Error'}`);
-        fallbackIndex++;
-        await tryNextVideoSource();
-        return;
-      }
-
-      setPlayerStatus(`Buffering video (${item.label})...`);
-      const handleFail = () => {
-        diagErrors.push(`${item.label}: Playback failed`);
-        fallbackIndex++;
-        tryNextVideoSource();
-      };
-
-      if (item.isHls && window.Hls && Hls.isSupported()) {
-        hlsInstance = new Hls({ maxBufferLength: 15 });
-        hlsInstance.loadSource(item.url);
-        hlsInstance.attachMedia(video);
-        hlsInstance.on(Hls.Events.MANIFEST_PARSED, () => { setPlayerStatus(''); video.play().catch(() => setPlayerStatus('')); });
-        hlsInstance.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) handleFail(); });
-      } else {
-        video.onerror = handleFail;
-        video.onloadeddata = () => setPlayerStatus('');
-        video.oncanplay = () => setPlayerStatus('');
-        video.onplaying = () => setPlayerStatus('');
-        video.src = item.url;
-        video.play().catch(() => setPlayerStatus(''));
-      }
-    }
-
-    function downloadCurrentStream() {
-      if (!activeDetail) return;
-      downloadSpecificEpisode(activeDetail.se, activeDetail.ep);
-    }
-
-    async function downloadSpecificEpisode(season, episode) {
-      if (!activeDetail) return;
-      try {
-        const data = (season === activeDetail.se && episode === activeDetail.ep && activeDetail.sources.length)
-          ? { sources: activeDetail.sources, direct_play_url: activeDetail.direct_play_url }
-          : await fetchStreamSmart(activeDetail.subject_id, activeDetail.slug, season, episode, activeDetail.isSeries);
-        const rawUrl = data.sources?.[0]?.url || data.direct_play_url || '';
-        if (!rawUrl) { alert('ডাউনলোড লিংক পাওয়া যায়নি।'); return; }
-        const proxyUrl = EXTERNAL_VIDEO_PROXY
-          ? buildProxyUrl(EXTERNAL_VIDEO_PROXY, rawUrl)
-          : `/video-proxy?url=${encodeURIComponent(rawUrl)}`;
-        window.open(proxyUrl, '_blank');
-      } catch {
-        alert('ডাউনলোড শুরু করা যায়নি।');
-      }
+    function playTrailer() {
+      if (!activeDetail?.trailerKey) return;
+      document.getElementById('detailHeroWrap').classList.add('hidden');
+      document.getElementById('playerContainer').classList.remove('hidden');
+      document.getElementById('detailInfoBlock').classList.remove('-mt-20');
+      document.getElementById('detailInfoBlock').classList.add('mt-5');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      renderServerButtons();
+      document.getElementById('embedPlayer').src = `https://www.youtube.com/embed/${encodeURIComponent(activeDetail.trailerKey)}?autoplay=1`;
+      document.getElementById('nowPlayingLabel').textContent = `${activeDetail.title} · Official Trailer`;
     }
 
     function updateWatchlistButton() {
       if (!activeDetail) return;
-      const exists = getWatchlist().some(i => i.slug === activeDetail.slug);
+      const exists = getWatchlist().some(i => i.id === activeDetail.id && normalizeType(i) === activeDetail.type);
       document.getElementById('watchlistBtn').innerHTML = exists
         ? `<span>✓</span><span>Added to Watchlist</span>`
         : `<span>+</span><span>Add to Watchlist</span>`;
@@ -803,12 +716,15 @@
     function toggleWatchlist() {
       if (!activeDetail) return;
       let list = getWatchlist();
-      const idx = list.findIndex(i => i.slug === activeDetail.slug);
+      const idx = list.findIndex(i => i.id === activeDetail.id && normalizeType(i) === activeDetail.type);
       if (idx > -1) list.splice(idx, 1);
       else list.unshift({
-        slug: activeDetail.slug, subject_id: activeDetail.subject_id,
-        name: activeDetail.title, poster_url: activeDetail.poster_url,
-        rating: activeDetail.rating, year: activeDetail.year, genre: activeDetail.genre,
+        id: activeDetail.id,
+        media_type: activeDetail.type,
+        title: activeDetail.title,
+        poster_path: activeDetail.poster_path,
+        vote_average: activeDetail.vote_average,
+        release_date: activeDetail.release_date,
       });
       saveWatchlist(list);
       updateWatchlistButton();
@@ -820,73 +736,8 @@
       else { navigator.clipboard?.writeText(location.href); alert('Link copied!'); }
     }
 
-    async function loadCaptions() {
-      const { subject_id, slug, se, ep } = activeDetail;
-      const select = document.getElementById('captionSelect');
-      select.innerHTML = '<option value="">Subtitles: Off</option>';
-      try {
-        const res = await apiFetch(`/stream/${encodeURIComponent(subject_id)}/captions?detail_path=${encodeURIComponent(slug)}&se=${se}&ep=${ep}`);
-        (res.captions || []).forEach(c => {
-          const opt = document.createElement('option');
-          opt.value = c.url;
-          opt.textContent = c.lanName || c.lan || 'Subtitle';
-          select.appendChild(opt);
-        });
-      } catch {}
-    }
-
-    async function onCaptionChange() {
-      const url = document.getElementById('captionSelect').value;
-      const video = document.getElementById('videoPlayer');
-      video.querySelectorAll('track').forEach(t => t.remove());
-      if (activeVttBlobUrl) { URL.revokeObjectURL(activeVttBlobUrl); activeVttBlobUrl = null; }
-      if (!url) return;
-
-      let vttText = '';
-      try {
-        const subRes = await fetch(`${API_BASE}/subtitle?url=${encodeURIComponent(url)}`);
-        if (!subRes.ok) throw new Error('Subtitle endpoint failed');
-        const txt = await subRes.text();
-        vttText = txt.trimStart().startsWith('WEBVTT')
-          ? txt
-          : 'WEBVTT\n\n' + txt.replace(/\r+/g, '').replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2');
-      } catch {
-        try {
-          const srtText = await fetch(url).then(r => r.text());
-          vttText = 'WEBVTT\n\n' + srtText.replace(/\r+/g, '').replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2');
-        } catch {
-          return;
-        }
-      }
-
-      activeVttBlobUrl = URL.createObjectURL(new Blob([vttText], { type: 'text/vtt' }));
-      const track = document.createElement('track');
-      track.kind = 'subtitles';
-      track.label = 'Subtitles';
-      track.default = true;
-      track.src = activeVttBlobUrl;
-      video.appendChild(track);
-      if (video.textTracks[0]) video.textTracks[0].mode = 'showing';
-    }
-
-    function setPlayerStatus(msg, showRetry = false) {
-      const overlay = document.getElementById('playerOverlay');
-      document.getElementById('playerStatus').textContent = msg;
-      document.getElementById('retryStreamBtn').classList.toggle('hidden', !showRetry);
-      overlay.classList.toggle('hidden', !msg);
-    }
-
-    function resetPlayer() {
-      const video = document.getElementById('videoPlayer');
-      if (hlsInstance) { hlsInstance.destroy(); hlsInstance = null; }
-      video.onerror = null; video.onloadeddata = null; video.oncanplay = null; video.onplaying = null;
-      video.pause(); video.removeAttribute('src');
-      video.querySelectorAll('track').forEach(t => t.remove());
-      if (activeVttBlobUrl) { URL.revokeObjectURL(activeVttBlobUrl); activeVttBlobUrl = null; }
-    }
-
     function closeDetailPage() {
-      resetPlayer();
+      document.getElementById('embedPlayer').src = '';
       document.getElementById('detailPage').classList.add('hidden');
       document.getElementById('mainHeader').classList.remove('hidden');
       document.getElementById('browseView').classList.remove('hidden');
