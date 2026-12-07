@@ -11,11 +11,7 @@
   <script>
     tailwind.config = {
       darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] }
-        }
-      }
+      theme: { extend: { fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] } } }
     }
   </script>
   <style>
@@ -23,88 +19,151 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     .dock-glass {
-      background: rgba(20, 20, 24, 0.85);
+      background: rgba(22, 22, 26, 0.85);
       backdrop-filter: blur(22px);
       -webkit-backdrop-filter: blur(22px);
     }
     .detail-fade {
-      background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 50%, #000000 100%);
+      background: linear-gradient(180deg, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0.68) 55%, #000000 100%);
+    }
+    input[type="range"].vertical-slider {
+      writing-mode: bt-lr;
+      -webkit-appearance: slider-vertical;
+      appearance: slider-vertical;
+      width: 6px;
+      height: 110px;
     }
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-white selection:text-black pb-28">
 
-  <!-- Main Header -->
-  <header id="mainHeader" class="sticky top-0 inset-x-0 z-40 bg-black/75 backdrop-blur-xl border-b border-white/10">
-    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
-      <button onclick="switchTab('home')" class="flex items-center gap-2.5 shrink-0">
-        <span class="w-8 h-8 rounded-xl bg-zinc-900 border border-white/15 flex items-center justify-center text-rose-500 text-sm font-black">▶</span>
+  <!-- Main Header (Matches Screenshot) -->
+  <header id="mainHeader" class="sticky top-0 inset-x-0 z-40 bg-black/80 backdrop-blur-xl">
+    <div class="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
+      <button onclick="switchTab('home')" class="flex items-center gap-2 shrink-0">
+        <span class="w-7 h-7 rounded-lg bg-zinc-900 border border-white/15 flex items-center justify-center text-rose-500 text-xs font-black">▶</span>
         <span class="text-lg font-extrabold tracking-tight">CinePulse</span>
       </button>
-
-      <!-- Live Search -->
-      <div class="relative flex-1 max-w-sm" id="searchWrap">
-        <div class="flex items-center bg-zinc-900/90 border border-white/10 rounded-full px-3.5 py-2 focus-within:border-white/30 transition">
-          <svg class="w-4 h-4 text-zinc-400 mr-2 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-          <input id="searchInput" type="text" placeholder="Search movies, series, anime..." class="bg-transparent w-full text-sm text-white placeholder-zinc-500 focus:outline-none" autocomplete="off" />
-          <button id="clearSearchBtn" onclick="clearSearch()" class="hidden text-xs text-zinc-400 hover:text-white ml-1">✕</button>
-        </div>
-        <div id="suggestDropdown" class="hidden absolute top-12 inset-x-0 bg-zinc-900 border border-white/15 rounded-2xl shadow-2xl overflow-hidden z-50"></div>
-      </div>
+      <button onclick="openSearchOverlay()" class="w-9 h-9 rounded-full bg-zinc-900 border border-white/15 flex items-center justify-center text-white hover:bg-white hover:text-black transition">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+      </button>
     </div>
   </header>
 
-  <!-- Browse View -->
-  <main id="browseView" class="min-h-screen">
-    <!-- Hero Banner -->
-    <section id="heroSection" class="relative w-full h-[56vh] min-h-[380px] max-h-[560px] overflow-hidden hidden">
-      <img id="heroImg" src="" alt="" class="w-full h-full object-cover object-center" />
+  <!-- Search Overlay -->
+  <div id="searchOverlay" class="hidden fixed inset-0 z-50 bg-black/95 backdrop-blur-xl p-4 overflow-y-auto">
+    <div class="max-w-4xl mx-auto space-y-4">
+      <div class="flex items-center gap-2.5">
+        <button onclick="closeSearchOverlay()" class="w-10 h-10 rounded-full bg-zinc-900 border border-white/15 flex items-center justify-center shrink-0">←</button>
+        <div class="flex-1 flex items-center bg-zinc-900 border border-white/15 rounded-full px-4 py-2.5">
+          <input id="searchInput" type="text" placeholder="Search movies, series, anime..." class="bg-transparent w-full text-sm text-white placeholder-zinc-500 focus:outline-none" autocomplete="off" />
+          <button id="clearSearchBtn" onclick="document.getElementById('searchInput').value=''; document.getElementById('searchResults').innerHTML='';" class="text-xs text-zinc-400 ml-2">✕</button>
+        </div>
+      </div>
+      <div id="searchResults" class="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 gap-2.5 pb-10"></div>
+    </div>
+  </div>
+
+  <!-- Home View -->
+  <main id="homeView" class="min-h-screen">
+    <!-- Auto-Changing Trending Hero Banner -->
+    <section id="heroSection" class="relative w-full h-[54vh] min-h-[360px] max-h-[540px] overflow-hidden hidden">
+      <img id="heroImg" src="" alt="" class="w-full h-full object-cover object-center transition-opacity duration-500" />
       <div class="absolute inset-0 detail-fade"></div>
-      <div class="absolute bottom-8 inset-x-0 max-w-6xl mx-auto px-5 flex flex-col items-center text-center gap-2.5">
-        <h1 id="heroTitle" class="text-3xl sm:text-5xl font-extrabold max-w-2xl leading-tight"></h1>
-        <p id="heroMeta" class="text-xs sm:text-sm text-zinc-300 flex items-center justify-center gap-2.5 flex-wrap"></p>
-        <button id="heroPlayBtn" class="mt-2 px-8 py-3 rounded-full bg-white text-black font-bold text-sm flex items-center gap-2 hover:bg-zinc-200 transition active:scale-95">
+      <div class="absolute bottom-6 inset-x-0 max-w-6xl mx-auto px-4 flex flex-col items-center text-center gap-2">
+        <span class="px-2.5 py-0.5 rounded-full bg-rose-600/90 text-[10px] font-bold uppercase tracking-wider">🔥 Trending</span>
+        <h1 id="heroTitle" class="text-2xl sm:text-4xl font-extrabold max-w-xl leading-tight"></h1>
+        <p id="heroMeta" class="text-xs text-zinc-300 flex items-center justify-center gap-2 flex-wrap"></p>
+        <button id="heroPlayBtn" class="mt-1 px-7 py-2.5 rounded-full bg-white text-black font-bold text-xs sm:text-sm flex items-center gap-2 hover:bg-zinc-200 transition active:scale-95">
           <span>▶</span> Play Now
         </button>
+        <div id="heroDots" class="flex items-center gap-1.5 pt-2"></div>
       </div>
     </section>
 
-    <!-- Catalog Filter Bar -->
-    <section id="filterBar" class="hidden max-w-6xl mx-auto px-4 pt-6 pb-2 flex flex-wrap items-center justify-between gap-3">
-      <h2 id="catalogHeading" class="text-2xl font-bold"></h2>
-      <div class="flex items-center gap-2">
-        <select id="sortSelect" onchange="reloadCatalog()" class="bg-zinc-900 border border-white/15 rounded-full px-4 py-2 text-xs text-white focus:outline-none">
-          <option value="popularity.desc">Popular</option>
-          <option value="vote_average.desc">Top Rated</option>
-          <option value="primary_release_date.desc">Latest</option>
-        </select>
-        <select id="genreSelect" onchange="reloadCatalog()" class="bg-zinc-900 border border-white/15 rounded-full px-4 py-2 text-xs text-white focus:outline-none"></select>
-      </div>
-    </section>
-
-    <div id="dynamicView" class="max-w-6xl mx-auto px-4 py-6 space-y-9"></div>
+    <div id="homeRows" class="max-w-6xl mx-auto px-3.5 py-4 space-y-6"></div>
   </main>
 
-  <!-- Full-Page Movie / Series Detail View -->
+  <!-- Filter / Catalog View (Matches Screenshot 5) -->
+  <section id="filterView" class="hidden min-h-screen max-w-6xl mx-auto">
+    <div class="sticky top-0 z-30 bg-black/90 backdrop-blur-xl px-4 py-3 flex items-center justify-between">
+      <button onclick="switchTab('home')" class="w-9 h-9 rounded-full flex items-center justify-center text-white hover:bg-zinc-900">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+      </button>
+      <h2 class="text-base font-bold">Filter</h2>
+      <button onclick="openSearchOverlay()" class="w-9 h-9 rounded-full flex items-center justify-center text-white hover:bg-zinc-900">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+      </button>
+    </div>
+
+    <!-- Anime | Movie | TV Sub-Tabs -->
+    <div class="px-4 flex items-center gap-6 border-b border-white/10 text-sm font-semibold">
+      <button data-cat="animation" onclick="setFilterCategory('animation')" class="cat-tab pb-2.5 text-zinc-400 border-b-2 border-transparent">Anime</button>
+      <button data-cat="movies" onclick="setFilterCategory('movies')" class="cat-tab pb-2.5 text-white border-b-2 border-white">Movie</button>
+      <button data-cat="tv-series" onclick="setFilterCategory('tv-series')" class="cat-tab pb-2.5 text-zinc-400 border-b-2 border-transparent">TV</button>
+    </div>
+
+    <!-- Genre | Country | Year Pill Dropdowns -->
+    <div class="px-4 py-3 flex items-center gap-2 overflow-x-auto no-scrollbar">
+      <select id="genreSelect" onchange="reloadCatalog()" class="bg-zinc-950 border border-white/25 rounded-full px-3.5 py-1.5 text-xs font-medium text-white focus:outline-none"></select>
+
+      <select id="countrySelect" onchange="reloadCatalog()" class="bg-zinc-950 border border-white/25 rounded-full px-3.5 py-1.5 text-xs font-medium text-white focus:outline-none">
+        <option value="">All Countries</option>
+        <option value="IN">India</option>
+        <option value="BD">Bangladesh</option>
+        <option value="US">United States</option>
+        <option value="GB">United Kingdom</option>
+        <option value="KR">South Korea</option>
+        <option value="JP">Japan</option>
+        <option value="CN">China</option>
+        <option value="FR">France</option>
+        <option value="ES">Spain</option>
+        <option value="TR">Turkey</option>
+        <option value="TH">Thailand</option>
+        <option value="PK">Pakistan</option>
+        <option value="DE">Germany</option>
+        <option value="CA">Canada</option>
+      </select>
+
+      <select id="yearSelect" onchange="reloadCatalog()" class="bg-zinc-950 border border-white/25 rounded-full px-3.5 py-1.5 text-xs font-medium text-white focus:outline-none"></select>
+
+      <select id="sortSelect" onchange="reloadCatalog()" class="bg-zinc-950 border border-white/25 rounded-full px-3.5 py-1.5 text-xs font-medium text-white focus:outline-none">
+        <option value="popularity.desc">Popular</option>
+        <option value="vote_average.desc">Top Rated</option>
+        <option value="primary_release_date.desc">Latest</option>
+      </select>
+    </div>
+
+    <!-- 3-Column Grid -->
+    <div id="catalogGrid" class="px-3.5 pt-1 grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 gap-2.5"></div>
+    <div id="loadMoreWrap" class="flex justify-center py-6"></div>
+  </section>
+
+  <!-- Watchlist View -->
+  <section id="watchlistView" class="hidden min-h-screen max-w-6xl mx-auto px-4 py-5 space-y-4">
+    <h2 class="text-xl font-bold">My Watchlist</h2>
+    <div id="watchlistGrid" class="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 gap-2.5"></div>
+  </section>
+
+  <!-- Full-Page Detail View -->
   <section id="detailPage" class="hidden min-h-screen bg-black pb-32">
-    <!-- Top Floating Back & Search Buttons -->
     <div class="fixed top-0 inset-x-0 z-40 px-4 pt-3 pb-2 flex items-center justify-between pointer-events-none max-w-4xl mx-auto">
       <button onclick="closeDetailPage()" class="pointer-events-auto w-10 h-10 rounded-full bg-black/60 backdrop-blur-md border border-white/15 flex items-center justify-center text-white hover:bg-white hover:text-black transition">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
       </button>
-      <button onclick="closeDetailPage(); setTimeout(() => document.getElementById('searchInput').focus(), 100);" class="pointer-events-auto w-10 h-10 rounded-full bg-black/60 backdrop-blur-md border border-white/15 flex items-center justify-center text-white hover:bg-white hover:text-black transition">
+      <button onclick="openSearchOverlay()" class="pointer-events-auto w-10 h-10 rounded-full bg-black/60 backdrop-blur-md border border-white/15 flex items-center justify-center text-white hover:bg-white hover:text-black transition">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
       </button>
     </div>
 
     <!-- Backdrop Poster -->
-    <div id="detailHeroWrap" class="relative w-full h-[54vh] min-h-[360px] max-h-[520px] overflow-hidden">
+    <div id="detailHeroWrap" class="relative w-full h-[52vh] min-h-[340px] max-h-[500px] overflow-hidden">
       <img id="detailBackdrop" src="" alt="" class="w-full h-full object-cover object-center opacity-80" />
       <div class="absolute inset-0 detail-fade"></div>
     </div>
 
-    <!-- Multi-Server Embed Video Player -->
-    <div id="playerContainer" class="hidden max-w-4xl mx-auto pt-16 px-0 sm:px-4">
+    <!-- Player (Server 2 -> Auto Server 4, No Visible Server Buttons, On-Screen Brightness Control) -->
+    <div id="playerContainer" class="hidden max-w-4xl mx-auto pt-14 px-0 sm:px-4">
       <div class="relative bg-black aspect-video w-full sm:rounded-2xl overflow-hidden border-y sm:border border-white/15 shadow-2xl">
         <iframe
           id="embedPlayer"
@@ -114,33 +173,52 @@
           allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
           referrerpolicy="origin"
         ></iframe>
+
+        <!-- Brightness Dimmer Layer -->
+        <div id="brightnessOverlay" class="pointer-events-none absolute inset-0 bg-black" style="opacity: 0;"></div>
+
+        <!-- On-Screen Brightness & HUD Controls Toggle -->
+        <div id="brightnessHud" class="hidden absolute left-3 top-1/2 -translate-y-1/2 z-20 bg-black/75 backdrop-blur-md border border-white/15 rounded-2xl p-2.5 flex flex-col items-center gap-2">
+          <span class="text-[11px]">☀️</span>
+          <input id="brightnessSlider" type="range" min="30" max="100" value="100" oninput="setPlayerBrightness(this.value)" class="vertical-slider accent-white" />
+          <span id="brightnessVal" class="text-[10px] text-zinc-300">100%</span>
+        </div>
+
+        <!-- Tiny Corner Controls: Brightness Toggle + Silent Backup Switch -->
+        <div class="absolute top-2.5 right-2.5 z-20 flex items-center gap-1.5">
+          <button onclick="toggleBrightnessHud()" title="Screen Brightness" class="w-8 h-8 rounded-full bg-black/65 backdrop-blur-md border border-white/15 text-xs flex items-center justify-center text-white hover:bg-white hover:text-black transition">☀️</button>
+          <button onclick="switchToBackupServer()" title="Switch Backup" class="w-8 h-8 rounded-full bg-black/65 backdrop-blur-md border border-white/15 text-xs flex items-center justify-center text-white hover:bg-white hover:text-black transition">↻</button>
+        </div>
       </div>
 
-      <!-- Server Switcher Bar -->
-      <div class="px-4 py-3 bg-zinc-950 border-b border-white/10 space-y-2">
-        <div class="flex items-center justify-between gap-2">
-          <span class="text-[11px] text-zinc-400 font-medium">কোনো সার্ভার না চললে অন্য সার্ভার সিলেক্ট করুন:</span>
-          <span id="nowPlayingLabel" class="text-[11px] text-zinc-300 font-semibold truncate"></span>
-        </div>
-        <div id="serverButtons" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+      <div class="px-4 py-2 bg-zinc-950 border-b border-white/10 flex items-center justify-between text-[11px] text-zinc-400">
+        <span id="nowPlayingLabel" class="truncate font-medium text-zinc-200"></span>
+        <span>অডিও/হিন্দি ডাব প্লেয়ারের ⚙️ আইকন থেকে বদলানো যায়</span>
       </div>
     </div>
 
-    <!-- Centered Info & Action Pill Buttons -->
-    <div class="max-w-xl mx-auto px-5 -mt-20 relative z-10 text-center space-y-4" id="detailInfoBlock">
-      <h1 id="detailTitle" class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">Loading...</h1>
-      <div id="detailMeta" class="flex flex-wrap items-center justify-center gap-2.5 text-xs sm:text-sm text-zinc-300"></div>
+    <!-- Centered Info & Pill Buttons -->
+    <div class="max-w-xl mx-auto px-5 -mt-16 relative z-10 text-center space-y-4" id="detailInfoBlock">
+      <h1 id="detailTitle" class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">Loading...</h1>
+      <div id="detailMeta" class="flex flex-wrap items-center justify-center gap-2 text-xs text-zinc-300"></div>
+
+      <!-- Available Languages / Hindi Dub Chips -->
+      <div id="langDubBox" class="hidden space-y-1.5 pt-1">
+        <p class="text-[11px] text-zinc-400 uppercase tracking-wider font-semibold">Available Languages / Dub</p>
+        <div id="langDubList" class="flex flex-wrap items-center justify-center gap-1.5"></div>
+      </div>
+
       <p id="detailDesc" class="text-sm text-zinc-300 leading-relaxed"></p>
 
-      <div class="pt-3 space-y-3 max-w-md mx-auto">
+      <div class="pt-2 space-y-2.5 max-w-md mx-auto">
         <button onclick="startPlayback()" class="w-full py-3.5 rounded-full bg-white text-black font-bold text-sm flex items-center justify-center gap-2 hover:bg-zinc-200 transition active:scale-[0.98] shadow-lg">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
           <span>Play</span>
         </button>
 
-        <button id="trailerBtn" onclick="playTrailer()" class="hidden w-full py-3.5 rounded-full bg-zinc-900/90 border border-white/15 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:bg-zinc-800 transition active:scale-[0.98]">
-          <span>🎬</span>
-          <span>Watch Trailer</span>
+        <button id="downloadBtn" onclick="downloadCurrentTitle()" class="w-full py-3.5 rounded-full bg-zinc-900/90 border border-white/15 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:bg-zinc-800 transition active:scale-[0.98]">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+          <span>Download</span>
         </button>
 
         <button id="watchlistBtn" onclick="toggleWatchlist()" class="w-full py-3.5 rounded-full bg-zinc-900/90 border border-white/15 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:bg-zinc-800 transition active:scale-[0.98]">
@@ -164,7 +242,7 @@
       <div id="episodeGrid" class="grid grid-cols-2 gap-3"></div>
     </div>
 
-    <!-- Top Cast Section (Real Actor Photo + Name) -->
+    <!-- Top Cast Section -->
     <div id="castSection" class="hidden max-w-4xl mx-auto px-4 mt-12 space-y-5">
       <h2 class="text-xl font-bold text-center">Top Cast</h2>
       <div id="castGrid" class="flex gap-4 overflow-x-auto no-scrollbar pb-2 justify-start sm:justify-center"></div>
@@ -201,76 +279,63 @@
     const IMG_SM = 'https://image.tmdb.org/t/p/w342';
     const IMG_LG = 'https://image.tmdb.org/t/p/w1280';
     const IMG_CAST = 'https://image.tmdb.org/t/p/w185';
+    const CP_API = 'https://cpapi.devzar.dpdns.org/api/public/v1';
+
+    const LANG_LABELS = {
+      hi: 'Hindi', bn: 'Bengali', en: 'English', ta: 'Tamil', te: 'Telugu',
+      ml: 'Malayalam', kn: 'Kannada', ko: 'Korean', ja: 'Japanese', zh: 'Chinese',
+      es: 'Spanish', fr: 'French', tr: 'Turkish', ur: 'Urdu'
+    };
 
     const MOVIE_GENRES = [
-      { id: '', name: 'All Genres' },
-      { id: '28', name: 'Action' },
-      { id: '35', name: 'Comedy' },
-      { id: '18', name: 'Drama' },
-      { id: '27', name: 'Horror' },
-      { id: '878', name: 'Sci-Fi' },
-      { id: '53', name: 'Thriller' },
-      { id: '10749', name: 'Romance' },
-      { id: '16', name: 'Animation' },
+      { id: '', name: 'Genre' }, { id: '28', name: 'Action' }, { id: '35', name: 'Comedy' },
+      { id: '18', name: 'Drama' }, { id: '27', name: 'Horror' }, { id: '878', name: 'Sci-Fi' },
+      { id: '53', name: 'Thriller' }, { id: '10749', name: 'Romance' }, { id: '80', name: 'Crime' },
+      { id: '16', name: 'Animation' }, { id: '14', name: 'Fantasy' }, { id: '10751', name: 'Family' }
     ];
 
     const TV_GENRES = [
-      { id: '', name: 'All Genres' },
-      { id: '10759', name: 'Action & Adventure' },
-      { id: '35', name: 'Comedy' },
-      { id: '18', name: 'Drama' },
-      { id: '10765', name: 'Sci-Fi & Fantasy' },
-      { id: '80', name: 'Crime' },
-      { id: '9648', name: 'Mystery' },
-      { id: '16', name: 'Animation' },
+      { id: '', name: 'Genre' }, { id: '10759', name: 'Action' }, { id: '35', name: 'Comedy' },
+      { id: '18', name: 'Drama' }, { id: '10765', name: 'Sci-Fi & Fantasy' }, { id: '80', name: 'Crime' },
+      { id: '9648', name: 'Mystery' }, { id: '16', name: 'Animation' }, { id: '10751', name: 'Family' }
     ];
 
-    // ৫টি ফ্রি ভিডিও সার্ভার
-    const SERVERS = [
-      {
-        name: 'Server 1 (VidSrc)',
-        url: (type, id, se, ep) => type === 'tv'
-          ? `https://vidsrc.cc/v2/embed/tv/${id}/${se}/${ep}`
-          : `https://vidsrc.cc/v2/embed/movie/${id}`
-      },
-      {
-        name: 'Server 2 (VidLink)',
-        url: (type, id, se, ep) => type === 'tv'
-          ? `https://vidlink.pro/tv/${id}/${se}/${ep}`
-          : `https://vidlink.pro/movie/${id}`
-      },
-      {
-        name: 'Server 3 (VidSrc XYZ)',
-        url: (type, id, se, ep) => type === 'tv'
-          ? `https://vidsrc.xyz/embed/tv?tmdb=${id}&season=${se}&episode=${ep}`
-          : `https://vidsrc.xyz/embed/movie?tmdb=${id}`
-      },
-      {
-        name: 'Server 4 (2Embed)',
-        url: (type, id, se, ep) => type === 'tv'
-          ? `https://www.2embed.cc/embedtv/${id}&s=${se}&e=${ep}`
-          : `https://www.2embed.cc/embed/${id}`
-      },
-      {
-        name: 'Server 5 (MoviesAPI)',
-        url: (type, id, se, ep) => type === 'tv'
-          ? `https://moviesapi.club/tv/${id}-${se}-${ep}`
-          : `https://moviesapi.club/movie/${id}`
-      }
+    // শুধু Server 2 (VidLink) এবং Server 4 (2Embed) — বাটন ছাড়াই অটো-ফলব্যাক
+    const PLAY_SERVERS = [
+      (type, id, se, ep) => type === 'tv'
+        ? `https://vidlink.pro/tv/${id}/${se}/${ep}?primaryColor=ffffff&autoplay=true`
+        : `https://vidlink.pro/movie/${id}?primaryColor=ffffff&autoplay=true`,
+      (type, id, se, ep) => type === 'tv'
+        ? `https://www.2embed.cc/embedtv/${id}&s=${se}&e=${ep}`
+        : `https://www.2embed.cc/embed/${id}`,
     ];
 
     let currentTab = 'home';
+    let filterCategory = 'movies';
     let catalogPage = 1;
     let activeDetail = null;
-    let activeServerIndex = 0;
+    let currentServerIdx = 0;
+    let heroSlides = [];
+    let heroIdx = 0;
+    let heroTimer = null;
     let searchTimer = null;
 
     const esc = (str) => String(str ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 
+    // Year Dropdown Populate
+    (() => {
+      const ySel = document.getElementById('yearSelect');
+      let opts = '<option value="">Year</option>';
+      for (let y = new Date().getFullYear(); y >= 1990; y--) {
+        opts += `<option value="${y}">${y}</option>`;
+      }
+      ySel.innerHTML = opts;
+    })();
+
     async function tmdbFetch(path, params = {}) {
       const url = new URL(`${TMDB_BASE}${path}`);
       url.searchParams.set('api_key', TMDB_KEY);
-      url.searchParams.set('language', 'en-US');
+      if (!params.language) url.searchParams.set('language', 'en-US');
       Object.entries(params).forEach(([k, v]) => { if (v !== '' && v !== undefined) url.searchParams.set(k, v); });
       const res = await fetch(url.toString());
       if (!res.ok) throw new Error(`TMDB HTTP ${res.status}`);
@@ -280,42 +345,73 @@
     function getWatchlist() { try { return JSON.parse(localStorage.getItem('cp_tmdb_watchlist') || '[]'); } catch { return []; } }
     function saveWatchlist(list) { localStorage.setItem('cp_tmdb_watchlist', JSON.stringify(list)); }
 
-    function skeletonGrid(count = 12) {
-      return `<div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-3.5">
-        ${Array(count).fill('<div class="aspect-[2/3] rounded-2xl bg-zinc-900 animate-pulse"></div>').join('')}
-      </div>`;
-    }
-
     function normalizeType(item) {
       if (item.media_type === 'tv' || item.media_type === 'movie') return item.media_type;
       return item.first_air_date ? 'tv' : 'movie';
     }
 
-    function cardHTML(item) {
+    function cardHTML(item, badgeOverride = '') {
       const type = normalizeType(item);
       const title = esc(item.title || item.name || 'Untitled');
       const poster = item.poster_path ? `${IMG_SM}${item.poster_path}` : '';
-      const rating = item.vote_average ? `<span class="px-1.5 py-0.5 rounded-md bg-black/75 border border-white/15 text-amber-400 font-bold text-[10px]">★ ${Number(item.vote_average).toFixed(1)}</span>` : '';
+      const rating = item.vote_average ? `<span class="px-1.5 py-0.5 rounded-full bg-black/75 text-white font-bold text-[10px]">★ ${Number(item.vote_average).toFixed(1)}</span>` : '';
+      const lang = badgeOverride || LANG_LABELS[item.original_language] || '';
+      const langPill = lang ? `<span class="px-1.5 py-0.5 rounded-full bg-white text-black font-bold text-[9px]">${esc(lang)}</span>` : '';
       const year = (item.release_date || item.first_air_date || '').slice(0, 4);
       return `
-        <div onclick="openDetail('${type}', ${item.id})" class="group cursor-pointer flex flex-col gap-2 shrink-0">
-          <div class="relative aspect-[2/3] rounded-2xl overflow-hidden bg-zinc-900 border border-white/10">
+        <div onclick="openDetail('${type}', ${item.id})" class="group cursor-pointer flex flex-col gap-1.5 shrink-0">
+          <div class="relative aspect-[2/3] rounded-xl overflow-hidden bg-zinc-900 border border-white/10">
             ${poster ? `<img src="${poster}" alt="${title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />`
                      : `<div class="w-full h-full flex items-center justify-center text-xs text-zinc-600">No Poster</div>`}
-            <div class="absolute top-2 left-2">${rating}</div>
+            <div class="absolute top-1.5 left-1.5">${rating}</div>
+            <div class="absolute top-1.5 right-1.5">${langPill}</div>
           </div>
           <div>
-            <h4 class="text-xs sm:text-sm font-semibold text-white truncate">${title}</h4>
-            <p class="text-[11px] text-zinc-400">${year || ''} · ${type === 'tv' ? 'Series' : 'Movie'}</p>
+            <h4 class="text-xs font-bold text-white truncate">${title}</h4>
+            <p class="text-[10px] text-zinc-400 truncate">${year || ''} · ${type === 'tv' ? 'Series' : 'Movie'}</p>
           </div>
         </div>
       `;
     }
 
+    function startHeroCarousel(items) {
+      heroSlides = items.filter(i => i.backdrop_path && (i.media_type === 'movie' || i.media_type === 'tv')).slice(0, 8);
+      clearInterval(heroTimer);
+      if (!heroSlides.length) { document.getElementById('heroSection').classList.add('hidden'); return; }
+      document.getElementById('heroSection').classList.remove('hidden');
+      heroIdx = 0;
+      renderHeroSlide();
+      heroTimer = setInterval(() => {
+        heroIdx = (heroIdx + 1) % heroSlides.length;
+        renderHeroSlide();
+      }, 4500);
+    }
+
+    function renderHeroSlide() {
+      const f = heroSlides[heroIdx];
+      if (!f) return;
+      const img = document.getElementById('heroImg');
+      img.style.opacity = '0.35';
+      setTimeout(() => {
+        img.src = `${IMG_LG}${f.backdrop_path}`;
+        img.style.opacity = '1';
+      }, 150);
+      document.getElementById('heroTitle').textContent = f.title || f.name;
+      const yr = (f.release_date || f.first_air_date || '').slice(0, 4);
+      document.getElementById('heroMeta').innerHTML = `
+        <span class="px-2 py-0.5 rounded-full bg-white/15">★ ${Number(f.vote_average || 0).toFixed(1)}</span>
+        ${yr ? `<span>${yr}</span>` : ''}
+        <span>${f.media_type === 'tv' ? 'Series' : 'Movie'}</span>
+      `;
+      document.getElementById('heroPlayBtn').onclick = () => openDetail(f.media_type, f.id);
+      document.getElementById('heroDots').innerHTML = heroSlides.map((_, idx) =>
+        `<span onclick="heroIdx=${idx}; renderHeroSlide()" class="cursor-pointer h-1.5 rounded-full transition-all ${idx === heroIdx ? 'w-5 bg-white' : 'w-1.5 bg-white/35'}"></span>`
+      ).join('');
+    }
+
     async function switchTab(tab) {
       closeDetailPage();
       currentTab = tab;
-      catalogPage = 1;
 
       document.querySelectorAll('.dock-btn').forEach(b => {
         const active = b.dataset.tab === tab;
@@ -323,208 +419,187 @@
         b.classList.toggle('text-zinc-400', !active);
       });
 
-      const hero = document.getElementById('heroSection');
-      const filterBar = document.getElementById('filterBar');
-      const view = document.getElementById('dynamicView');
+      const mainHdr = document.getElementById('mainHeader');
+      const homeView = document.getElementById('homeView');
+      const filterView = document.getElementById('filterView');
+      const wlView = document.getElementById('watchlistView');
 
-      if (tab === 'watchlist') {
-        hero.classList.add('hidden');
-        filterBar.classList.add('hidden');
-        const list = getWatchlist();
-        view.innerHTML = `
-          <h2 class="text-2xl font-bold">My Watchlist (${list.length})</h2>
-          ${list.length ? `<div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-4">${list.map(cardHTML).join('')}</div>`
-                        : `<div class="text-center py-20 text-zinc-500 text-sm">আপনার Watchlist ফাঁকা। যেকোনো মুভি/সিরিজে "+ Add to Watchlist" চাপুন।</div>`}
-        `;
-        return;
-      }
+      homeView.classList.add('hidden');
+      filterView.classList.add('hidden');
+      wlView.classList.add('hidden');
 
       if (tab === 'home') {
-        filterBar.classList.add('hidden');
-        view.innerHTML = skeletonGrid(12);
-        try {
-          const [trending, popMovies, topSeries, anime, hindi] = await Promise.all([
-            tmdbFetch('/trending/all/day'),
-            tmdbFetch('/movie/popular'),
-            tmdbFetch('/tv/top_rated'),
-            tmdbFetch('/discover/tv', { with_genres: '16', with_original_language: 'ja', sort_by: 'popularity.desc' }),
-            tmdbFetch('/discover/movie', { with_original_language: 'hi', sort_by: 'popularity.desc' }),
-          ]);
-
-          const featured = (trending.results || []).find(i => i.backdrop_path && (i.media_type === 'movie' || i.media_type === 'tv'));
-          if (featured) {
-            hero.classList.remove('hidden');
-            document.getElementById('heroImg').src = `${IMG_LG}${featured.backdrop_path}`;
-            document.getElementById('heroTitle').textContent = featured.title || featured.name;
-            const fYear = (featured.release_date || featured.first_air_date || '').slice(0, 4);
-            document.getElementById('heroMeta').innerHTML = `
-              <span class="px-2.5 py-0.5 rounded-full bg-white/10 border border-white/15">★ ${Number(featured.vote_average || 0).toFixed(1)}</span>
-              ${fYear ? `<span>${fYear}</span>` : ''}
-              <span>${featured.media_type === 'tv' ? 'Series' : 'Movie'}</span>
-            `;
-            document.getElementById('heroPlayBtn').onclick = () => openDetail(featured.media_type, featured.id);
-          } else {
-            hero.classList.add('hidden');
-          }
-
-          const rows = [
-            { title: 'Trending Today', items: (trending.results || []).filter(i => i.media_type !== 'person') },
-            { title: 'Popular Movies', items: (popMovies.results || []).map(i => ({ ...i, media_type: 'movie' })) },
-            { title: 'Top Rated Series', items: (topSeries.results || []).map(i => ({ ...i, media_type: 'tv' })) },
-            { title: 'Popular Anime', items: (anime.results || []).map(i => ({ ...i, media_type: 'tv' })) },
-            { title: 'Bollywood & Hindi Hits', items: (hindi.results || []).map(i => ({ ...i, media_type: 'movie' })) },
-          ];
-
-          view.innerHTML = rows.map(r => `
-            <section class="space-y-3">
-              <h2 class="text-lg sm:text-xl font-bold tracking-tight">${esc(r.title)}</h2>
-              <div class="flex gap-3.5 overflow-x-auto no-scrollbar pb-2">
-                ${r.items.map(i => `<div class="w-32 sm:w-40 shrink-0">${cardHTML(i)}</div>`).join('')}
-              </div>
-            </section>
-          `).join('');
-        } catch (err) {
-          view.innerHTML = `<p class="text-rose-400 text-center py-10">TMDB Error: ${esc(err.message)}</p>`;
-        }
+        mainHdr.classList.remove('hidden');
+        homeView.classList.remove('hidden');
+        await loadHomeSections();
+      } else if (tab === 'watchlist') {
+        mainHdr.classList.remove('hidden');
+        wlView.classList.remove('hidden');
+        const list = getWatchlist();
+        document.getElementById('watchlistGrid').innerHTML = list.length
+          ? list.map(i => cardHTML(i)).join('')
+          : `<div class="col-span-3 sm:col-span-5 text-center py-20 text-zinc-500 text-sm">আপনার Watchlist ফাঁকা।</div>`;
       } else {
-        hero.classList.add('hidden');
-        filterBar.classList.remove('hidden');
-        document.getElementById('catalogHeading').textContent =
-          tab === 'movies' ? 'Movies' : tab === 'tv-series' ? 'TV Series' : 'Anime';
-
-        const genreSel = document.getElementById('genreSelect');
-        if (tab === 'animation') {
-          genreSel.classList.add('hidden');
-        } else {
-          genreSel.classList.remove('hidden');
-          const gList = tab === 'movies' ? MOVIE_GENRES : TV_GENRES;
-          genreSel.innerHTML = gList.map(g => `<option value="${g.id}">${esc(g.name)}</option>`).join('');
-        }
-        await loadCatalog(false);
+        mainHdr.classList.add('hidden');
+        filterView.classList.remove('hidden');
+        await setFilterCategory(tab);
       }
+    }
+
+    async function loadHomeSections() {
+      const box = document.getElementById('homeRows');
+      if (box.dataset.loaded === '1') return;
+      box.innerHTML = `<div class="grid grid-cols-3 gap-2.5">${Array(9).fill('<div class="aspect-[2/3] rounded-xl bg-zinc-900 animate-pulse"></div>').join('')}</div>`;
+
+      try {
+        const [trending, bolly, south, holly, bengali, upcoming, cinema, topSeries, anime, kdrama, cdrama, indDrama, westTv] = await Promise.all([
+          tmdbFetch('/trending/all/day'),
+          tmdbFetch('/discover/movie', { with_original_language: 'hi', sort_by: 'popularity.desc' }),
+          tmdbFetch('/discover/movie', { with_original_language: 'ta|te|ml|kn', sort_by: 'popularity.desc' }),
+          tmdbFetch('/discover/movie', { with_original_language: 'en', sort_by: 'popularity.desc' }),
+          tmdbFetch('/discover/movie', { with_original_language: 'bn', sort_by: 'popularity.desc' }),
+          tmdbFetch('/movie/upcoming'),
+          tmdbFetch('/movie/now_playing'),
+          tmdbFetch('/tv/top_rated'),
+          tmdbFetch('/discover/tv', { with_genres: '16', with_original_language: 'ja', sort_by: 'popularity.desc' }),
+          tmdbFetch('/discover/tv', { with_original_language: 'ko', sort_by: 'popularity.desc' }),
+          tmdbFetch('/discover/tv', { with_original_language: 'zh', sort_by: 'popularity.desc' }),
+          tmdbFetch('/discover/tv', { with_original_language: 'hi', sort_by: 'popularity.desc' }),
+          tmdbFetch('/discover/tv', { with_original_language: 'en', sort_by: 'popularity.desc' }),
+        ]);
+
+        startHeroCarousel(trending.results || []);
+
+        const sections = [
+          { title: '🔥 Trending now', items: (trending.results || []).filter(i => i.media_type !== 'person') },
+          { title: 'Bollywood', items: (bolly.results || []).map(i => ({ ...i, media_type: 'movie' })) },
+          { title: 'South Indian', items: (south.results || []).map(i => ({ ...i, media_type: 'movie' })) },
+          { title: 'Hollywood', items: (holly.results || []).map(i => ({ ...i, media_type: 'movie' })) },
+          { title: 'Bengali Movies', items: (bengali.results || []).map(i => ({ ...i, media_type: 'movie' })) },
+          { title: 'Coming Soon', items: (upcoming.results || []).map(i => ({ ...i, media_type: 'movie' })) },
+          { title: '🔥 Cinema', items: (cinema.results || []).map(i => ({ ...i, media_type: 'movie' })) },
+          { title: 'Top Series', items: (topSeries.results || []).map(i => ({ ...i, media_type: 'tv' })) },
+          { title: 'Top Anime Series', items: (anime.results || []).map(i => ({ ...i, media_type: 'tv' })) },
+          { title: 'Original K-Drama', items: (kdrama.results || []).map(i => ({ ...i, media_type: 'tv' })) },
+          { title: 'Original C-Drama', items: (cdrama.results || []).map(i => ({ ...i, media_type: 'tv' })) },
+          { title: 'Indian Dramas', items: (indDrama.results || []).map(i => ({ ...i, media_type: 'tv' })) },
+          { title: 'Original Western TV', items: (westTv.results || []).map(i => ({ ...i, media_type: 'tv' })) },
+        ];
+
+        box.innerHTML = sections.filter(s => s.items.length).map(sec => `
+          <section class="space-y-2.5">
+            <h2 class="text-base sm:text-lg font-extrabold tracking-tight">${esc(sec.title)}</h2>
+            <div class="flex gap-2.5 overflow-x-auto no-scrollbar pb-1">
+              ${sec.items.map(i => `<div class="w-[31%] sm:w-[155px] shrink-0">${cardHTML(i)}</div>`).join('')}
+            </div>
+          </section>
+        `).join('');
+        box.dataset.loaded = '1';
+      } catch (err) {
+        box.innerHTML = `<p class="text-rose-400 text-center py-10">TMDB Error: ${esc(err.message)}</p>`;
+      }
+    }
+
+    async function setFilterCategory(cat) {
+      filterCategory = cat;
+      catalogPage = 1;
+      document.querySelectorAll('.cat-tab').forEach(t => {
+        const active = t.dataset.cat === cat;
+        t.classList.toggle('text-white', active);
+        t.classList.toggle('border-white', active);
+        t.classList.toggle('text-zinc-400', !active);
+        t.classList.toggle('border-transparent', !active);
+      });
+
+      const gList = cat === 'movies' ? MOVIE_GENRES : TV_GENRES;
+      document.getElementById('genreSelect').innerHTML = gList.map(g => `<option value="${g.id}">${esc(g.name)}</option>`).join('');
+      await loadCatalog(false);
     }
 
     async function reloadCatalog() { catalogPage = 1; await loadCatalog(false); }
 
     async function loadCatalog(append = false) {
-      const view = document.getElementById('dynamicView');
-      if (!append) view.innerHTML = skeletonGrid(18);
-      let sort = document.getElementById('sortSelect').value;
-      const genre = currentTab !== 'animation' ? document.getElementById('genreSelect').value : '';
+      const grid = document.getElementById('catalogGrid');
+      if (!append) grid.innerHTML = Array(12).fill('<div class="aspect-[2/3] rounded-xl bg-zinc-900 animate-pulse"></div>').join('');
+
+      const sort = document.getElementById('sortSelect').value;
+      const genre = document.getElementById('genreSelect').value;
+      const country = document.getElementById('countrySelect').value;
+      const year = document.getElementById('yearSelect').value;
 
       let endpoint = '/discover/movie';
-      const params = { page: catalogPage, sort_by: sort, 'vote_count.gte': sort === 'vote_average.desc' ? 100 : 10 };
+      const params = {
+        page: catalogPage,
+        sort_by: sort,
+        'vote_count.gte': sort === 'vote_average.desc' ? 50 : 5
+      };
+      if (country) params.with_origin_country = country;
 
-      if (currentTab === 'tv-series') {
+      if (filterCategory === 'tv-series' || filterCategory === 'animation') {
         endpoint = '/discover/tv';
         if (sort === 'primary_release_date.desc') params.sort_by = 'first_air_date.desc';
-        if (genre) params.with_genres = genre;
-      } else if (currentTab === 'animation') {
-        endpoint = '/discover/tv';
-        params.with_genres = '16';
-        params.with_original_language = 'ja';
-        if (sort === 'primary_release_date.desc') params.sort_by = 'first_air_date.desc';
+        if (year) params.first_air_date_year = year;
+        if (filterCategory === 'animation') {
+          params.with_genres = genre ? `16,${genre}` : '16';
+          if (!country) params.with_original_language = 'ja';
+        } else if (genre) {
+          params.with_genres = genre;
+        }
       } else {
+        if (year) params.primary_release_year = year;
         if (genre) params.with_genres = genre;
       }
 
       try {
         const data = await tmdbFetch(endpoint, params);
-        const type = currentTab === 'movies' ? 'movie' : 'tv';
-        const gridHTML = (data.results || []).map(i => cardHTML({ ...i, media_type: type })).join('');
-        if (!append) {
-          view.innerHTML = `
-            <div id="catalogGrid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-4">${gridHTML}</div>
-            <div id="loadMoreWrap" class="flex justify-center pt-4"></div>
-          `;
-        } else {
-          document.getElementById('catalogGrid').insertAdjacentHTML('beforeend', gridHTML);
-        }
+        const type = filterCategory === 'movies' ? 'movie' : 'tv';
+        const html = (data.results || []).map(i => cardHTML({ ...i, media_type: type })).join('');
+        if (!append) grid.innerHTML = html || '<p class="col-span-3 text-center text-zinc-500 py-12">কিছু পাওয়া যায়নি।</p>';
+        else grid.insertAdjacentHTML('beforeend', html);
+
         document.getElementById('loadMoreWrap').innerHTML = data.page < data.total_pages
-          ? `<button onclick="catalogPage++; loadCatalog(true)" class="px-6 py-2.5 rounded-full bg-zinc-900 border border-white/15 hover:bg-white hover:text-black text-sm font-semibold transition">Load More</button>`
+          ? `<button onclick="catalogPage++; loadCatalog(true)" class="px-6 py-2.5 rounded-full bg-zinc-900 border border-white/15 hover:bg-white hover:text-black text-xs font-bold transition">Load More</button>`
           : '';
       } catch (err) {
-        view.innerHTML = `<p class="text-rose-400 text-center py-10">Error: ${esc(err.message)}</p>`;
+        grid.innerHTML = `<p class="col-span-3 text-rose-400 text-center py-10">Error: ${esc(err.message)}</p>`;
       }
     }
 
-    // Live Search
-    const searchInput = document.getElementById('searchInput');
-    const suggestBox = document.getElementById('suggestDropdown');
+    // Search Overlay
+    function openSearchOverlay() {
+      document.getElementById('searchOverlay').classList.remove('hidden');
+      setTimeout(() => document.getElementById('searchInput').focus(), 80);
+    }
+    function closeSearchOverlay() {
+      document.getElementById('searchOverlay').classList.add('hidden');
+    }
 
-    document.addEventListener('click', (e) => {
-      if (!document.getElementById('searchWrap').contains(e.target)) suggestBox.classList.add('hidden');
-    });
-
-    searchInput.addEventListener('input', (e) => {
+    document.getElementById('searchInput').addEventListener('input', (e) => {
       const q = e.target.value.trim();
-      document.getElementById('clearSearchBtn').classList.toggle('hidden', !q);
       clearTimeout(searchTimer);
-      if (!q) { suggestBox.classList.add('hidden'); return; }
+      if (!q) { document.getElementById('searchResults').innerHTML = ''; return; }
       searchTimer = setTimeout(async () => {
         try {
-          const res = await tmdbFetch('/search/multi', { query: q });
-          const list = (res.results || []).filter(i => i.media_type === 'movie' || i.media_type === 'tv').slice(0, 7);
-          if (!list.length) { suggestBox.classList.add('hidden'); return; }
-          suggestBox.innerHTML = list.map(s => {
-            const title = esc(s.title || s.name);
-            const yr = (s.release_date || s.first_air_date || '').slice(0, 4);
-            return `
-              <button onclick="suggestBox.classList.add('hidden'); openDetail('${s.media_type}', ${s.id})" class="w-full text-left px-4 py-2.5 text-sm hover:bg-white/10 border-b border-white/5 last:border-0 flex items-center justify-between gap-2">
-                <span class="truncate">${title}</span>
-                <span class="text-xs text-zinc-400 shrink-0">${yr} · ${s.media_type === 'tv' ? 'Series' : 'Movie'}</span>
-              </button>
-            `;
-          }).join('');
-          suggestBox.classList.remove('hidden');
+          const data = await tmdbFetch('/search/multi', { query: q });
+          const items = (data.results || []).filter(i => i.media_type === 'movie' || i.media_type === 'tv');
+          document.getElementById('searchResults').innerHTML = items.length
+            ? items.map(i => `<div onclick="closeSearchOverlay(); openDetail('${i.media_type}', ${i.id})">${cardHTML(i)}</div>`).join('')
+            : `<p class="col-span-3 text-center text-zinc-500 py-10">কোনো রেজাল্ট পাওয়া যায়নি।</p>`;
         } catch {}
-      }, 250);
+      }, 300);
     });
-
-    searchInput.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' && searchInput.value.trim()) {
-        suggestBox.classList.add('hidden');
-        executeSearch(searchInput.value.trim());
-      }
-    });
-
-    function clearSearch() {
-      searchInput.value = '';
-      suggestBox.classList.add('hidden');
-      document.getElementById('clearSearchBtn').classList.add('hidden');
-      switchTab('home');
-    }
-
-    async function executeSearch(query) {
-      closeDetailPage();
-      searchInput.value = query;
-      suggestBox.classList.add('hidden');
-      document.getElementById('heroSection').classList.add('hidden');
-      document.getElementById('filterBar').classList.add('hidden');
-      const view = document.getElementById('dynamicView');
-      view.innerHTML = skeletonGrid(12);
-      try {
-        const data = await tmdbFetch('/search/multi', { query });
-        const items = (data.results || []).filter(i => i.media_type === 'movie' || i.media_type === 'tv');
-        view.innerHTML = `
-          <h2 class="text-xl font-bold">Results for "${esc(query)}" (${items.length})</h2>
-          ${items.length ? `<div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-4">${items.map(cardHTML).join('')}</div>`
-                         : `<p class="text-zinc-500 py-10">কোনো রেজাল্ট পাওয়া যায়নি।</p>`}
-        `;
-      } catch (err) {
-        view.innerHTML = `<p class="text-rose-400 py-10">Search error: ${esc(err.message)}</p>`;
-      }
-    }
 
     // Detail Page
     async function openDetail(type, id) {
       document.getElementById('mainHeader').classList.add('hidden');
-      document.getElementById('browseView').classList.add('hidden');
+      document.getElementById('homeView').classList.add('hidden');
+      document.getElementById('filterView').classList.add('hidden');
+      document.getElementById('watchlistView').classList.add('hidden');
       document.getElementById('detailPage').classList.remove('hidden');
       document.getElementById('detailHeroWrap').classList.remove('hidden');
       document.getElementById('playerContainer').classList.add('hidden');
       document.getElementById('embedPlayer').src = '';
-      document.getElementById('detailInfoBlock').classList.add('-mt-20');
+      document.getElementById('detailInfoBlock').classList.add('-mt-16');
       document.getElementById('detailInfoBlock').classList.remove('mt-5');
       window.scrollTo({ top: 0, behavior: 'instant' });
 
@@ -533,17 +608,16 @@
       document.getElementById('detailDesc').textContent = '';
       document.getElementById('episodeSection').classList.add('hidden');
       document.getElementById('castSection').classList.add('hidden');
-      document.getElementById('trailerBtn').classList.add('hidden');
+      document.getElementById('langDubBox').classList.add('hidden');
 
       try {
-        const data = await tmdbFetch(`/${type}/${id}`, { append_to_response: 'credits,videos' });
+        const data = await tmdbFetch(`/${type}/${id}`, { append_to_response: 'credits,translations' });
         const title = data.title || data.name || 'Untitled';
         const backdrop = data.backdrop_path ? `${IMG_LG}${data.backdrop_path}` : (data.poster_path ? `${IMG_LG}${data.poster_path}` : '');
         const year = (data.release_date || data.first_air_date || '').slice(0, 4);
         const genres = (data.genres || []).slice(0, 2).map(g => g.name).join(' · ');
-        const country = (data.production_countries || [])[0]?.iso_3166_1 || (data.origin_country || [])[0] || '';
+        const country = (data.production_countries || [])[0]?.name || (data.origin_country || [])[0] || '';
         const seasons = (data.seasons || []).filter(s => s.season_number > 0);
-        const trailer = (data.videos?.results || []).find(v => v.site === 'YouTube' && (v.type === 'Trailer' || v.type === 'Teaser'));
 
         document.getElementById('detailBackdrop').src = backdrop;
         document.getElementById('detailTitle').textContent = title;
@@ -557,22 +631,19 @@
         ].filter(Boolean).join('');
 
         activeDetail = {
-          id,
-          type,
-          title,
+          id, type, title,
           poster_path: data.poster_path || '',
           vote_average: data.vote_average || 0,
           release_date: data.release_date || data.first_air_date || '',
           seasons,
           se: seasons.length ? seasons[0].season_number : 1,
           ep: 1,
-          trailerKey: trailer?.key || '',
+          selectedLang: data.original_language || 'en',
+          translations: data.translations?.translations || []
         };
 
-        if (activeDetail.trailerKey) {
-          document.getElementById('trailerBtn').classList.remove('hidden');
-        }
-
+        // Available Languages / Hindi Dub Selector
+        renderLanguageDubs(data);
         updateWatchlistButton();
 
         if (type === 'tv' && seasons.length > 0) {
@@ -607,6 +678,44 @@
       }
     }
 
+    function renderLanguageDubs(data) {
+      const langs = new Map();
+      if (data.original_language) langs.set(data.original_language, LANG_LABELS[data.original_language] || data.original_language.toUpperCase());
+      // গুরুত্বপূর্ণ ভাষাগুলো সামনে রাখা (Hindi, Bengali, English, Tamil, Japanese, Korean)
+      const priority = ['hi', 'bn', 'en', 'ta', 'te', 'ja', 'ko'];
+      const available = (data.translations?.translations || []);
+      priority.forEach(code => {
+        if (available.some(t => t.iso_639_1 === code)) langs.set(code, LANG_LABELS[code] || code.toUpperCase());
+      });
+      (data.spoken_languages || []).forEach(l => langs.set(l.iso_639_1, l.english_name || LANG_LABELS[l.iso_639_1] || l.iso_639_1));
+
+      if (!langs.size) return;
+      document.getElementById('langDubBox').classList.remove('hidden');
+      const box = document.getElementById('langDubList');
+      box.innerHTML = Array.from(langs.entries()).map(([code, name]) => {
+        const active = activeDetail.selectedLang === code;
+        const label = code === 'hi' ? 'Hindi Dub / Audio' : name;
+        return `<button onclick="selectLanguage('${esc(code)}')" class="px-3 py-1 rounded-full text-[11px] font-semibold transition ${active ? 'bg-white text-black' : 'bg-zinc-900 border border-white/15 text-zinc-300 hover:text-white'}">${esc(label)}</button>`;
+      }).join('');
+    }
+
+    function selectLanguage(code) {
+      if (!activeDetail) return;
+      activeDetail.selectedLang = code;
+      const tr = activeDetail.translations.find(t => t.iso_639_1 === code);
+      if (tr?.data?.title || tr?.data?.name) document.getElementById('detailTitle').textContent = tr.data.title || tr.data.name;
+      if (tr?.data?.overview) document.getElementById('detailDesc').textContent = tr.data.overview;
+      // বাটনগুলো রি-রেন্ডার
+      const btns = document.getElementById('langDubList').querySelectorAll('button');
+      btns.forEach(b => {
+        const isThis = b.getAttribute('onclick')?.includes(`'${code}'`);
+        b.className = `px-3 py-1 rounded-full text-[11px] font-semibold transition ${isThis ? 'bg-white text-black' : 'bg-zinc-900 border border-white/15 text-zinc-300 hover:text-white'}`;
+      });
+      if (!document.getElementById('playerContainer').classList.contains('hidden')) {
+        loadHiddenServer(0);
+      }
+    }
+
     function renderSeasonPills() {
       document.getElementById('seasonPills').innerHTML = activeDetail.seasons.map(s => {
         const active = activeDetail.se === s.season_number;
@@ -626,8 +735,7 @@
       grid.innerHTML = `<div class="col-span-2 text-center text-xs text-zinc-500 py-4">Loading episodes...</div>`;
       try {
         const data = await tmdbFetch(`/tv/${activeDetail.id}/season/${sNum}`);
-        const eps = data.episodes || [];
-        activeDetail.currentEpisodes = eps;
+        activeDetail.currentEpisodes = data.episodes || [];
         renderEpisodes();
       } catch {
         const sObj = activeDetail.seasons.find(s => s.season_number === sNum);
@@ -654,28 +762,15 @@
       }).join('');
     }
 
-    function renderServerButtons() {
-      document.getElementById('serverButtons').innerHTML = SERVERS.map((srv, idx) => {
-        const active = activeServerIndex === idx;
-        return `<button onclick="selectServer(${idx})" class="px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition ${active ? 'bg-white text-black' : 'bg-zinc-900 border border-white/15 text-zinc-300 hover:text-white'}">${esc(srv.name)}</button>`;
-      }).join('');
-    }
-
-    function selectServer(idx) {
-      activeServerIndex = idx;
-      renderServerButtons();
-      loadEmbedPlayer();
-    }
-
+    // Play (Server 2 -> Auto-Fallback Server 4, No Visible Server Buttons)
     function startPlayback() {
       if (!activeDetail) return;
       document.getElementById('detailHeroWrap').classList.add('hidden');
       document.getElementById('playerContainer').classList.remove('hidden');
-      document.getElementById('detailInfoBlock').classList.remove('-mt-20');
+      document.getElementById('detailInfoBlock').classList.remove('-mt-16');
       document.getElementById('detailInfoBlock').classList.add('mt-5');
       window.scrollTo({ top: 0, behavior: 'smooth' });
-      renderServerButtons();
-      loadEmbedPlayer();
+      loadHiddenServer(0);
       if (activeDetail.type === 'tv' && activeDetail.seasons.length) renderEpisodes();
     }
 
@@ -684,25 +779,62 @@
       startPlayback();
     }
 
-    function loadEmbedPlayer() {
+    function loadHiddenServer(idx) {
       if (!activeDetail) return;
+      currentServerIdx = idx;
       const { type, id, se, ep, title } = activeDetail;
-      const srv = SERVERS[activeServerIndex] || SERVERS[0];
-      document.getElementById('embedPlayer').src = srv.url(type, id, se, ep);
+      const iframe = document.getElementById('embedPlayer');
+      iframe.onerror = () => {
+        if (currentServerIdx === 0) loadHiddenServer(1);
+      };
+      iframe.src = PLAY_SERVERS[currentServerIdx](type, id, se, ep);
       document.getElementById('nowPlayingLabel').textContent =
         type === 'tv' ? `${title} · S${se} E${ep}` : title;
     }
 
-    function playTrailer() {
-      if (!activeDetail?.trailerKey) return;
-      document.getElementById('detailHeroWrap').classList.add('hidden');
-      document.getElementById('playerContainer').classList.remove('hidden');
-      document.getElementById('detailInfoBlock').classList.remove('-mt-20');
-      document.getElementById('detailInfoBlock').classList.add('mt-5');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      renderServerButtons();
-      document.getElementById('embedPlayer').src = `https://www.youtube.com/embed/${encodeURIComponent(activeDetail.trailerKey)}?autoplay=1`;
-      document.getElementById('nowPlayingLabel').textContent = `${activeDetail.title} · Official Trailer`;
+    function switchToBackupServer() {
+      loadHiddenServer(currentServerIdx === 0 ? 1 : 0);
+    }
+
+    // Brightness Control
+    function toggleBrightnessHud() {
+      document.getElementById('brightnessHud').classList.toggle('hidden');
+    }
+    function setPlayerBrightness(val) {
+      const v = Number(val);
+      document.getElementById('brightnessVal').textContent = `${v}%`;
+      document.getElementById('brightnessOverlay').style.opacity = ((100 - v) / 100 * 0.85).toFixed(2);
+    }
+
+    // Download Button (Attempts direct MP4 search via CinePulse API or opens 2Embed server)
+    async function downloadCurrentTitle() {
+      if (!activeDetail) return;
+      const btn = document.getElementById('downloadBtn');
+      const oldHTML = btn.innerHTML;
+      btn.innerHTML = '<span>⏳</span><span>Searching Download Link...</span>';
+
+      try {
+        const res = await fetch(`${CP_API}/search?q=${encodeURIComponent(activeDetail.title)}`);
+        const data = await res.json();
+        const match = (data.items || []).find(i => i.has_resource !== false);
+        if (match?.slug && match?.subject_id) {
+          const se = activeDetail.type === 'tv' ? activeDetail.se : 0;
+          const ep = activeDetail.type === 'tv' ? activeDetail.ep : 0;
+          const stRes = await fetch(`${CP_API}/stream/${encodeURIComponent(match.subject_id)}?detail_path=${encodeURIComponent(match.slug)}&se=${se}&ep=${ep}`);
+          const stData = await stRes.json();
+          const dlUrl = stData.sources?.[0]?.url || stData.direct_play_url;
+          if (dlUrl) {
+            window.open(dlUrl, '_blank');
+            btn.innerHTML = oldHTML;
+            return;
+          }
+        }
+      } catch {}
+
+      btn.innerHTML = oldHTML;
+      // যদি ডাইরেক্ট MP4 না পাওয়া যায় তবে প্লেয়ারের Server 4 ওপেন করে (সেখান থেকে ডাউনলোড আইকন ব্যবহার করা যায়)
+      const fallbackDl = PLAY_SERVERS[1](activeDetail.type, activeDetail.id, activeDetail.se, activeDetail.ep);
+      window.open(fallbackDl, '_blank');
     }
 
     function updateWatchlistButton() {
@@ -719,12 +851,8 @@
       const idx = list.findIndex(i => i.id === activeDetail.id && normalizeType(i) === activeDetail.type);
       if (idx > -1) list.splice(idx, 1);
       else list.unshift({
-        id: activeDetail.id,
-        media_type: activeDetail.type,
-        title: activeDetail.title,
-        poster_path: activeDetail.poster_path,
-        vote_average: activeDetail.vote_average,
-        release_date: activeDetail.release_date,
+        id: activeDetail.id, media_type: activeDetail.type, title: activeDetail.title,
+        poster_path: activeDetail.poster_path, vote_average: activeDetail.vote_average, release_date: activeDetail.release_date,
       });
       saveWatchlist(list);
       updateWatchlistButton();
@@ -739,8 +867,15 @@
     function closeDetailPage() {
       document.getElementById('embedPlayer').src = '';
       document.getElementById('detailPage').classList.add('hidden');
-      document.getElementById('mainHeader').classList.remove('hidden');
-      document.getElementById('browseView').classList.remove('hidden');
+      if (currentTab === 'home') {
+        document.getElementById('mainHeader').classList.remove('hidden');
+        document.getElementById('homeView').classList.remove('hidden');
+      } else if (currentTab === 'watchlist') {
+        document.getElementById('mainHeader').classList.remove('hidden');
+        document.getElementById('watchlistView').classList.remove('hidden');
+      } else {
+        document.getElementById('filterView').classList.remove('hidden');
+      }
     }
 
     switchTab('home');
