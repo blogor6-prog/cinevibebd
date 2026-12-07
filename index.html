@@ -99,7 +99,6 @@
 
   <!-- Full-Page Detail View -->
   <section id="detailPage" class="hidden min-h-screen bg-black pb-32">
-    <!-- Top Floating Back & Search Buttons -->
     <div class="fixed top-0 inset-x-0 z-40 px-4 pt-3 pb-2 flex items-center justify-between pointer-events-none max-w-4xl mx-auto">
       <button onclick="closeDetailPage()" class="pointer-events-auto w-10 h-10 rounded-full bg-black/60 backdrop-blur-md border border-white/15 flex items-center justify-center text-white hover:bg-white hover:text-black transition">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
@@ -132,7 +131,7 @@
             <option value="">Original Audio</option>
           </select>
           <select id="resSelect" onchange="onResolutionChange()" class="bg-zinc-900 border border-white/15 rounded-full px-3 py-1.5 text-xs text-white">
-            <option value="proxy">Auto</option>
+            <option value="0">Auto</option>
           </select>
           <button onclick="manualNextSource()" class="px-3 py-1.5 rounded-full bg-zinc-900 border border-white/15 hover:bg-white hover:text-black text-xs font-medium transition">↻ Switch Source</button>
         </div>
@@ -180,7 +179,7 @@
       <div id="episodeGrid" class="grid grid-cols-2 gap-3"></div>
     </div>
 
-    <!-- Top Cast Section (Photo + Name) -->
+    <!-- Top Cast Section -->
     <div id="castSection" class="hidden max-w-4xl mx-auto px-4 mt-12 space-y-5">
       <h2 class="text-xl font-bold text-center">Top Cast</h2>
       <div id="castGrid" class="flex gap-4 overflow-x-auto no-scrollbar pb-2 justify-start sm:justify-center"></div>
@@ -214,6 +213,9 @@
   <script>
     const API_ORIGIN = 'https://cpapi.devzar.dpdns.org';
     const API_BASE = `${API_ORIGIN}/api/public/v1`;
+    // Cloudflare IP ব্লক (427) হলে Render/Koyeb-এ server.mjs ডিপ্লয় করে তার লিংক এখানে বসান।
+    // যেমন: 'https://your-proxy.onrender.com/video-proxy?url='
+    const EXTERNAL_VIDEO_PROXY = '';
 
     let currentTab = 'home';
     let catalogPage = 1;
@@ -230,6 +232,13 @@
     const getSid = (i) => i?.subject_id || i?.subjectId || '';
     const getPoster = (i) => i?.poster_url || i?.cover?.url || i?.poster || '';
     const getTitle = (i) => i?.name || i?.title || i?.base_title || 'Untitled';
+
+    function buildProxyUrl(proxyBase, rawUrl) {
+      if (!proxyBase) return '';
+      if (proxyBase.includes('url=')) return `${proxyBase}${encodeURIComponent(rawUrl)}`;
+      const sep = proxyBase.includes('?') ? '&' : '?';
+      return `${proxyBase}${sep}url=${encodeURIComponent(rawUrl)}`;
+    }
 
     function getWatchlist() { try { return JSON.parse(localStorage.getItem('cp_watchlist') || '[]'); } catch { return []; } }
     function saveWatchlist(list) { localStorage.setItem('cp_watchlist', JSON.stringify(list)); }
@@ -454,7 +463,7 @@
       document.getElementById('detailDesc').textContent = '';
       document.getElementById('episodeSection').classList.add('hidden');
       document.getElementById('castSection').classList.add('hidden');
-      document.getElementById('resSelect').innerHTML = '<option value="proxy">Auto</option>';
+      document.getElementById('resSelect').innerHTML = '<option value="0">Auto</option>';
 
       try {
         const res = await apiFetch(`/detail/${encodeURIComponent(slug)}`);
@@ -535,7 +544,6 @@
           }).join('');
         }
 
-        // Background prefetch
         fetchStreamSmart(sid, slug, initSe, initEp, isSeries)
           .then(sData => { prefetchedStream = { key: `${sid}|${initSe}|${initEp}`, data: sData }; })
           .catch(() => {});
@@ -545,10 +553,9 @@
       }
     }
 
-    // Smart Fetch: যদি se/ep-তে না পাওয়া যায় তবে বিকল্প (0,0 বা 1,1) চেক করে
     async function fetchStreamSmart(sid, slug, se, ep, isSeries) {
       const qs1 = `detail_path=${encodeURIComponent(slug)}&se=${se}&ep=${ep}`;
-      let data = await apiFetch(`/stream/${encodeURIComponent(sid)}?${qs1}`);
+      const data = await apiFetch(`/stream/${encodeURIComponent(sid)}?${qs1}`);
       const hasAny = (d) => d && (d.has_resource !== false || d.sources?.length || d.hls?.length || d.direct_play_url);
 
       if (!hasAny(data)) {
@@ -639,7 +646,7 @@
       if (!activeDetail) return;
       const { subject_id, slug, se, ep, isSeries } = activeDetail;
       resetPlayer();
-      setPlayerStatus('Starting fast stream...');
+      setPlayerStatus('Starting stream...');
 
       try {
         const key = `${subject_id}|${se}|${ep}`;
@@ -655,7 +662,7 @@
 
         if (data.has_resource === false && !hasSources) {
           resSelect.innerHTML = '<option value="none">No Stream</option>';
-          setPlayerStatus('এই টাইটেলটি এখনো স্ট্রিমিংয়ের জন্য API-তে আসেনি (has_resource: false)। অনুগ্রহ করে অন্য মুভি/সিরিজ চালিয়ে দেখুন (যেমন: Avatar, Inception বা Panchayat)।', true);
+          setPlayerStatus('এই টাইটেলটি এখনো স্ট্রিমিংয়ের জন্য API-তে আসেনি (has_resource: false)।', true);
           return;
         }
 
@@ -671,38 +678,45 @@
             .map((s, idx) => `<option value="${idx}" ${idx === defIdx ? 'selected' : ''}>${esc(s.resolution || 'Auto')}</option>`)
             .join('');
         } else {
-          resSelect.innerHTML = `<option value="proxy">480p</option>`;
+          resSelect.innerHTML = `<option value="0">Auto</option>`;
         }
 
-        playSelectedResolution();
+        await playSelectedResolution();
         loadCaptions();
       } catch (err) {
-        document.getElementById('resSelect').innerHTML = '<option value="proxy">Auto</option>';
+        document.getElementById('resSelect').innerHTML = '<option value="0">Auto</option>';
         setPlayerStatus(`Stream Error: ${err.message}`, true);
       }
     }
 
     function onResolutionChange() { playSelectedResolution(); }
 
-    function playSelectedResolution() {
+    async function playSelectedResolution() {
       if (!activeDetail) return;
-      const { subject_id, slug, se, ep, sources, hls, direct_play_url } = activeDetail;
+      const { sources, hls, direct_play_url } = activeDetail;
       const val = document.getElementById('resSelect').value;
-      const chosen = sources[val];
-      const resLabel = chosen?.resolution || '480p';
-      const qs = `detail_path=${encodeURIComponent(slug)}&se=${se}&ep=${ep}`;
+      const chosen = sources[val] || sources[0];
       const rawUrl = chosen?.url || direct_play_url || hls[0]?.url || '';
 
-      const candidates = [];
-      if (rawUrl && location.protocol !== 'file:') {
-        candidates.push(`/video-proxy?url=${encodeURIComponent(rawUrl)}`);
+      if (!rawUrl) {
+        setPlayerStatus('কোনো স্ট্রিম URL পাওয়া যায়নি।', true);
+        return;
       }
-      candidates.push(`${API_BASE}/stream/${encodeURIComponent(subject_id)}/play?${qs}`);
-      candidates.push(`${API_BASE}/stream/${encodeURIComponent(subject_id)}/play?${qs}&res=${encodeURIComponent(resLabel)}`);
 
-      fallbackUrls = [...new Set(candidates)];
+      const candidates = [];
+      // ১. কনফিগার করা External Non-Cloudflare Proxy (যদি সেট করা থাকে)
+      if (EXTERNAL_VIDEO_PROXY) {
+        candidates.push({ label: 'External Proxy', url: buildProxyUrl(EXTERNAL_VIDEO_PROXY, rawUrl), isHls: rawUrl.includes('.m3u8') });
+      }
+      // ২. Cloudflare Pages Function প্রক্সি (/video-proxy)
+      if (location.protocol !== 'file:') {
+        candidates.push({ label: 'Cloudflare Proxy', url: `/video-proxy?url=${encodeURIComponent(rawUrl)}`, isHls: rawUrl.includes('.m3u8') });
+      }
+
+      // নোট: ব্রোকেন 302 /play রিডাইরেক্টে লুপ না করে সরাসরি প্রক্সিগুলোর স্ট্যাটাস ডায়াগনোজ করা হবে
+      fallbackUrls = candidates;
       fallbackIndex = 0;
-      tryNextVideoSource();
+      await tryNextVideoSource();
     }
 
     function manualNextSource() {
@@ -711,23 +725,53 @@
       tryNextVideoSource();
     }
 
-    function tryNextVideoSource() {
+    async function probeProxyStatus(url, isHls) {
+      const ctrl = new AbortController();
+      try {
+        const headers = isHls ? {} : { Range: 'bytes=0-1' };
+        const res = await fetch(url, { headers, signal: ctrl.signal });
+        const status = res.status;
+        const ctype = res.headers.get('content-type') || '';
+        ctrl.abort();
+        return { ok: res.ok && !ctype.includes('text/html'), status, ctype };
+      } catch (e) {
+        return { ok: false, status: 0, error: e.message };
+      }
+    }
+
+    async function tryNextVideoSource(lastDiag = '') {
       const video = document.getElementById('videoPlayer');
       if (hlsInstance) { hlsInstance.destroy(); hlsInstance = null; }
 
       if (fallbackIndex >= fallbackUrls.length) {
-        setPlayerStatus('ভিডিও CDN সার্ভার থেকে রেট-লিমিট/429 আসছে। নিচের Retry চাপুন অথবা অন্য মুভি চেষ্টা করুন।', true);
+        setPlayerStatus(lastDiag || 'ভিডিও প্রক্সি কাজ করেনি।', true);
         return;
       }
 
-      const url = fallbackUrls[fallbackIndex];
-      setPlayerStatus(`Buffering stream (${fallbackIndex + 1}/${fallbackUrls.length})...`);
+      const item = fallbackUrls[fallbackIndex];
+      setPlayerStatus(`Checking ${item.label} (${fallbackIndex + 1}/${fallbackUrls.length})...`);
 
-      const handleFail = () => { fallbackIndex++; tryNextVideoSource(); };
+      // দ্রুত HTTP স্ট্যাটাস চেক (যাতে 427/403/429 হলে ব্রোকেন 302 লুপে না যায়)
+      const probe = await probeProxyStatus(item.url, item.isHls);
+      if (!probe.ok) {
+        let diag = `Proxy Error (${item.label}): HTTP ${probe.status || 'Network Error'}`;
+        if (probe.status === 427 || probe.status === 403 || probe.status === 429) {
+          diag = `HTTP ${probe.status}: CDN (hakunaymatata.com) Cloudflare Edge IP ব্লক করেছে। স্থায়ী সমাধানের জন্য proxy-server/server.mjs Render/Koyeb-এ ডিপ্লয় করে EXTERNAL_VIDEO_PROXY সেট করুন।`;
+        }
+        fallbackIndex++;
+        await tryNextVideoSource(diag);
+        return;
+      }
 
-      if (url.includes('.m3u8') && window.Hls && Hls.isSupported()) {
+      setPlayerStatus(`Buffering video (${item.label})...`);
+      const handleFail = () => {
+        fallbackIndex++;
+        tryNextVideoSource('ভিডিও ডিকোড বা লোড করতে ব্যর্থ হয়েছে।');
+      };
+
+      if (item.isHls && window.Hls && Hls.isSupported()) {
         hlsInstance = new Hls({ maxBufferLength: 15 });
-        hlsInstance.loadSource(url);
+        hlsInstance.loadSource(item.url);
         hlsInstance.attachMedia(video);
         hlsInstance.on(Hls.Events.MANIFEST_PARSED, () => { setPlayerStatus(''); video.play().catch(() => setPlayerStatus('')); });
         hlsInstance.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) handleFail(); });
@@ -736,7 +780,7 @@
         video.onloadeddata = () => setPlayerStatus('');
         video.oncanplay = () => setPlayerStatus('');
         video.onplaying = () => setPlayerStatus('');
-        video.src = url;
+        video.src = item.url;
         video.play().catch(() => setPlayerStatus(''));
       }
     }
@@ -746,10 +790,21 @@
       downloadSpecificEpisode(activeDetail.se, activeDetail.ep);
     }
 
-    function downloadSpecificEpisode(season, episode) {
+    async function downloadSpecificEpisode(season, episode) {
       if (!activeDetail) return;
-      const url = `${API_BASE}/stream/${encodeURIComponent(activeDetail.subject_id)}/play?detail_path=${encodeURIComponent(activeDetail.slug)}&se=${season}&ep=${episode}`;
-      window.open(url, '_blank');
+      try {
+        const data = (season === activeDetail.se && episode === activeDetail.ep && activeDetail.sources.length)
+          ? { sources: activeDetail.sources, direct_play_url: activeDetail.direct_play_url }
+          : await fetchStreamSmart(activeDetail.subject_id, activeDetail.slug, season, episode, activeDetail.isSeries);
+        const rawUrl = data.sources?.[0]?.url || data.direct_play_url || '';
+        if (!rawUrl) { alert('ডাউনলোড লিংক পাওয়া যায়নি।'); return; }
+        const proxyUrl = EXTERNAL_VIDEO_PROXY
+          ? buildProxyUrl(EXTERNAL_VIDEO_PROXY, rawUrl)
+          : `/video-proxy?url=${encodeURIComponent(rawUrl)}`;
+        window.open(proxyUrl, '_blank');
+      } catch {
+        alert('ডাউনলোড শুরু করা যায়নি।');
+      }
     }
 
     function updateWatchlistButton() {
@@ -802,18 +857,33 @@
       if (activeVttBlobUrl) { URL.revokeObjectURL(activeVttBlobUrl); activeVttBlobUrl = null; }
       if (!url) return;
 
+      let vttText = '';
       try {
-        const srtText = await fetch(url).then(r => r.text());
-        const vttText = 'WEBVTT\n\n' + srtText.replace(/\r+/g, '').replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2');
-        activeVttBlobUrl = URL.createObjectURL(new Blob([vttText], { type: 'text/vtt' }));
-        const track = document.createElement('track');
-        track.kind = 'subtitles';
-        track.label = 'Subtitles';
-        track.default = true;
-        track.src = activeVttBlobUrl;
-        video.appendChild(track);
-        if (video.textTracks[0]) video.textTracks[0].mode = 'showing';
-      } catch {}
+        // ১. প্রথমে API-এর WebVTT প্রক্সি এন্ডপয়েন্ট (/subtitle?url=...) ব্যবহার
+        const subRes = await fetch(`${API_BASE}/subtitle?url=${encodeURIComponent(url)}`);
+        if (!subRes.ok) throw new Error('Subtitle endpoint failed');
+        const txt = await subRes.text();
+        vttText = txt.trimStart().startsWith('WEBVTT')
+          ? txt
+          : 'WEBVTT\n\n' + txt.replace(/\r+/g, '').replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2');
+      } catch {
+        // ২. ফলব্যাক: সরাসরি .srt ফেচ করে VTT-তে রূপান্তর
+        try {
+          const srtText = await fetch(url).then(r => r.text());
+          vttText = 'WEBVTT\n\n' + srtText.replace(/\r+/g, '').replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2');
+        } catch {
+          return;
+        }
+      }
+
+      activeVttBlobUrl = URL.createObjectURL(new Blob([vttText], { type: 'text/vtt' }));
+      const track = document.createElement('track');
+      track.kind = 'subtitles';
+      track.label = 'Subtitles';
+      track.default = true;
+      track.src = activeVttBlobUrl;
+      video.appendChild(track);
+      if (video.textTracks[0]) video.textTracks[0].mode = 'showing';
     }
 
     function setPlayerStatus(msg, showRetry = false) {
