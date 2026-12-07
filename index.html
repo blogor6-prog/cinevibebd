@@ -58,7 +58,6 @@
 
   <!-- Browse View -->
   <main id="browseView" class="min-h-screen">
-    <!-- Hero Banner -->
     <section id="heroSection" class="relative w-full h-[55vh] min-h-[380px] max-h-[560px] overflow-hidden hidden">
       <img id="heroImg" src="" alt="" class="w-full h-full object-cover object-center" />
       <div class="absolute inset-0 detail-fade"></div>
@@ -71,7 +70,6 @@
       </div>
     </section>
 
-    <!-- Catalog Filter Bar -->
     <section id="filterBar" class="hidden max-w-6xl mx-auto px-4 pt-6 pb-2 flex flex-wrap items-center justify-between gap-3">
       <h2 id="catalogHeading" class="text-2xl font-bold"></h2>
       <div class="flex items-center gap-2">
@@ -108,13 +106,11 @@
       </button>
     </div>
 
-    <!-- Backdrop Poster -->
     <div id="detailHeroWrap" class="relative w-full h-[54vh] min-h-[360px] max-h-[520px] overflow-hidden">
       <img id="detailBackdrop" src="" alt="" class="w-full h-full object-cover object-center opacity-75" />
       <div class="absolute inset-0 detail-fade"></div>
     </div>
 
-    <!-- Video Player Box -->
     <div id="playerContainer" class="hidden max-w-4xl mx-auto pt-16 px-0 sm:px-4">
       <div class="relative bg-black aspect-video w-full sm:rounded-2xl overflow-hidden border-y sm:border border-white/15 shadow-2xl">
         <video id="videoPlayer" class="w-full h-full" controls playsinline autoplay preload="auto"></video>
@@ -124,7 +120,6 @@
         </div>
       </div>
 
-      <!-- Audio, Quality, Switch Source, Subtitles -->
       <div class="px-4 py-3 flex flex-wrap items-center justify-between gap-2 bg-zinc-950 border-b border-white/10">
         <div class="flex flex-wrap items-center gap-2">
           <select id="dubSelect" onchange="onDubChange()" class="bg-zinc-900 border border-white/15 rounded-full px-3 py-1.5 text-xs text-white">
@@ -141,7 +136,6 @@
       </div>
     </div>
 
-    <!-- Centered Title, Meta & Action Pill Buttons -->
     <div class="max-w-xl mx-auto px-5 -mt-20 relative z-10 text-center space-y-4" id="detailInfoBlock">
       <h1 id="detailTitle" class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">Loading...</h1>
       <div id="detailMeta" class="flex flex-wrap items-center justify-center gap-2.5 text-xs sm:text-sm text-zinc-300"></div>
@@ -170,7 +164,6 @@
       </div>
     </div>
 
-    <!-- Episodes Section -->
     <div id="episodeSection" class="hidden max-w-2xl mx-auto px-4 mt-10 space-y-5">
       <h2 class="text-xl font-bold text-center">Episodes</h2>
       <div class="flex justify-center">
@@ -179,7 +172,6 @@
       <div id="episodeGrid" class="grid grid-cols-2 gap-3"></div>
     </div>
 
-    <!-- Top Cast Section -->
     <div id="castSection" class="hidden max-w-4xl mx-auto px-4 mt-12 space-y-5">
       <h2 class="text-xl font-bold text-center">Top Cast</h2>
       <div id="castGrid" class="flex gap-4 overflow-x-auto no-scrollbar pb-2 justify-start sm:justify-center"></div>
@@ -213,8 +205,6 @@
   <script>
     const API_ORIGIN = 'https://cpapi.devzar.dpdns.org';
     const API_BASE = `${API_ORIGIN}/api/public/v1`;
-    // Cloudflare IP ব্লক (427) হলে Render/Koyeb-এ server.mjs ডিপ্লয় করে তার লিংক এখানে বসান।
-    // যেমন: 'https://your-proxy.onrender.com/video-proxy?url='
     const EXTERNAL_VIDEO_PROXY = 'https://cinevibebd-proxy.onrender.com/video-proxy?url=';
 
     let currentTab = 'home';
@@ -223,6 +213,7 @@
     let prefetchedStream = null;
     let fallbackUrls = [];
     let fallbackIndex = 0;
+    let diagErrors = [];
     let hlsInstance = null;
     let activeVttBlobUrl = null;
     let searchTimer = null;
@@ -383,7 +374,6 @@
       }
     }
 
-    // Search & Autocomplete
     const searchInput = document.getElementById('searchInput');
     const suggestBox = document.getElementById('suggestDropdown');
 
@@ -444,7 +434,6 @@
       }
     }
 
-    // Detail Page + Smart Stream Prefetch
     async function openDetail(slug, fallbackId = '') {
       if (!slug) return;
       document.getElementById('mainHeader').classList.add('hidden');
@@ -704,24 +693,23 @@
       }
 
       const candidates = [];
-      // ১. কনফিগার করা External Non-Cloudflare Proxy (যদি সেট করা থাকে)
       if (EXTERNAL_VIDEO_PROXY) {
-        candidates.push({ label: 'External Proxy', url: buildProxyUrl(EXTERNAL_VIDEO_PROXY, rawUrl), isHls: rawUrl.includes('.m3u8') });
+        candidates.push({ label: 'Render Proxy', url: buildProxyUrl(EXTERNAL_VIDEO_PROXY, rawUrl), isHls: rawUrl.includes('.m3u8') });
       }
-      // ২. Cloudflare Pages Function প্রক্সি (/video-proxy)
       if (location.protocol !== 'file:') {
         candidates.push({ label: 'Cloudflare Proxy', url: `/video-proxy?url=${encodeURIComponent(rawUrl)}`, isHls: rawUrl.includes('.m3u8') });
       }
 
-      // নোট: ব্রোকেন 302 /play রিডাইরেক্টে লুপ না করে সরাসরি প্রক্সিগুলোর স্ট্যাটাস ডায়াগনোজ করা হবে
       fallbackUrls = candidates;
       fallbackIndex = 0;
+      diagErrors = [];
       await tryNextVideoSource();
     }
 
     function manualNextSource() {
       if (!fallbackUrls.length) return;
       fallbackIndex = (fallbackIndex + 1) % fallbackUrls.length;
+      diagErrors = [];
       tryNextVideoSource();
     }
 
@@ -739,34 +727,31 @@
       }
     }
 
-    async function tryNextVideoSource(lastDiag = '') {
+    async function tryNextVideoSource() {
       const video = document.getElementById('videoPlayer');
       if (hlsInstance) { hlsInstance.destroy(); hlsInstance = null; }
 
       if (fallbackIndex >= fallbackUrls.length) {
-        setPlayerStatus(lastDiag || 'ভিডিও প্রক্সি কাজ করেনি।', true);
+        setPlayerStatus(`CDN ব্লক (${diagErrors.join(' | ')})।`, true);
         return;
       }
 
       const item = fallbackUrls[fallbackIndex];
       setPlayerStatus(`Checking ${item.label} (${fallbackIndex + 1}/${fallbackUrls.length})...`);
 
-      // দ্রুত HTTP স্ট্যাটাস চেক (যাতে 427/403/429 হলে ব্রোকেন 302 লুপে না যায়)
       const probe = await probeProxyStatus(item.url, item.isHls);
       if (!probe.ok) {
-        let diag = `Proxy Error (${item.label}): HTTP ${probe.status || 'Network Error'}`;
-        if (probe.status === 427 || probe.status === 403 || probe.status === 429) {
-          diag = `HTTP ${probe.status}: CDN (hakunaymatata.com) Cloudflare Edge IP ব্লক করেছে। স্থায়ী সমাধানের জন্য proxy-server/server.mjs Render/Koyeb-এ ডিপ্লয় করে EXTERNAL_VIDEO_PROXY সেট করুন।`;
-        }
+        diagErrors.push(`${item.label}: HTTP ${probe.status || 'Network Error'}`);
         fallbackIndex++;
-        await tryNextVideoSource(diag);
+        await tryNextVideoSource();
         return;
       }
 
       setPlayerStatus(`Buffering video (${item.label})...`);
       const handleFail = () => {
+        diagErrors.push(`${item.label}: Playback failed`);
         fallbackIndex++;
-        tryNextVideoSource('ভিডিও ডিকোড বা লোড করতে ব্যর্থ হয়েছে।');
+        tryNextVideoSource();
       };
 
       if (item.isHls && window.Hls && Hls.isSupported()) {
@@ -859,7 +844,6 @@
 
       let vttText = '';
       try {
-        // ১. প্রথমে API-এর WebVTT প্রক্সি এন্ডপয়েন্ট (/subtitle?url=...) ব্যবহার
         const subRes = await fetch(`${API_BASE}/subtitle?url=${encodeURIComponent(url)}`);
         if (!subRes.ok) throw new Error('Subtitle endpoint failed');
         const txt = await subRes.text();
@@ -867,7 +851,6 @@
           ? txt
           : 'WEBVTT\n\n' + txt.replace(/\r+/g, '').replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2');
       } catch {
-        // ২. ফলব্যাক: সরাসরি .srt ফেচ করে VTT-তে রূপান্তর
         try {
           const srtText = await fetch(url).then(r => r.text());
           vttText = 'WEBVTT\n\n' + srtText.replace(/\r+/g, '').replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2');
