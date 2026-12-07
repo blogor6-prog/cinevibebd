@@ -37,7 +37,7 @@
 </head>
 <body class="font-sans antialiased selection:bg-white selection:text-black pb-28">
 
-  <!-- Main Header (Matches Screenshot) -->
+  <!-- Main Header -->
   <header id="mainHeader" class="sticky top-0 inset-x-0 z-40 bg-black/80 backdrop-blur-xl">
     <div class="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
       <button onclick="switchTab('home')" class="flex items-center gap-2 shrink-0">
@@ -57,7 +57,7 @@
         <button onclick="closeSearchOverlay()" class="w-10 h-10 rounded-full bg-zinc-900 border border-white/15 flex items-center justify-center shrink-0">←</button>
         <div class="flex-1 flex items-center bg-zinc-900 border border-white/15 rounded-full px-4 py-2.5">
           <input id="searchInput" type="text" placeholder="Search movies, series, anime..." class="bg-transparent w-full text-sm text-white placeholder-zinc-500 focus:outline-none" autocomplete="off" />
-          <button id="clearSearchBtn" onclick="document.getElementById('searchInput').value=''; document.getElementById('searchResults').innerHTML='';" class="text-xs text-zinc-400 ml-2">✕</button>
+          <button onclick="document.getElementById('searchInput').value=''; document.getElementById('searchResults').innerHTML='';" class="text-xs text-zinc-400 ml-2">✕</button>
         </div>
       </div>
       <div id="searchResults" class="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 gap-2.5 pb-10"></div>
@@ -66,7 +66,6 @@
 
   <!-- Home View -->
   <main id="homeView" class="min-h-screen">
-    <!-- Auto-Changing Trending Hero Banner -->
     <section id="heroSection" class="relative w-full h-[54vh] min-h-[360px] max-h-[540px] overflow-hidden hidden">
       <img id="heroImg" src="" alt="" class="w-full h-full object-cover object-center transition-opacity duration-500" />
       <div class="absolute inset-0 detail-fade"></div>
@@ -84,7 +83,7 @@
     <div id="homeRows" class="max-w-6xl mx-auto px-3.5 py-4 space-y-6"></div>
   </main>
 
-  <!-- Filter / Catalog View (Matches Screenshot 5) -->
+  <!-- Filter / Catalog View -->
   <section id="filterView" class="hidden min-h-screen max-w-6xl mx-auto">
     <div class="sticky top-0 z-30 bg-black/90 backdrop-blur-xl px-4 py-3 flex items-center justify-between">
       <button onclick="switchTab('home')" class="w-9 h-9 rounded-full flex items-center justify-center text-white hover:bg-zinc-900">
@@ -96,14 +95,12 @@
       </button>
     </div>
 
-    <!-- Anime | Movie | TV Sub-Tabs -->
     <div class="px-4 flex items-center gap-6 border-b border-white/10 text-sm font-semibold">
       <button data-cat="animation" onclick="setFilterCategory('animation')" class="cat-tab pb-2.5 text-zinc-400 border-b-2 border-transparent">Anime</button>
       <button data-cat="movies" onclick="setFilterCategory('movies')" class="cat-tab pb-2.5 text-white border-b-2 border-white">Movie</button>
       <button data-cat="tv-series" onclick="setFilterCategory('tv-series')" class="cat-tab pb-2.5 text-zinc-400 border-b-2 border-transparent">TV</button>
     </div>
 
-    <!-- Genre | Country | Year Pill Dropdowns -->
     <div class="px-4 py-3 flex items-center gap-2 overflow-x-auto no-scrollbar">
       <select id="genreSelect" onchange="reloadCatalog()" class="bg-zinc-950 border border-white/25 rounded-full px-3.5 py-1.5 text-xs font-medium text-white focus:outline-none"></select>
 
@@ -116,12 +113,12 @@
         <option value="KR">South Korea</option>
         <option value="JP">Japan</option>
         <option value="CN">China</option>
+        <option value="DE">Germany</option>
         <option value="FR">France</option>
         <option value="ES">Spain</option>
         <option value="TR">Turkey</option>
         <option value="TH">Thailand</option>
         <option value="PK">Pakistan</option>
-        <option value="DE">Germany</option>
         <option value="CA">Canada</option>
       </select>
 
@@ -134,7 +131,6 @@
       </select>
     </div>
 
-    <!-- 3-Column Grid -->
     <div id="catalogGrid" class="px-3.5 pt-1 grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 gap-2.5"></div>
     <div id="loadMoreWrap" class="flex justify-center py-6"></div>
   </section>
@@ -145,7 +141,7 @@
     <div id="watchlistGrid" class="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 gap-2.5"></div>
   </section>
 
-  <!-- Full-Page Detail View -->
+  <!-- Detail Page -->
   <section id="detailPage" class="hidden min-h-screen bg-black pb-32">
     <div class="fixed top-0 inset-x-0 z-40 px-4 pt-3 pb-2 flex items-center justify-between pointer-events-none max-w-4xl mx-auto">
       <button onclick="closeDetailPage()" class="pointer-events-auto w-10 h-10 rounded-full bg-black/60 backdrop-blur-md border border-white/15 flex items-center justify-center text-white hover:bg-white hover:text-black transition">
@@ -162,7 +158,7 @@
       <div class="absolute inset-0 detail-fade"></div>
     </div>
 
-    <!-- Player (Server 2 -> Auto Server 4, No Visible Server Buttons, On-Screen Brightness Control) -->
+    <!-- Player -->
     <div id="playerContainer" class="hidden max-w-4xl mx-auto pt-14 px-0 sm:px-4">
       <div class="relative bg-black aspect-video w-full sm:rounded-2xl overflow-hidden border-y sm:border border-white/15 shadow-2xl">
         <iframe
@@ -174,17 +170,14 @@
           referrerpolicy="origin"
         ></iframe>
 
-        <!-- Brightness Dimmer Layer -->
         <div id="brightnessOverlay" class="pointer-events-none absolute inset-0 bg-black" style="opacity: 0;"></div>
 
-        <!-- On-Screen Brightness & HUD Controls Toggle -->
         <div id="brightnessHud" class="hidden absolute left-3 top-1/2 -translate-y-1/2 z-20 bg-black/75 backdrop-blur-md border border-white/15 rounded-2xl p-2.5 flex flex-col items-center gap-2">
           <span class="text-[11px]">☀️</span>
           <input id="brightnessSlider" type="range" min="30" max="100" value="100" oninput="setPlayerBrightness(this.value)" class="vertical-slider accent-white" />
           <span id="brightnessVal" class="text-[10px] text-zinc-300">100%</span>
         </div>
 
-        <!-- Tiny Corner Controls: Brightness Toggle + Silent Backup Switch -->
         <div class="absolute top-2.5 right-2.5 z-20 flex items-center gap-1.5">
           <button onclick="toggleBrightnessHud()" title="Screen Brightness" class="w-8 h-8 rounded-full bg-black/65 backdrop-blur-md border border-white/15 text-xs flex items-center justify-center text-white hover:bg-white hover:text-black transition">☀️</button>
           <button onclick="switchToBackupServer()" title="Switch Backup" class="w-8 h-8 rounded-full bg-black/65 backdrop-blur-md border border-white/15 text-xs flex items-center justify-center text-white hover:bg-white hover:text-black transition">↻</button>
@@ -193,19 +186,20 @@
 
       <div class="px-4 py-2 bg-zinc-950 border-b border-white/10 flex items-center justify-between text-[11px] text-zinc-400">
         <span id="nowPlayingLabel" class="truncate font-medium text-zinc-200"></span>
-        <span>অডিও/হিন্দি ডাব প্লেয়ারের ⚙️ আইকন থেকে বদলানো যায়</span>
+        <span>অডিও বদলাতে প্লেয়ারের ভেতরের ⚙️ / 🎧 চাপুন</span>
       </div>
     </div>
 
-    <!-- Centered Info & Pill Buttons -->
+    <!-- Info & Pill Buttons -->
     <div class="max-w-xl mx-auto px-5 -mt-16 relative z-10 text-center space-y-4" id="detailInfoBlock">
       <h1 id="detailTitle" class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">Loading...</h1>
       <div id="detailMeta" class="flex flex-wrap items-center justify-center gap-2 text-xs text-zinc-300"></div>
 
-      <!-- Available Languages / Hindi Dub Chips -->
-      <div id="langDubBox" class="hidden space-y-1.5 pt-1">
-        <p class="text-[11px] text-zinc-400 uppercase tracking-wider font-semibold">Available Languages / Dub</p>
-        <div id="langDubList" class="flex flex-wrap items-center justify-center gap-1.5"></div>
+      <!-- Released Audio / Language Tracks -->
+      <div id="langDubBox" class="hidden space-y-2 pt-1">
+        <p class="text-[11px] text-zinc-400 uppercase tracking-wider font-semibold">Released Languages &amp; Dubs</p>
+        <div id="langDubList" class="flex flex-wrap items-center justify-center gap-1.5 max-h-28 overflow-y-auto no-scrollbar"></div>
+        <p id="audioHintText" class="text-[10px] text-zinc-500">প্লে চাপার পর প্লেয়ারের ভেতরের ⚙️ / 🎧 আইকন থেকে Audio Track বদলানো যাবে।</p>
       </div>
 
       <p id="detailDesc" class="text-sm text-zinc-300 leading-relaxed"></p>
@@ -284,8 +278,17 @@
     const LANG_LABELS = {
       hi: 'Hindi', bn: 'Bengali', en: 'English', ta: 'Tamil', te: 'Telugu',
       ml: 'Malayalam', kn: 'Kannada', ko: 'Korean', ja: 'Japanese', zh: 'Chinese',
-      es: 'Spanish', fr: 'French', tr: 'Turkish', ur: 'Urdu'
+      de: 'German', es: 'Spanish', fr: 'French', tr: 'Turkish', ur: 'Urdu',
+      it: 'Italian', pt: 'Portuguese', ru: 'Russian', ar: 'Arabic'
     };
+
+    let langDisplay;
+    try { langDisplay = new Intl.DisplayNames(['en'], { type: 'language' }); } catch {}
+    function getLangName(code, fallbackName = '') {
+      if (LANG_LABELS[code]) return LANG_LABELS[code];
+      if (fallbackName) return fallbackName;
+      try { return langDisplay?.of(code) || code.toUpperCase(); } catch { return code.toUpperCase(); }
+    }
 
     const MOVIE_GENRES = [
       { id: '', name: 'Genre' }, { id: '28', name: 'Action' }, { id: '35', name: 'Comedy' },
@@ -322,13 +325,10 @@
 
     const esc = (str) => String(str ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 
-    // Year Dropdown Populate
     (() => {
       const ySel = document.getElementById('yearSelect');
       let opts = '<option value="">Year</option>';
-      for (let y = new Date().getFullYear(); y >= 1990; y--) {
-        opts += `<option value="${y}">${y}</option>`;
-      }
+      for (let y = new Date().getFullYear(); y >= 1990; y--) opts += `<option value="${y}">${y}</option>`;
       ySel.innerHTML = opts;
     })();
 
@@ -355,7 +355,7 @@
       const title = esc(item.title || item.name || 'Untitled');
       const poster = item.poster_path ? `${IMG_SM}${item.poster_path}` : '';
       const rating = item.vote_average ? `<span class="px-1.5 py-0.5 rounded-full bg-black/75 text-white font-bold text-[10px]">★ ${Number(item.vote_average).toFixed(1)}</span>` : '';
-      const lang = badgeOverride || LANG_LABELS[item.original_language] || '';
+      const lang = badgeOverride || getLangName(item.original_language || '');
       const langPill = lang ? `<span class="px-1.5 py-0.5 rounded-full bg-white text-black font-bold text-[9px]">${esc(lang)}</span>` : '';
       const year = (item.release_date || item.first_air_date || '').slice(0, 4);
       return `
@@ -565,7 +565,6 @@
       }
     }
 
-    // Search Overlay
     function openSearchOverlay() {
       document.getElementById('searchOverlay').classList.remove('hidden');
       setTimeout(() => document.getElementById('searchInput').focus(), 80);
@@ -589,7 +588,6 @@
       }, 300);
     });
 
-    // Detail Page
     async function openDetail(type, id) {
       document.getElementById('mainHeader').classList.add('hidden');
       document.getElementById('homeView').classList.add('hidden');
@@ -642,8 +640,7 @@
           translations: data.translations?.translations || []
         };
 
-        // Available Languages / Hindi Dub Selector
-        renderLanguageDubs(data);
+        renderAllLanguages(data);
         updateWatchlistButton();
 
         if (type === 'tv' && seasons.length > 0) {
@@ -678,24 +675,34 @@
       }
     }
 
-    function renderLanguageDubs(data) {
+    // ওই মুভি/সিরিজের সব রিলিজ হওয়া ভাষা একসাথে দেখানো
+    function renderAllLanguages(data) {
       const langs = new Map();
-      if (data.original_language) langs.set(data.original_language, LANG_LABELS[data.original_language] || data.original_language.toUpperCase());
-      // গুরুত্বপূর্ণ ভাষাগুলো সামনে রাখা (Hindi, Bengali, English, Tamil, Japanese, Korean)
-      const priority = ['hi', 'bn', 'en', 'ta', 'te', 'ja', 'ko'];
-      const available = (data.translations?.translations || []);
-      priority.forEach(code => {
-        if (available.some(t => t.iso_639_1 === code)) langs.set(code, LANG_LABELS[code] || code.toUpperCase());
+      if (data.original_language) {
+        langs.set(data.original_language, `${getLangName(data.original_language)} (Original)`);
+      }
+      (data.spoken_languages || []).forEach(l => {
+        if (!langs.has(l.iso_639_1)) langs.set(l.iso_639_1, getLangName(l.iso_639_1, l.english_name));
       });
-      (data.spoken_languages || []).forEach(l => langs.set(l.iso_639_1, l.english_name || LANG_LABELS[l.iso_639_1] || l.iso_639_1));
+      // জনপ্রিয় ভাষাগুলো আগে ও বাকি সব রিলিজ হওয়া ভাষা
+      const allTranslations = data.translations?.translations || [];
+      const topOrder = ['hi', 'bn', 'en', 'ta', 'te', 'de', 'ja', 'ko', 'es', 'fr'];
+      topOrder.forEach(code => {
+        const found = allTranslations.find(t => t.iso_639_1 === code);
+        if (found && !langs.has(code)) langs.set(code, getLangName(code, found.english_name));
+      });
+      allTranslations.forEach(t => {
+        if (t.iso_639_1 && !langs.has(t.iso_639_1)) {
+          langs.set(t.iso_639_1, getLangName(t.iso_639_1, t.english_name));
+        }
+      });
 
       if (!langs.size) return;
       document.getElementById('langDubBox').classList.remove('hidden');
       const box = document.getElementById('langDubList');
       box.innerHTML = Array.from(langs.entries()).map(([code, name]) => {
         const active = activeDetail.selectedLang === code;
-        const label = code === 'hi' ? 'Hindi Dub / Audio' : name;
-        return `<button onclick="selectLanguage('${esc(code)}')" class="px-3 py-1 rounded-full text-[11px] font-semibold transition ${active ? 'bg-white text-black' : 'bg-zinc-900 border border-white/15 text-zinc-300 hover:text-white'}">${esc(label)}</button>`;
+        return `<button onclick="selectLanguage('${esc(code)}')" class="px-3 py-1 rounded-full text-[11px] font-semibold transition ${active ? 'bg-white text-black' : 'bg-zinc-900 border border-white/15 text-zinc-300 hover:text-white'}">${esc(name)}</button>`;
       }).join('');
     }
 
@@ -705,15 +712,11 @@
       const tr = activeDetail.translations.find(t => t.iso_639_1 === code);
       if (tr?.data?.title || tr?.data?.name) document.getElementById('detailTitle').textContent = tr.data.title || tr.data.name;
       if (tr?.data?.overview) document.getElementById('detailDesc').textContent = tr.data.overview;
-      // বাটনগুলো রি-রেন্ডার
       const btns = document.getElementById('langDubList').querySelectorAll('button');
       btns.forEach(b => {
         const isThis = b.getAttribute('onclick')?.includes(`'${code}'`);
         b.className = `px-3 py-1 rounded-full text-[11px] font-semibold transition ${isThis ? 'bg-white text-black' : 'bg-zinc-900 border border-white/15 text-zinc-300 hover:text-white'}`;
       });
-      if (!document.getElementById('playerContainer').classList.contains('hidden')) {
-        loadHiddenServer(0);
-      }
     }
 
     function renderSeasonPills() {
@@ -762,7 +765,6 @@
       }).join('');
     }
 
-    // Play (Server 2 -> Auto-Fallback Server 4, No Visible Server Buttons)
     function startPlayback() {
       if (!activeDetail) return;
       document.getElementById('detailHeroWrap').classList.add('hidden');
@@ -796,7 +798,6 @@
       loadHiddenServer(currentServerIdx === 0 ? 1 : 0);
     }
 
-    // Brightness Control
     function toggleBrightnessHud() {
       document.getElementById('brightnessHud').classList.toggle('hidden');
     }
@@ -806,7 +807,6 @@
       document.getElementById('brightnessOverlay').style.opacity = ((100 - v) / 100 * 0.85).toFixed(2);
     }
 
-    // Download Button (Attempts direct MP4 search via CinePulse API or opens 2Embed server)
     async function downloadCurrentTitle() {
       if (!activeDetail) return;
       const btn = document.getElementById('downloadBtn');
@@ -832,9 +832,7 @@
       } catch {}
 
       btn.innerHTML = oldHTML;
-      // যদি ডাইরেক্ট MP4 না পাওয়া যায় তবে প্লেয়ারের Server 4 ওপেন করে (সেখান থেকে ডাউনলোড আইকন ব্যবহার করা যায়)
-      const fallbackDl = PLAY_SERVERS[1](activeDetail.type, activeDetail.id, activeDetail.se, activeDetail.ep);
-      window.open(fallbackDl, '_blank');
+      window.open(PLAY_SERVERS[1](activeDetail.type, activeDetail.id, activeDetail.se, activeDetail.ep), '_blank');
     }
 
     function updateWatchlistButton() {
