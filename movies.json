@@ -4095,12 +4095,17 @@
     ],
     "expiredLinks": [
       {
-        "label": "Watch Online",
+        "source": "Watch Online",
         "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Narivetta.2025.WEB-DL.10Bit.x265.Tel.+.Kan.+.Hin..ESub..mkv",
-        "reason": "Domain Dead / DNS Error"
+        "code": "VIDEO_ERR"
+      },
+      {
+        "source": "72pp - 852MB",
+        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Narivetta.2025.WEB-DL.10Bit.x265.Tel.+.Kan.+.Hin..ESub..mkv",
+        "code": "VIDEO_ERR"
       }
     ],
-    "lastLinkCheck": "2026-12-08T18:47:27.348Z"
+    "lastLinkCheck": "09/12/2026, 00:57:56"
   },
   {
     "id": 1795337483496,
