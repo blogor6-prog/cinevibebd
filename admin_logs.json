@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796809840689,
+    "time": "09/12/2026, 15:50:40",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Post",
+    "target": "Scene (2026)",
+    "details": "@supersp52"
+  },
+  {
     "id": 1796809683133,
     "time": "09/12/2026, 15:48:03",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Move to Trash",
     "target": "Bachelor Point (2026) Chapter 17",
     "details": ""
-  },
-  {
-    "id": 1795767704032,
-    "time": "27/11/2026, 14:21:44",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Dorothy (2026)",
-    "details": "Published"
   }
 ]
