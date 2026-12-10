@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796907699801,
+    "time": "10/12/2026, 19:01:39",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Bouma (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796809889285,
     "time": "09/12/2026, 15:51:29",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Edit Movie",
     "target": "Bachelor Point (2026) Chapter 17, Part A [Episode 129-134]",
     "details": "Published"
-  },
-  {
-    "id": 1795784644511,
-    "time": "27/11/2026, 19:04:04",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Permanent Delete",
-    "target": "Bachelor Point (2026) Chapter 17",
-    "details": ""
   }
 ]
