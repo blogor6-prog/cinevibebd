@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797058840479,
+    "time": "12/12/2026, 13:00:40",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Post",
+    "target": "Bhogi (2026)",
+    "details": "@supersp52"
+  },
+  {
     "id": 1796908663328,
     "time": "10/12/2026, 19:17:43",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Update Ads",
     "target": "ads.json",
     "details": "Ads OFF"
-  },
-  {
-    "id": 1795786436785,
-    "time": "27/11/2026, 19:33:56",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "Download Links Card Design",
-    "details": "Active"
   }
 ]
