@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797229769267,
+    "time": "14/12/2026, 12:29:29",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Post",
+    "target": "Itllu Arjuna (2026)",
+    "details": "@supersp52"
+  },
+  {
     "id": 1797229644679,
     "time": "14/12/2026, 12:27:24",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Delete CinePatch",
     "target": "Download Links Card Design",
     "details": ""
-  },
-  {
-    "id": 1795786840264,
-    "time": "27/11/2026, 19:40:40",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Update Ads",
-    "target": "ads.json",
-    "details": "ON (5s)"
   }
 ]
