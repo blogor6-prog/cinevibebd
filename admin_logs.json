@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797229774614,
+    "time": "14/12/2026, 12:29:34",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Itllu Arjuna (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1797229769267,
     "time": "14/12/2026, 12:29:29",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Add Movie",
     "target": "Bachelor Point (2018)",
     "details": "Published"
-  },
-  {
-    "id": 1795786851660,
-    "time": "27/11/2026, 19:40:51",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Delete CinePatch",
-    "target": "Download Links Card Design",
-    "details": ""
   }
 ]
