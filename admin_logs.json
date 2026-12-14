@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797226387049,
+    "time": "14/12/2026, 11:33:07",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Post",
+    "target": "John Doe (2026)",
+    "details": "@supersp52"
+  },
+  {
     "id": 1797059758440,
     "time": "12/12/2026, 13:15:58",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Delete CinePatch",
     "target": "Download Links Card Design",
     "details": ""
-  },
-  {
-    "id": 1795786691465,
-    "time": "27/11/2026, 19:38:11",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Update Ads",
-    "target": "ads.json",
-    "details": "ON (5s)"
   }
 ]
