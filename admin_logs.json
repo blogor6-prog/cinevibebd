@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797226477376,
+    "time": "14/12/2026, 11:34:37",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Post",
+    "target": "DeSu7 (2026)",
+    "details": "@supersp52"
+  },
+  {
     "id": 1797226387049,
     "time": "14/12/2026, 11:33:07",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "CinePatch Engine",
     "target": "Download Links Card Design",
     "details": "Active"
-  },
-  {
-    "id": 1795786711641,
-    "time": "27/11/2026, 19:38:31",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Delete CinePatch",
-    "target": "Download Links Card Design",
-    "details": ""
   }
 ]
