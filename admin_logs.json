@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797229546374,
+    "time": "14/12/2026, 12:25:46",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Post",
+    "target": "Aaram (2026)",
+    "details": "@supersp52"
+  },
+  {
     "id": 1797226539754,
     "time": "14/12/2026, 11:35:39",
     "admin": "Main Admin",
@@ -1334,15 +1343,6 @@
   {
     "id": 1795786822288,
     "time": "27/11/2026, 19:40:22",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Update Ads",
-    "target": "ads.json",
-    "details": "Ads OFF"
-  },
-  {
-    "id": 1795786803751,
-    "time": "27/11/2026, 19:40:03",
     "admin": "Main Admin",
     "role": "Super Admin",
     "action": "Update Ads",
