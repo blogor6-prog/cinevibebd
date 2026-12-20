@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>CineVibeBD Admin Hub (4-in-1)</title>
+  <title>MOVIE A2Z Admin Hub (4-in-1)</title>
   <meta name="theme-color" content="#090a0f">
   <link rel="icon" href="/icon-192.png" type="image/png">
   <link rel="manifest" href="/admin-manifest.json">
@@ -28,7 +28,7 @@
       padding: 7px 11px; border-radius: 8px; font-size: 12px; font-weight: 700;
       white-space: nowrap; cursor: pointer; transition: all 0.15s;
     }
-    .hub-btn.active[data-site="cv"] { background: linear-gradient(135deg, #8b5cf6, #3b82f6); color: #fff; border-color: transparent; }
+    .hub-btn.active[data-site="ma"] { background: linear-gradient(135deg, #e50914, #991b1b); color: #fff; border-color: transparent; }
     .hub-btn.active[data-site="ss"] { background: linear-gradient(135deg, #e11d48, #be123c); color: #fff; border-color: transparent; }
     .hub-btn.active[data-site="cp"] { background: linear-gradient(135deg, #06b6d4, #2563eb); color: #fff; border-color: transparent; }
     .hub-btn.active[data-site="al"] { background: linear-gradient(135deg, #f59e0b, #d97706); color: #111; border-color: transparent; }
@@ -51,7 +51,7 @@
   <div class="hub-shell">
     <div class="hub-topbar">
       <div class="hub-tabs">
-        <button class="hub-btn active" data-site="cv" onclick="openSite('cv')">🎬 CineVibe Admin</button>
+        <button class="hub-btn active" data-site="ma" onclick="openSite('ma')">🎬 MOVIE A2Z Admin</button>
         <button class="hub-btn" data-site="ss" onclick="openSite('ss')">🔞 SS-Adult Admin</button>
         <button class="hub-btn" data-site="cp" onclick="openSite('cp')">⚡ CinePulse Admin</button>
         <button class="hub-btn" data-site="al" onclick="openSite('al')">📡 Movie Alert</button>
@@ -61,7 +61,7 @@
     </div>
 
     <div class="hub-frames">
-      <iframe id="frame_cv" class="hub-frame active" src="https://cinevibebd.pages.dev/admin.html" allow="web-share; clipboard-read; clipboard-write; fullscreen"></iframe>
+      <iframe id="frame_ma" class="hub-frame active" src="https://moviea2z.infinityfreeapp.com/admin.html" allow="web-share; clipboard-read; clipboard-write; fullscreen"></iframe>
       <iframe id="frame_ss" class="hub-frame" data-src="https://blogor6-prog.github.io/SS-Adult-Zone/admin.html" allow="web-share; clipboard-read; clipboard-write; fullscreen"></iframe>
       <iframe id="frame_cp" class="hub-frame" data-src="https://blogor6-prog.github.io/CinePulse/admin.html" allow="web-share; clipboard-read; clipboard-write; fullscreen"></iframe>
       <iframe id="frame_al" class="hub-frame" data-src="https://cinevibebd.pages.dev/alert" allow="web-share; clipboard-read; clipboard-write; fullscreen"></iframe>
@@ -70,12 +70,12 @@
 
   <script>
     const SITE_URLS = {
-      cv: 'https://cinevibebd.pages.dev/admin.html',
+      ma: 'https://moviea2z.infinityfreeapp.com/admin.html',
       ss: 'https://blogor6-prog.github.io/SS-Adult-Zone/admin.html',
       cp: 'https://blogor6-prog.github.io/CinePulse/admin.html',
       al: 'https://cinevibebd.pages.dev/alert'
     };
-    let activeSite = 'cv';
+    let activeSite = 'ma';
 
     function openSite(key) {
       activeSite = key;
