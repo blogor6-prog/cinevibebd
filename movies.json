@@ -5384,19 +5384,8 @@
     "screenshots": [
       "https://image.tmdb.org/t/p/w500/tK6zJqW1MZ3ASoHnuX6gH1tRFtE.jpg"
     ],
-    "expiredLinks": [
-      {
-        "label": "Watch Online",
-        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/RAAVAN.2022.1080p.AMZN.WEB-DL.Hindi-Bengali.x264-Fmxbd.com.mkv",
-        "reason": "Domain Dead / DNS Error"
-      },
-      {
-        "label": "Download (1080p - 2.78GB)",
-        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/RAAVAN.2022.1080p.AMZN.WEB-DL.Hindi-Bengali.x264-Fmxbd.com.mkv",
-        "reason": "Domain Dead / DNS Error"
-      }
-    ],
-    "lastLinkCheck": "2026-12-20T06:46:45.834Z"
+    "expiredLinks": [],
+    "lastLinkCheck": "2026-12-20T07:16:50.370Z"
   },
   {
     "id": 1794743350458,
@@ -5432,14 +5421,8 @@
       "https://image.tmdb.org/t/p/w500/8ezOKsAqO3mADPnY6xygQX9L2hc.jpg",
       "https://i.postimg.cc/5Nbmmdd5/eaf9bb543032.jpg"
     ],
-    "expiredLinks": [
-      {
-        "label": "Watch Online",
-        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Rabindra%20Kabya%20Rahasya%20(2025)%20Bengali%20Amazon%20WEB-DL%20H264%20AAC%20720p-Fmxbd.com.mkv",
-        "reason": "Domain Dead / DNS Error"
-      }
-    ],
-    "lastLinkCheck": "2026-12-20T06:46:45.834Z"
+    "expiredLinks": [],
+    "lastLinkCheck": "2026-12-20T07:16:50.370Z"
   },
   {
     "id": 1794743350457,
@@ -5580,14 +5563,8 @@
       "https://image.tmdb.org/t/p/w500/4flqHaRFTAfwZ1EwCZLqnXFcP8J.jpg"
     ],
     "draft": false,
-    "expiredLinks": [
-      {
-        "label": "Download (1080p - 2.63GB)",
-        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Lust.Stories.3.2026.1080p.NF.WEB-DL.Hindi.x264.ESub-Fmxbd.com.mkv",
-        "reason": "Domain Dead / DNS Error"
-      }
-    ],
-    "lastLinkCheck": "2026-12-20T06:46:45.834Z"
+    "expiredLinks": [],
+    "lastLinkCheck": "2026-12-20T07:16:50.370Z"
   },
   {
     "id": 1794743350452,
