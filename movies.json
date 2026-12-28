@@ -5100,8 +5100,14 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-28T13:48:40.285Z"
+    "expiredLinks": [
+      {
+        "label": "Download (720p - 1.34 MIB)",
+        "url": "https://streamtape.com/v/J0BpMejjAOSZQX/cinevibebd.pages_Desu7.2026.720p.HDTS.Bengali.Clean.AAC.H.264-OTTFA.mkv.mp4",
+        "reason": "HTTP 404 (Not Found)"
+      }
+    ],
+    "lastLinkCheck": "2026-12-28T19:38:47.653Z"
   },
   {
     "id": 1794743350469,
@@ -5566,8 +5572,19 @@
     "genre": "",
     "addedDate": "2026-11-15",
     "screenshots": [],
-    "expiredLinks": [],
-    "lastLinkCheck": "2026-12-28T13:48:40.285Z"
+    "expiredLinks": [
+      {
+        "label": "Watch Online",
+        "url": "https://streamtape.com/e/86XDozWXoLSobyA/",
+        "reason": "HTTP 404 (Not Found)"
+      },
+      {
+        "label": "Download (720p - 1.13 GB)",
+        "url": "https://streamtape.com/e/86XDozWXoLSobyA",
+        "reason": "HTTP 404 (Not Found)"
+      }
+    ],
+    "lastLinkCheck": "2026-12-28T19:38:47.653Z"
   },
   {
     "id": 1794743350456,
