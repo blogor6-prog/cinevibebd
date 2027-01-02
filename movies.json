@@ -4398,14 +4398,8 @@
     "screenshots": [
       "https://image.tmdb.org/t/p/w500/40bzHa8LA48yUbXeh6TACnUcOu3.jpg"
     ],
-    "expiredLinks": [
-      {
-        "label": "Watch Online",
-        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/Haiku.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-Fmxbd.com.mkv",
-        "reason": "Domain Dead / DNS Error"
-      }
-    ],
-    "lastLinkCheck": "2027-01-02T06:51:08.290Z"
+    "expiredLinks": [],
+    "lastLinkCheck": "2027-01-02T07:19:48.125Z"
   },
   {
     "id": 1795260874407,
@@ -4440,14 +4434,8 @@
     "screenshots": [
       "https://image.tmdb.org/t/p/w500/7bIrEDdkZCMjLf2pz9YS8t8r2D2.jpg"
     ],
-    "expiredLinks": [
-      {
-        "label": "Watch Online",
-        "url": "https://pub-fa1f2e87270742b197806a624ee9e6d3.r2.dev/DRONES.2026.720p.AMZN.WEB-DL.DUAL.DDP2.0.H.264--Fmxbd.com.mkv",
-        "reason": "Domain Dead / DNS Error"
-      }
-    ],
-    "lastLinkCheck": "2027-01-02T06:51:08.290Z"
+    "expiredLinks": [],
+    "lastLinkCheck": "2027-01-02T07:19:48.125Z"
   },
   {
     "id": 1795003174520,
